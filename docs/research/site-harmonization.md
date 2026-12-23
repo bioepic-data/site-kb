@@ -52,11 +52,52 @@ fails if any site's point lies outside its own box, so overrides and merges cann
 reintroduce one. This also covers JORN, so its override was removed; BLAN's stays
 because its box contains DEIMS's own point and conflicts only with NEON's.
 
+## AmeriFlux, LTER and NGEE links (2026-12-23)
+
+`db/curated/harmonization/lter_ngee.yaml` adds 11 `PART_OF` and one `OVERLAPS`
+relation. Candidates came from shared name words within 60 km, or points within 2 km
+or inside a DEIMS box; each was accepted only on an explicit source statement, quoted
+in its notes. No new clusters: none of these sources says two records are the same site.
+
+- AmeriFlux towers: US-Ha1, US-Ha2 and US-Ha3 in Harvard Forest; US-Skr and US-Elm in
+  Florida Coastal Everglades; US-GCE in Georgia Coastal Ecosystems; US-VFP in Virginia
+  Coast Reserve; US-NGB in the Barrow Environmental Observatory record.
+- NGEE: Utqiagvik overlaps the Barrow record; the Daintree observatory is one of the two
+  parts DEIMS lists for its SuperSite.
+- The Luquillo Forest Dynamics Plot is part of both NGEE's El Verde locality and
+  Luquillo LTER.
+
+US-Skr, US-Elm and US-GCE are geo-consistent. The other eight `PART_OF` relations are
+uncheckable because the whole has no boundary. Quotes were compared by script with the
+AmeriFlux and NGEE pages, archived DEIMS JSON, and cached proposal text; relations have
+no quotation field, so CI does not recheck them.
+
+### Candidates held for review
+
+| Candidate | Why it is not linked |
+| --- | --- |
+| US-Kon, US-KFB → Konza Prairie LTER | Inside the DEIMS box and named "Konza Prairie LTER", but the AmeriFlux page makes no location statement and lists no LTER affiliation. |
+| US-NR1, US-NR3, US-NR4 → Niwot Ridge | NR1 is named "LTER NWT1" but its page only places it within 600 m of an LTER station; NR3 and NR4 acknowledge LTER funding. Neither says the tower is in the site. |
+| US-Jo1, US-Jo2 → Jornada Basin LTER | The pages place them in the Jornada Experimental Range; its extent relative to the Jornada Basin record is not established. |
+| US-Esm, US-TaS → Florida Coastal Everglades | Inside the DEIMS box, but Esm's page gives only an FCE URL with station code TS/Ph1b and TaS's only LTER funding. |
+| US-PHM, US-PLM, US-PLo → Plum Island Ecosystems | Described as in the Plum Island Sound estuary, not as part of the LTER site. |
+| US-BZB, US-BZF, US-BZo, US-BZS → Bonanza Creek LTER | Inside the DEIMS box, but the pages mention the LTER only as a data repository. |
+| US-Seg, US-Ses → Sevilleta | Within the Sevilleta National Wildlife Refuge; the DEIMS abstract does not define its extent. |
+| US-HBK → Hubbard Brook | Same name, but no location statement on the AmeriFlux page. |
+
+### Source problems found
+
+- Virginia Coast Reserve LTER: the DEIMS point (37.5, -75.1667) is about 60 km from the
+  US-VFP tower, and the DEIMS abstract describes barrier islands, lagoon and mainland.
+  The longitude needs review.
+- Shark River Slough and Taylor Slough/Panhandle: the DEIMS points are about 57 km and
+  41 km from the AmeriFlux towers of the same names (US-Skr, US-TaS), and neither record
+  has an abstract or boundary. They stay unlinked.
+
 ## Not yet done
 
-- Clusters beyond NEON: NGEE↔DEIMS Utqiagvik is a candidate `OVERLAPS` (the NGEE
-  record already notes footprints are not established as equal); AmeriFlux↔LTER
-  and DEIMS↔LTER matches need name and distance candidates for review.
+- Reviewing the held candidates above, and DEIMS↔DEIMS and non-US AmeriFlux matches.
+  `just propose-site-links` still proposes NEON links only.
 - Boundaries for NEON sites without DEIMS polygons (NEON publishes field-site
   boundary files), which would make the 4 uncheckable tower relations checkable.
 - Unified-site overrides: corrections currently target source records.
