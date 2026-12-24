@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: profiles_wastewater_sludge
+  path: db/profiles/wastewater_sludge.yaml
+session:
+  id: 2026-09-24T023622Z-cmungall-b002f4
+  timestamp: '2026-09-24T02:36:22Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/fa38156b31890780db4a79d82e104ef9628e97a4
+events:
+- type: CREATE
+  outcome: changed
+  summary: Added MIxS candidate properties for wastewater sites
+  details: Candidate fields from MIxS 7.0.1 WastewaterSludge, plus eight from Water, as a profile. They
+    are not evidence that any plant measures them. The conflicting preferred unit on efficiency_percent
+    is flagged, not corrected. See docs/research/mixs-wastewater.md. Backfilled 2026-12-23 from commit
+    fa38156; the timestamp is the first commit's. The commit records no agent or model, so any agent use
+    is unknown.

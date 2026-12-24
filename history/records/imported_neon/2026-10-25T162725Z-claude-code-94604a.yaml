@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_neon
+  path: db/imported/neon
+session:
+  id: 2026-10-25T162725Z-claude-code-94604a
+  timestamp: '2026-10-25T16:27:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/3
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/4462766d8ac3214a737bc730d1c86d9ef442b877
+  - https://github.com/bioepic-data/site-kb/commit/2355160458be1c6614f28f9ca55e40529d4783a5
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - variables
+  - source_classifications
+  summary: Added data products and site classifications to NEON sites
+  details: 6,131 site-product declarations covering 156 products, from the archived /sites and /products
+    responses, plus verbatim site type, aquatic subtype and dominant land-cover classes from the field
+    site export. A product is a bundle, so declarations are UNSPECIFIED with no primary term. See docs/research/neon-ingestion.md.
+    Backfilled 2026-12-23 from PR 3; the timestamp is the first commit's.

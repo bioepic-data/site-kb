@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: history_track
+  path: src/site_kb/scripts/history.py
+session:
+  id: 2026-12-24T010341Z-claude-code-61609c
+  timestamp: '2026-12-24T01:03:41Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-6
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/7
+events:
+- type: CREATE
+  outcome: changed
+  summary: Added the curation history track and backfilled it
+  details: Followed the mechmaker convention (commit 6fb92cb), with its history.yaml vendored unchanged.
+    Added just new-history, validate-history and check-history-coverage, a hard CI check on validity and
+    an advisory one on coverage. Backfilled 24 records from commits, pull requests and docs/research/
+    for rounds up to PR 6; they cover each round's main targets, not every file. PR 4 was left to add
+    its own. Other mechmaker conventions are ranked, not implemented, in docs/research/mechmaker-alignment.md.

@@ -41,6 +41,7 @@ just validate-terms
 | `db/staged/harmonization/` | Proposals from `just propose-site-links`; Git-ignored | No: regenerate |
 | `db/sites/sites.yaml` | Assembled SiteCollection; generated and Git-ignored | No: rebuild with `just build-db` |
 | `docs/research/` | Evidence, source links, and unresolved research questions | Yes |
+| `history/` | Append-only [curation history](history/README.md), one file per session and target | No: add with `just new-history` |
 
 Imported records are normalized snapshots. Full DEIMS JSON responses are separately
 archived in `db/raw/deims/`, including fields our schema does not yet model.

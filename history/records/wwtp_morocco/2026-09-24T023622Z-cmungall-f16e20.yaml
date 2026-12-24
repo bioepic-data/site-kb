@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: wwtp_morocco
+  path: db/curated/sites/wwtp_morocco.yaml
+session:
+  id: 2026-09-24T023622Z-cmungall-f16e20
+  timestamp: '2026-09-24T02:36:22Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/fa38156b31890780db4a79d82e104ef9628e97a4
+events:
+- type: CREATE
+  outcome: changed
+  summary: Curated six Moroccan treatment plants
+  details: M'ZAR, AOURIR, ANZA, DRARGA, TIZNIT and AIT BAHA from Wardi et al. 2024 (doi:10.1038/s41598-024-76773-4),
+    with thirteen chemistry variables. Sequencing was targeted ARG and 16S panels, not shotgun, and data
+    are on request. No measured values were imported. Backfilled 2026-12-23 from commit fa38156; the timestamp
+    is the first commit's. The commit records no agent or model, so any agent use is unknown.

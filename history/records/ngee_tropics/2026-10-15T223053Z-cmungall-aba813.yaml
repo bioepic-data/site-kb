@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: ngee_tropics
+  path: db/curated/sites/ngee_tropics.yaml
+session:
+  id: 2026-10-15T223053Z-cmungall-aba813
+  timestamp: '2026-10-15T22:30:53Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/2
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/9a7bae1355712a1b0888382be2766d41c073e2d8
+  - https://github.com/bioepic-data/site-kb/commit/44f91c4fb9274e3ce571ad4b8ef0da7396a15af8
+  - https://github.com/bioepic-data/site-kb/commit/de59abb1a548155d06a1dd5307969fd3f79ae044
+events:
+- type: CREATE
+  outcome: changed
+  summary: Curated eleven NGEE Tropics field sites
+  details: Five sites have coordinates, each with a quotation from the Phase 2 proposal that linkml-reference-validator
+    checks. ZF2 gives only a range and Agua Salud's notation is ambiguous, so neither has a point. The
+    ten unnamed ForestGEO partner sites could not be resolved. Backfilled 2026-12-23 from PR 2; the timestamp
+    is the first commit's. The commit records no agent or model, so any agent use is unknown.

@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: variable_mappings_neon_bervo
+  path: db/curated/variable_mappings/neon_bervo.yaml
+session:
+  id: 2026-10-26T013940Z-claude-code-23bec8
+  timestamp: '2026-10-26T01:39:40Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/3
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/2355160458be1c6614f28f9ca55e40529d4783a5
+events:
+- type: CREATE
+  outcome: changed
+  summary: Mapped 82 of 156 NEON data products to BERVO
+  details: 122 reviewed product-level assertions (71 NARROW, 25 CLOSE, 25 BROAD, 1 RELATED), with at most
+    three targets per product. Organism, imagery and event products are unmapped, as are some water properties
+    with no BERVO term. Mappings from each product's variables file would be more precise and remain to
+    be done. Backfilled 2026-12-23 from PR 3; the timestamp is the first commit's.

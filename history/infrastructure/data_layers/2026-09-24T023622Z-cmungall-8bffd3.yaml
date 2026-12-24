@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: data_layers
+  path: src/site_kb/scripts/build_db.py
+session:
+  id: 2026-09-24T023622Z-cmungall-8bffd3
+  timestamp: '2026-09-24T02:36:22Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/fa38156b31890780db4a79d82e104ef9628e97a4
+events:
+- type: CREATE
+  outcome: changed
+  summary: Separated imported, curated and generated data
+  details: Split the database into raw snapshots, imported records, curated records and crosswalks, and
+    a generated collection assembled by build_db.py. Added the shared variable catalog, term validation
+    from pinned ENVO, MIxS and SKOS sources, the static browser with its Pages workflow, and the curation
+    rules in AGENTS.md. Refreshing an import no longer touches curated files. Backfilled 2026-12-23 from
+    commit fa38156; the timestamp is the first commit's. The commit records no agent or model, so any
+    agent use is unknown.

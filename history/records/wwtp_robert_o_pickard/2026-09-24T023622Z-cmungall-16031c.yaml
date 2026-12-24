@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: wwtp_robert_o_pickard
+  path: db/curated/sites/wwtp_robert_o_pickard.yaml
+session:
+  id: 2026-09-24T023622Z-cmungall-16031c
+  timestamp: '2026-09-24T02:36:22Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/fa38156b31890780db4a79d82e104ef9628e97a4
+events:
+- type: CREATE
+  outcome: changed
+  summary: Curated Ottawa's Robert O. Pickard treatment plant
+  details: One facility, typed as ENVO:00002043 wastewater treatment plant, curated from City of Ottawa
+    pages and wastewater surveillance papers. The Gatineau plant and the neighbourhood sewer sites in
+    the same studies are separate places and were not merged in. Evidence and limits are in docs/research/robert-o-pickard.md.
+    Backfilled 2026-12-23 from commit fa38156; the timestamp is the first commit's. The commit records
+    no agent or model, so any agent use is unknown.

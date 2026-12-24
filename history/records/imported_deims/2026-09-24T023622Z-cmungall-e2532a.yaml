@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_deims
+  path: db/imported/deims
+session:
+  id: 2026-09-24T023622Z-cmungall-e2532a
+  timestamp: '2026-09-24T02:36:22Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/fa38156b31890780db4a79d82e104ef9628e97a4
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - variables
+  summary: Added observed properties to the 50 DEIMS sites
+  details: The importer had ignored focusDesignScale.observedProperties. An audit of the 50 sites found
+    1,113 site-property assignments over 248 URIs, with three sites empty (docs/research/deims-api.md).
+    These are metadata declarations, not evidence of current monitoring. Complete source JSON is archived
+    in db/raw/deims/. Backfilled 2026-12-23 from commit fa38156; the timestamp is the first commit's.
+    The commit records no agent or model, so any agent use is unknown.

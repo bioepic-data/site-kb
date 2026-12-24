@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: variable_mappings_bervo
+  path: db/curated/variable_mappings/bervo.yaml
+session:
+  id: 2026-09-28T214849Z-cmungall-840aa0
+  timestamp: '2026-09-28T21:48:49Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/c733277882766c3845345ef010853ac0fab2250a
+events:
+- type: CREATE
+  outcome: changed
+  summary: Added the first 17 BERVO crosswalks
+  details: Six local catalog definitions, three MIxS fields and eight DEIMS/EnvThes declarations, validated
+    against pinned BERVO release 2026-09-03. EnvThes definitions could not be retrieved, so no DEIMS mapping
+    is EXACT. Wastewater COD and BOD, retention times, filtered nutrients and sequence-derived metrics
+    are left unmapped. See docs/research/bervo-integration.md. Backfilled 2026-12-23 from commit c733277;
+    the timestamp is the first commit's. The commit records no agent or model, so any agent use is unknown.

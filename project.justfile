@@ -98,6 +98,19 @@ stage-ameriflux-bif *ARGS:
 propose-site-links *ARGS:
   uv run python -m site_kb.scripts.propose_site_links {{ARGS}}
 
+# Scaffold a curation history record; dry run unless --apply
+[positional-arguments]
+new-history *ARGS:
+  uv run python -m site_kb.scripts.history new "$@"
+
+# Validate every curation history record
+validate-history:
+  uv run python -m site_kb.scripts.history validate
+
+# Warn about changed data or schema files with no new history record
+check-history-coverage BASE="origin/main":
+  uv run python -m site_kb.scripts.history coverage --base {{BASE}}
+
 # Fetch from all sources
 fetch-all:
   just fetch-deims
@@ -106,4 +119,4 @@ fetch-all:
   just fetch-ameriflux-variables --refresh
 
 # Run all validations
-validate-all: validate-db validate-terms validate-references
+validate-all: validate-history validate-db validate-terms validate-references
