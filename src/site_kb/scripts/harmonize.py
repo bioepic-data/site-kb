@@ -7,6 +7,8 @@ import re
 
 import yaml
 
+from site_kb.scripts.evidence import valid_items
+
 # About 1 km: absorbs coordinate rounding between registries, not real offsets.
 GEO_TOLERANCE_DEGREES = 0.01
 # Members of one site without a boundary must have points this close together.
@@ -27,7 +29,7 @@ def _require(condition: bool, message: str) -> None:
         raise ValueError(message)
 
 
-def _evidence_ok(item: dict) -> bool:
+def _member_evidence_ok(item: dict) -> bool:
     evidence = item.get("evidence")
     return isinstance(evidence, list) and bool(evidence) and all(isinstance(v, str) and v for v in evidence)
 
@@ -47,13 +49,13 @@ def read_harmonization(directory: Path) -> tuple[list[dict], list[dict]]:
             _require(isinstance(members, list) and len(members) >= 2, f"{path}: {cluster['id']} needs at least two members")
             for member in members:
                 _require(isinstance(member.get("record"), str) and member.get("origin") in {"SOURCE", "CURATED"}
-                         and _evidence_ok(member), f"{path}: {cluster['id']} member needs record, origin and evidence")
+                         and _member_evidence_ok(member), f"{path}: {cluster['id']} member needs record, origin and evidence")
             clusters.append(cluster)
         for relation in data.get("relations") or []:
             _require(all(isinstance(relation.get(k), str) for k in ("subject", "object")), f"{path}: relation needs subject and object")
             _require(relation.get("predicate") in {"PART_OF", *SYMMETRIC},
                      f"{path}: curated relations use PART_OF, COLOCATED_WITH or OVERLAPS")
-            _require(relation.get("origin") in {"SOURCE", "CURATED"} and _evidence_ok(relation),
+            _require(relation.get("origin") in {"SOURCE", "CURATED"} and valid_items(relation.get("evidence")),
                      f"{path}: relation {relation['subject']} {relation['predicate']} needs origin and evidence")
             relations.append(relation)
     return clusters, relations
@@ -282,10 +284,10 @@ def attach_relations(sites: dict[str, dict], relations: list[dict], alias: dict[
         _require(key not in seen and mirrored not in seen, f"Duplicate relation: {label}")
         seen.add(key)
         assertion = {"predicate": relation["predicate"], "object": obj, "object_name": sites[obj]["name"],
-                     "origin": relation["origin"], "evidence": list(relation["evidence"])}
+                     "origin": relation["origin"], "evidence": deepcopy(relation["evidence"])}
         inverse = {"predicate": INVERSE.get(relation["predicate"], relation["predicate"]), "object": subject,
                    "object_name": sites[subject]["name"], "origin": relation["origin"],
-                   "evidence": list(relation["evidence"]), "inferred": True}
+                   "evidence": deepcopy(relation["evidence"]), "inferred": True}
         if relation["predicate"] == "PART_OF":
             status = containment(sites[subject], sites[obj])
             if status == "VIOLATION":

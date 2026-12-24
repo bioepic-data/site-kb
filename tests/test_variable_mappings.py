@@ -13,7 +13,7 @@ def example_mapping():
             'source_name': 'Original label',
             'target': {'id': 'BERVO:9999999', 'label': 'Synthetic test concept'},
             'relation': 'BROAD', 'origin': 'CURATED',
-            'evidence': ['https://example.org/review/1'], 'attributed_to': 'Test curator'}
+            'evidence': [{'reference': 'url:https://example.org/review/1', 'supports': 'SUPPORT'}], 'attributed_to': 'Test curator'}
 
 
 def write(path, data):

@@ -204,6 +204,55 @@ classes:
       notes:
         description: Interpretation, spatial scope, coordinate conversion, or limitations.
 
+  EvidenceItem:
+    description: >-
+      A citation that bears on a relation or mapping, with a verbatim quote from
+      the source. linkml-reference-validator checks the quote against the cached
+      source text; a paraphrase fails. The shape is mechmaker's.
+    attributes:
+      reference:
+        description: >-
+          The cited source as a CURIE, such as PMID:39487157 or url:https://...
+          Prefixes beyond the validator's own are in
+          .linkml-reference-validator-sources.yaml.
+        pattern: '^[A-Za-z][A-Za-z0-9_]*:[^\s]+$'
+        required: true
+        implements:
+          - linkml:authoritative_reference
+      reference_title:
+        description: Title of the cited source, exactly as cached; absent if the source has none.
+      supports:
+        description: Which way the evidence cuts relative to the claim.
+        range: EvidenceSupportEnum
+        required: true
+      snippet:
+        description: >-
+          An exact quote from the cited source; "..." joins two exact spans.
+          Required in curated files unless full_text_request says why there is
+          none. Assembled variable mappings omit it to save space.
+        implements:
+          - linkml:excerpt
+      explanation:
+        description: How the quote bears on the claim, when that is not obvious.
+      full_text_request:
+        description: Marks a claim whose support has not been found in the cited source.
+        range: FullTextRequest
+        inlined: true
+
+  FullTextRequest:
+    description: A request for someone to find or check support that the cached source text lacks.
+    attributes:
+      reason:
+        range: FullTextRequestReason
+        required: true
+      note:
+        description: What to look for, in a sentence.
+      requested_by:
+        description: GitHub login of the person, or harness name of the agent, who asked.
+      status:
+        description: Absent means OPEN.
+        range: FullTextRequestStatus
+
   Location:
     description: A geographic location; coordinates may be omitted when only a region is verified.
     attributes:
@@ -454,9 +503,12 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        description: URLs documenting the mapping assertion, not just term existence.
-        range: uri
+        description: >-
+          Checked quotes for the mapping, normally one saying what the source
+          means and one defining the target. Not just proof the term exists.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       attributed_to:
@@ -536,9 +588,12 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        description: URLs documenting the correspondence, not just term existence.
-        range: uri
+        description: >-
+          Checked quotes for the mapping, normally one saying what the source
+          means and one defining the target. Not just proof the term exists.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       attributed_to:
@@ -562,6 +617,7 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
+        description: Registry records asserting the link by ID, which needs no quote.
         range: uri
         multivalued: true
         required: true
@@ -584,8 +640,10 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        range: uri
+        description: Checked quotes for this relation.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       inferred:
@@ -664,8 +722,10 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        range: uri
+        description: Checked quotes for this relation.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       geo_check_waiver:
@@ -862,6 +922,37 @@ classes:
         required: true
 
 enums:
+
+  EvidenceSupportEnum:
+    description: Direction of an evidence item relative to its claim.
+    permissible_values:
+      SUPPORT:
+        description: The source supports the claim.
+      REFUTE:
+        description: The source contradicts the claim.
+      PARTIAL:
+        description: The source supports the claim in part or with caveats.
+      NO_EVIDENCE:
+        description: The source is relevant but does not bear on the claim.
+      WRONG_STATEMENT:
+        description: The cited statement was found to be wrong. Kept for provenance.
+
+  FullTextRequestReason:
+    description: What a request needs the source for.
+    permissible_values:
+      VERIFY_SNIPPET_IN_CONTEXT:
+        description: Read the snippet in context, to confirm it says what the claim needs.
+      FIND_SUPPORT:
+        description: Find a quote that supports the claim, which the cached text lacks.
+      CHECK_FIGURES_TABLES:
+        description: Check a figure or table that the claim rests on.
+
+  FullTextRequestStatus:
+    permissible_values:
+      OPEN:
+        description: Waiting for someone to look.
+      UNOBTAINABLE:
+        description: No one can get the source text. Not retried.
 
   DataAvailabilityEnum:
     permissible_values:

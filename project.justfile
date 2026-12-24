@@ -66,8 +66,12 @@ validate-terms *ARGS:
   just validate-terms-schema {{ARGS}}
   just validate-terms-data {{ARGS}}
 
-# Validate quoted evidence against fetched, reviewed source text
-validate-references: build-db
+# Check every quote in the curated files against its cached source; offline, no assembly
+validate-quotes:
+  uv run python -m site_kb.scripts.check_evidence
+
+# Validate quoted evidence in the curated files and in the assembled database
+validate-references: validate-quotes build-db
   uv run linkml-reference-validator validate data db/sites/sites.yaml --schema src/site_kb/schema/site_kb.yaml --target-class SiteCollection --config .linkml-reference-validator.yaml --no-full-text
 
 # Fetch a reference for review; --no-cache explicitly refreshes it

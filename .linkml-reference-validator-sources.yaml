@@ -1,0 +1,34 @@
+# Reference sources beyond the validator's built-in ones (DOI:, PMID:, url:, file:),
+# in mechmaker's format. Each fetches one record from an API and keeps only the
+# text a quote needs, so the committed cache stays small.
+sources:
+  # NEON_PRODUCT:<product code>. The data portal's product page is rendered by
+  # JavaScript, so quotes come from the API behind it.
+  NEON_PRODUCT:
+    url_template: "https://data.neonscience.org/api/v0/products/{id}"
+    fields:
+      title: "$.data.productName"
+      content: "$.data.productDescription"
+  # The longer abstract of the same product.
+  NEON_PRODUCT_ABSTRACT:
+    url_template: "https://data.neonscience.org/api/v0/products/{id}"
+    fields:
+      title: "$.data.productName"
+      content: "$.data.productAbstract"
+  # The sampling design of the same product.
+  NEON_PRODUCT_DESIGN:
+    url_template: "https://data.neonscience.org/api/v0/products/{id}"
+    fields:
+      title: "$.data.productName"
+      content: "$.data.productDesignDescription"
+  # ENVO:<local id>, the definition and comments in OLS.
+  ENVO:
+    url_template: "https://www.ebi.ac.uk/ols4/api/ontologies/envo/terms?obo_id=ENVO:{id}"
+    fields:
+      title: "$._embedded.terms[0].label"
+      content: "$._embedded.terms[0].description"
+  # ENVTHES:<number>, a concept in the LTER Europe thesaurus used by DEIMS.
+  ENVTHES:
+    url_template: "https://vocabs.lter-europe.net/rest/v1/EnvThes/data?uri=http://vocabs.lter-europe.net/EnvThes/{id}&format=application/json"
+    fields:
+      content: "$.graph"

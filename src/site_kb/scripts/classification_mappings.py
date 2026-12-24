@@ -3,6 +3,8 @@
 from pathlib import Path
 import yaml
 
+from site_kb.scripts.evidence import reference_url, valid_items
+
 SLOTS = {"SITE_TYPE": "site_type", "ECOSYSTEM": "ecosystem_terms", "LAND_COVER": "land_cover_terms"}
 
 
@@ -29,9 +31,8 @@ def read_classification_mappings(directory: Path) -> list[dict]:
                 raise ValueError(f"{path}: unsupported mapping relation")
             if mapping.get("origin") not in {"SOURCE", "CURATED"}:
                 raise ValueError(f"{path}: unsupported mapping origin")
-            evidence = mapping.get("evidence")
-            if not isinstance(evidence, list) or not evidence or any(not isinstance(v, str) or not v for v in evidence):
-                raise ValueError(f"{path}: mapping requires evidence URLs")
+            if not valid_items(mapping.get("evidence")):
+                raise ValueError(f"{path}: mapping requires evidence items")
             key = (mapping["source"], mapping["scheme"], mapping["value"], mapping["target_slot"], target["id"])
             if key in seen:
                 raise ValueError(f"{path}: duplicate classification mapping {key}")
@@ -67,7 +68,7 @@ def apply_classification_mappings(sites: dict[str, dict], mappings: list[dict]) 
                     pointer = f"/{slot}/{terms.index(term)}"
                 site.setdefault("evidence", []).append({
                     "supports": [pointer],
-                    "source_url": classification.get("record_url") or mapping["evidence"][0],
+                    "source_url": classification.get("record_url") or reference_url(mapping["evidence"][0]["reference"]),
                     "source_label": f"{classification['source']} {classification['scheme']}",
                     "locator": f"{classification['scheme']} = {classification['value']}"
                                + (f" ({classification['field_path']})" if classification.get("field_path") else ""),

@@ -57,7 +57,7 @@ because its box contains DEIMS's own point and conflicts only with NEON's.
 `db/curated/harmonization/lter_ngee.yaml` adds 11 `PART_OF` and one `OVERLAPS`
 relation. Candidates came from shared name words within 60 km, or points within 2 km
 or inside a DEIMS box; each was accepted only on an explicit source statement, quoted
-in its notes. No new clusters: none of these sources says two records are the same site.
+in its evidence. No new clusters: none of these sources says two records are the same site.
 
 - AmeriFlux towers: US-Ha1, US-Ha2 and US-Ha3 in Harvard Forest; US-Skr and US-Elm in
   Florida Coastal Everglades; US-GCE in Georgia Coastal Ecosystems; US-VFP in Virginia
@@ -68,9 +68,8 @@ in its notes. No new clusters: none of these sources says two records are the sa
   Luquillo LTER.
 
 US-Skr, US-Elm and US-GCE are geo-consistent. The other eight `PART_OF` relations are
-uncheckable because the whole has no boundary. Quotes were compared by script with the
-AmeriFlux and NGEE pages, archived DEIMS JSON, and cached proposal text; relations have
-no quotation field, so CI does not recheck them.
+uncheckable because the whole has no boundary. Since 2026-12-24 the quotes are evidence
+items that CI checks against cached source text (`just validate-quotes`).
 
 ### Candidates held for review
 
