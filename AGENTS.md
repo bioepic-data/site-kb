@@ -14,3 +14,6 @@
   measures them. Keep candidate profiles separate from actual site declarations.
 - Keep ingestion, curated records/crosswalks, and generated output separated as
   documented in README.md. Never hand-edit generated database or HTML output.
+- Record each curation session in `history/`: one new record for each data file or
+  import changed, scaffolded with `just new-history`. Never edit a merged record;
+  add a new one that corrects it. See history/README.md.

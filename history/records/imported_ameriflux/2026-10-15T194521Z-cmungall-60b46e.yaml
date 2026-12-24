@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_ameriflux
+  path: db/imported/ameriflux
+session:
+  id: 2026-10-15T194521Z-cmungall-60b46e
+  timestamp: '2026-10-15T19:45:21Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/1
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/80060522e8a7f7c44d9e62703a80cd99a88b4862
+  - https://github.com/bioepic-data/site-kb/commit/dae4ce7a055cb47dfbbc4724964d847dc39c1c11
+events:
+- type: CREATE
+  outcome: changed
+  summary: Imported 849 AmeriFlux sites and their variables
+  details: Site metadata for 849 sites, with 2,251 reported flux declarations and 18,580 published BASE
+    variable declarations across 610 sites. Zero-coverage variables, quality flags and timekeeping columns
+    are excluded; gap-filled and derived entries are marked. The PR reports passing schema and term validation
+    and 96 Python tests. The 96 candidate matches to other networks were reported for review, not merged,
+    and BADM/BIF files are only staged. Backfilled 2026-12-23 from PR 1; the timestamp is the first commit's.
+    The commit records no agent or model, so any agent use is unknown.

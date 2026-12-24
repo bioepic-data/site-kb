@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_neon
+  path: db/imported/neon
+session:
+  id: 2026-09-21T220833Z-cmungall-e20d47
+  timestamp: '2026-09-21T22:08:33Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/be03543e03553a85d940ba6b5bf287a85a2f420c
+events:
+- type: CREATE
+  outcome: changed
+  summary: 'First NEON import: 81 sites'
+  details: Imported all 81 NEON field sites from the NEON API. The files were first committed as db/sites/neon_*.yaml
+    and moved to db/imported/neon/ in fa38156. Site data products were not imported until PR 3. Backfilled
+    2026-12-23 from commit be03543; the timestamp is the first commit's. The commit records no agent or
+    model, so any agent use is unknown.

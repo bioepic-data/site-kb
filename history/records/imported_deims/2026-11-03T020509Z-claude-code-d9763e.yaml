@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_deims
+  path: db/imported/deims
+session:
+  id: 2026-11-03T020509Z-claude-code-d9763e
+  timestamp: '2026-11-03T02:05:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/5
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/9c427aff26f7c2da497f30ffad5bdc9d410c9ef5
+  - https://github.com/bioepic-data/site-kb/commit/df2fc6f33e68a908db6d1a85f01d685a44006b8d
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - location
+  summary: Added DEIMS bounding boxes and dropped inconsistent ones
+  details: Bounding boxes were derived from DEIMS boundary polygons by replaying the archived JSON. PR
+    review flagged Tarvisio and Lake Päijänne, and a scan then found 34 records whose box excludes their
+    own point. The importer omits those boxes and notes the distance, and the build now fails if a site's
+    point lies outside its box. The raw JSON keeps the polygons. These problems had not been reported
+    to DEIMS when the PR merged. Backfilled 2026-12-23 from PR 5; the timestamp is the first commit's.

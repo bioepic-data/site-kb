@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: harmonization_lter_ngee
+  path: db/curated/harmonization/lter_ngee.yaml
+session:
+  id: 2026-12-23T233211Z-claude-code-d0d98a
+  timestamp: '2026-12-23T23:32:11Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-6
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/6
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/6c1f43d37c0220bc885684470752cd1db683e9c0
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - relations
+  summary: Linked AmeriFlux towers and NGEE sites to DEIMS/LTER sites
+  details: 11 PART_OF and one OVERLAPS relation, each resting on a source statement quoted in its notes;
+    names or proximity alone were not enough. A one-off script found all 18 quotes, but CI does not recheck
+    them. Three containment checks pass and eight cannot be checked. 19 towers are held because their
+    pages do not state membership, and three DEIMS points lie 41 to 60 km from the towers they should
+    match. PR 6 was open, not merged, when this was written; the target file exists only on its branch.
+    Backfilled 2026-12-23 from PR 6; the timestamp is the first commit's.

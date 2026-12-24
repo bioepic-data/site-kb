@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: classification_mappings_neon
+  path: db/curated/classification_mappings/neon.yaml
+session:
+  id: 2026-10-26T013940Z-claude-code-283490
+  timestamp: '2026-10-26T01:39:40Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/3
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/2355160458be1c6614f28f9ca55e40529d4783a5
+events:
+- type: CREATE
+  outcome: changed
+  summary: Mapped NEON site classes to ENVO
+  details: 18 assertions. The ten land-cover mappings follow ENVO's own NLCD xrefs. All 81 sites gain
+    ecosystem and land-cover terms, and the 34 aquatic sites a site type. Core and Gradient Aquatic are
+    unmapped because the subtype is more specific. Backfilled 2026-12-23 from PR 3; the timestamp is the
+    first commit's.

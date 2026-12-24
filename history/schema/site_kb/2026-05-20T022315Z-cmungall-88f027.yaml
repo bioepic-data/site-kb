@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: schema
+  slug: site_kb
+  path: src/site_kb/schema/site_kb.yaml
+session:
+  id: 2026-05-20T022315Z-cmungall-88f027
+  timestamp: '2026-05-20T02:23:15Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/23f3925ce58049e957b90693db330127fce24068
+events:
+- type: CREATE
+  outcome: changed
+  summary: Created the LinkML site schema
+  details: 'Initial scaffold: the site_kb schema, DEIMS and NEON fetch scripts, justfiles and OAK validator
+    configuration, with one valid and one invalid example collection. Backfilled 2026-12-23 from commit
+    23f3925; the timestamp is the first commit''s. The commit records no agent or model, so any agent
+    use is unknown.'

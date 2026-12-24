@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_deims
+  path: db/imported/deims
+session:
+  id: 2026-09-21T220833Z-cmungall-b87bc3
+  timestamp: '2026-09-21T22:08:33Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/be03543e03553a85d940ba6b5bf287a85a2f420c
+events:
+- type: CREATE
+  outcome: changed
+  summary: 'First DEIMS import: 50 sites'
+  details: Imported 50 DEIMS sites from the DEIMS API and hardened the importer, with tests. The files
+    were first committed as db/sites/deims_*.yaml and moved to db/imported/deims/ in fa38156. This was
+    a partial import, not the full registry. Backfilled 2026-12-23 from commit be03543; the timestamp
+    is the first commit's. The commit records no agent or model, so any agent use is unknown.

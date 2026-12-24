@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2  # A pull request's merge commit and its base, for history coverage.
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -29,6 +31,11 @@ jobs:
       - name: Lint schema
         # Existing documentation and enum-naming warnings remain visible; errors fail CI.
         run: linkml-lint --ignore-warnings src/site_kb/schema
+      - name: Validate curation history
+        run: python -m site_kb.scripts.history validate
+      - name: Check curation history coverage (advisory)
+        if: github.event_name == 'pull_request'
+        run: python -m site_kb.scripts.history coverage --base HEAD^1
       - name: Check schema and Python model generation
         run: |
           gen-project --config-file config.yaml -d tmp src/site_kb/schema/site_kb.yaml

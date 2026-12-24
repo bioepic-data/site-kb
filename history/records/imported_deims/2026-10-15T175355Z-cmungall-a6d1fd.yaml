@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: imported_deims
+  path: db/imported/deims
+session:
+  id: 2026-10-15T175355Z-cmungall-a6d1fd
+  timestamp: '2026-10-15T17:53:55Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/447daac4123daf90930b83668bef5a1f0aee4806
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Imported the full DEIMS collection: 1,399 sites'
+  details: Grew the import from 50 to 1,399 sites and refreshed the source JSON snapshots in db/raw/deims/.
+    The importer and its tests were extended in the same commit. Backfilled 2026-12-23 from commit 447daac;
+    the timestamp is the first commit's. The commit records no agent or model, so any agent use is unknown.

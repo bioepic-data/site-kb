@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: wwtp_aalborg_west
+  path: db/curated/sites/wwtp_aalborg_west.yaml
+session:
+  id: 2026-09-24T023622Z-cmungall-1e00b8
+  timestamp: '2026-09-24T02:36:22Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/fa38156b31890780db4a79d82e104ef9628e97a4
+events:
+- type: CREATE
+  outcome: changed
+  summary: Curated the Aalborg West plant, Denmark
+  details: Based on BioProject PRJEB67571 and BioSample SAMEA115986499. The project's 39 full-scale transcriptomic
+    samples are kept distinct from its 140 batch-experiment samples. PR 4, open at the time of this backfill,
+    extends this record. Backfilled 2026-12-23 from commit fa38156; the timestamp is the first commit's.
+    The commit records no agent or model, so any agent use is unknown.

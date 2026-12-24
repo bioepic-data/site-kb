@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: reference_validation
+  path: .linkml-reference-validator.yaml
+session:
+  id: 2026-10-16T032138Z-cmungall-837f69
+  timestamp: '2026-10-16T03:21:38Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/2
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/de59abb1a548155d06a1dd5307969fd3f79ae044
+  - https://github.com/bioepic-data/site-kb/commit/ed6450d51030cd66255f763c3f5bd6f1aa3a3a96
+events:
+- type: CREATE
+  outcome: changed
+  summary: Checked evidence quotations against cached sources
+  details: Added linkml-reference-validator to just site and CI, with fetched text committed in references_cache/.
+    Tests confirm that a fabricated quotation and an unavailable source both fail. CI also gained schema
+    linting, model generation and example validation. Evidence without a quotation is not checked. Backfilled
+    2026-12-23 from PR 2; the timestamp is the first commit's. The commit records no agent or model, so
+    any agent use is unknown.

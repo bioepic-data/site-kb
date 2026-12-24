@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: wwtp_expansion_2026_09
+  path: db/curated/sites/wwtp_expansion_2026_09.yaml
+session:
+  id: 2026-09-28T214849Z-cmungall-3ade1a
+  timestamp: '2026-09-28T21:48:49Z'
+  actors:
+  - type: human
+    name: cmungall
+links:
+  urls:
+  - https://github.com/bioepic-data/site-kb/commit/c733277882766c3845345ef010853ac0fab2250a
+events:
+- type: CREATE
+  outcome: changed
+  summary: Curated nine plants in Hong Kong, Nanjing and Madison
+  details: 'Six Hong Kong plants, two in Nanjing, and Nine Springs in Madison, Wisconsin, from five primary
+    studies read through Europe PMC and checked against ENA run metadata. The same round added 17 shared
+    variable definitions and corrected the Tatlar sampling date note. Still unresolved: Nanopore run accessions
+    for PRJNA505617 and the RNA runs of PRJNA432264. See docs/research/wastewater-expansion-2026-09.md.
+    Backfilled 2026-12-23 from commit c733277; the timestamp is the first commit''s. The commit records
+    no agent or model, so any agent use is unknown.'
