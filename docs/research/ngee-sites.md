@@ -64,14 +64,15 @@ care because the source footprints differ:
 
 | NGEE record | Existing record | Treatment |
 | --- | --- | --- |
-| Utqiagvik (Barrow) | BARC/BEO, `deims:6b3b8511-2669-4170-8487-17e135578dad` | NGEE field-location scope overlaps the broader facility/observatory record; exact equivalence unresolved. |
-| El Verde | Luquillo Forest Dynamics Plot, `deims:d71bb3ec-11b7-49da-a246-d15120505c8d`, and Luquillo LTER | A locality, a particular plot, and a regional research program are not automatically identical. |
-| Daintree Research Observatory | Daintree SuperSite, `deims:01d7ab82-94cd-4b53-9dc3-a409c4498895` | DEIMS explicitly includes both the observatory and the Discovery Centre; retain the narrower NGEE site separately. |
+| Utqiagvik (Barrow) | BARC/BEO, `deims:6b3b8511-2669-4170-8487-17e135578dad` | NGEE field-location scope overlaps the broader facility/observatory record; exact equivalence unresolved. Linked as `OVERLAPS`. |
+| El Verde | Luquillo Forest Dynamics Plot, `deims:d71bb3ec-11b7-49da-a246-d15120505c8d`, and Luquillo LTER | A locality, a particular plot, and a regional research program are not automatically identical. The plot is linked as `PART_OF` both El Verde and Luquillo LTER. |
+| Daintree Research Observatory | Daintree SuperSite, `deims:01d7ab82-94cd-4b53-9dc3-a409c4498895` | DEIMS explicitly includes both the observatory and the Discovery Centre; retain the narrower NGEE site separately, linked as `PART_OF` the SuperSite. |
 
 No registrations, measurements, coordinates, or aliases are copied across these
 overlaps. Site counts therefore count source-scoped records, not globally
-deduplicated physical sites. A future hierarchy/reconciliation model could make
-these relationships explicit instead of relying on notes.
+deduplicated physical sites. The relations are curated in
+`db/curated/harmonization/lter_ngee.yaml`; see
+[site harmonization](site-harmonization.md).
 
 ## Deliberately absent claims
 
