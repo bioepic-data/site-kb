@@ -1,0 +1,7 @@
+---
+reference_id: ENVTHES:10011
+extractor_version: 1
+content_type: abstract_only
+---
+
+[{'uri': 'http://vocabs.lter-europe.net/EnvThes/', 'type': ['owl:Ontology', 'skos:ConceptScheme'], 'prefLabel': {'lang': 'en', 'value': 'EnvThes'}}, {'uri': 'http://vocabs.lter-europe.net/EnvThes/10011', 'type': 'skos:Concept', 'dct:created': {'type': 'http://www.w3.org/2001/XMLSchema#date', 'value': '2014-10-30'}, 'dct:creator': {'lang': 'en', 'value': 'herbert.schentz@umweltbundesamt.at'}, 'dct:modified': {'type': 'http://www.w3.org/2001/XMLSchema#date', 'value': '2018-07-02'}, 'altLabel': {'lang': 'en', 'value': 'temperature of lake'}, 'broader': {'uri': 'http://vocabs.lter-europe.net/EnvThes/20935'}, 'skos:definition': {'lang': 'en', 'value': '[ECSO] Objective comparative measure of hot or cold of water in lake'}, 'exactMatch': {'uri': 'http://purl.dataone.org/odo/ECSO_00001231'}, 'inScheme': {'uri': 'http://vocabs.lter-europe.net/EnvThes/'}, 'prefLabel': {'lang': 'en', 'value': 'lake temperature'}}, {'uri': 'http://vocabs.lter-europe.net/EnvThes/20935', 'type': 'skos:Concept', 'narrower': {'uri': 'http://vocabs.lter-europe.net/EnvThes/10011'}, 'prefLabel': {'lang': 'en', 'value': 'variable'}}]

@@ -285,7 +285,7 @@ HTTP-success responses containing API error objects are rejected.
 
 `Variable.mappings` holds separately attributed assertions: source registry and ID,
 optional source label, target ontology ID and label, mapping relation, origin, and
-evidence URLs. Optional attribution, assertion date, and notes capture rationale.
+[quoted evidence](#reference-validation). Optional attribution, assertion date, and notes capture rationale.
 `origin: SOURCE` distinguishes an upstream crosswalk from `origin: CURATED` for our
 mapping. Both assertions can be retained when they disagree. Relations are directed
 source → target: `EXACT`, `CLOSE`, `BROAD` (target broader), `NARROW` (target narrower),
@@ -437,24 +437,53 @@ marked; the new evidence model does not retroactively verify those coordinates.
 
 ## Reference validation
 
-`just validate-references` rebuilds the collection and runs
-`linkml-reference-validator` against quotations in `Site.evidence`. It is also
-required by `just site` and the Pages CI workflow. The schema marks `source_url`
-as `linkml:authoritative_reference` and `quotation` as `linkml:excerpt`.
-`source_label` is a curator-written display label, not an exact bibliographic
-source title.
+Relations, crosswalks and `Site.evidence` carry verbatim quotes, and
+`linkml-reference-validator` checks that each quote occurs in its cached source.
+The approach is mechmaker's: the same validator, cache, custom-source file and
+evidence fields.
+
+```bash
+just validate-quotes       # curated files only, offline, a few seconds; runs in CI
+just validate-references   # the same, then the assembled database
+```
+
+A relation or mapping lists `evidence` items:
+
+```yaml
+evidence:
+- reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Skr
+  reference_title: AmeriFlux
+  supports: SUPPORT        # or PARTIAL, REFUTE, NO_EVIDENCE, WRONG_STATEMENT
+  snippet: Also referred to as site SRS6 of the Florida Coastal Everglades LTER program
+```
+
+- `snippet` must be copied from the source. `...` joins two exact spans; text in
+  square brackets is ignored. Explain in `explanation`, never in the snippet.
+- `reference` is `url:`, `PMID:`, `DOI:` or `file:` (a snapshot in `db/raw/`), or a
+  prefix from `.linkml-reference-validator-sources.yaml`: `NEON_PRODUCT:`,
+  `NEON_PRODUCT_ABSTRACT:`, `NEON_PRODUCT_DESIGN:`, `ENVO:` and `ENVTHES:`.
+- If the source does not state the claim, do not reach for a quote. Leave out
+  `snippet`, set `supports: NO_EVIDENCE` and add a `full_text_request` with
+  `reason: FIND_SUPPORT` and a `note` saying where to look.
+
+The build fails if a quote is not in its source, a source is not cached, a title
+differs from the cached one, or a claim has neither a supporting quote nor a request.
+Cluster members keep plain URLs: a registry asserts those links by ID.
+Assembled variable mappings keep references but not snippets, because each mapping
+is repeated at every site that uses it.
+
+In `Site.evidence`, the source is `source_url` and the quote is `quotation`.
+`source_label` is a curator-written display label, not an exact title.
 
 Fetched public source text is committed under `references_cache/`, following the
 [mechmaker workflow](https://github.com/monarch-initiative/mechmaker/blob/main/template/justfile.jinja).
-The validator uses the reviewed cached text without silently refreshing it. A
-missing cache entry may be fetched; unavailable sources and unsupported prefixes
-are errors, never skips. To fetch and inspect a new source:
+The validator uses the reviewed cached text without silently refreshing it. To fetch and inspect a new source:
 
 ```bash
 just fetch-reference 'https://example.org/source.pdf'
 # Explicitly refresh a source when reviewing upstream changes:
 just fetch-reference 'https://example.org/source.pdf' --no-cache
-just validate-references
+just validate-quotes
 ```
 
 Never write reference-cache text from the quotation being tested. Review fetched
@@ -463,7 +492,7 @@ for substring matching; it does not verify the locator, coordinate conversion,
 spatial equivalence, or whether an excerpt supports the scientific claim.
 
 The NGEE import currently has **five automatically checked quotations**. Evidence
-entries without a quotation remain source citations and are labeled accordingly
+entries on sites without a quotation remain source citations and are labeled accordingly
 in HTML; a successful run does not mean those claims were checked. Tests assert
 the five comparisons actually occur offline and that a fabricated quotation and
 an unavailable source fail. Term checks remain a separate required validation.

@@ -40,3 +40,6 @@ Thumbs.db
 # Environment
 .env
 *.env.local
+
+# file: sources are read from the repository; the validator also caches a copy.
+references_cache/file_*

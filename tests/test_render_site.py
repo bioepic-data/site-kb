@@ -93,7 +93,7 @@ def test_source_and_curated_crosswalk_are_rendered_separately(tmp_path):
         'record_url': 'https://example.org/record', 'field_path': '/properties/0'}]}]}
     mapping = {'source': 'DEIMS', 'source_id': 'http://example.org/source',
         'source_name': 'Soil parameter', 'target': {'id': 'BERVO:9999999', 'label': 'Synthetic test concept'},
-        'relation': 'BROAD', 'origin': 'CURATED', 'evidence': ['https://example.org/review']}
+        'relation': 'BROAD', 'origin': 'CURATED', 'evidence': [{'reference': 'url:https://example.org/review', 'supports': 'SUPPORT'}]}
     (imported / 'example.yaml').write_text(yaml.safe_dump({'sites': [site]}))
     (curated / 'variable_mappings/example.yaml').write_text(yaml.safe_dump({'mappings': [mapping]}))
     render(output, imported, curated)

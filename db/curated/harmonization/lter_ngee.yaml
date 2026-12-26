@@ -1,136 +1,192 @@
 # Reviewed links beyond NEON: AmeriFlux towers and NGEE locations within or overlapping
 # DEIMS/LTER sites. Each relation rests on an explicit source statement, quoted in its
-# notes (read 2026-12-23), not on proximity or a shared name. Candidates left out, and
-# why, are listed in docs/research/site-harmonization.md.
+# evidence, not on proximity or a shared name. Candidates left out, and why, are listed
+# in docs/research/site-harmonization.md.
 relations:
 - subject: site_kb:ameriflux-us-ha1
   predicate: PART_OF
   object: site_kb:deims-harvard_forest_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-Ha1
-  - https://deims.org/2eb3d86b-453c-4b27-9e26-8342fed912db
-  notes: >-
-    AmeriFlux: "The Harvard Forest tower is on land owned by Harvard University. The site is
-    designated as an LTER site." Its acknowledgment says the tower "was a part of the Harvard
-    Forest LTER site supported by the National Science Foundation (DEB-1832210) up until 2025";
-    the relation records location in the forest, not current LTER funding.
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Ha1
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: The Harvard Forest tower is on land owned by Harvard University. The site is designated as
+      an LTER site.
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Ha1
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: was a part of the Harvard Forest LTER site supported by the National Science Foundation (DEB-1832210)
+      up until 2025
+  - &id001
+    reference: file:db/raw/deims/2eb3d86b-453c-4b27-9e26-8342fed912db.json
+    supports: PARTIAL
+    snippet: The Harvard Forest is a collection of five properties, totaling about 1500 hectares, in Petersham,
+      Massachusetts.
+    explanation: Describes the whole; does not mention the part.
+  notes: The relation records location in the forest, not current LTER funding.
 - subject: site_kb:ameriflux-us-ha2
   predicate: PART_OF
   object: site_kb:deims-harvard_forest_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-Ha2
-  - https://deims.org/2eb3d86b-453c-4b27-9e26-8342fed912db
-  notes: >-
-    AmeriFlux acknowledgment: "is a part of the Harvard Forest LTER site supported by the
-    National Science Foundation (DEB-1237491)".
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Ha2
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: is a part of the Harvard Forest LTER site supported by the National Science Foundation (DEB-1237491)
+  - *id001
 - subject: site_kb:ameriflux-us-ha3
   predicate: PART_OF
   object: site_kb:deims-harvard_forest_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-Ha3
-  - https://deims.org/2eb3d86b-453c-4b27-9e26-8342fed912db
-  notes: >-
-    AmeriFlux acknowledgment: "is a part of the Harvard Forest LTER site supported by the
-    National Science Foundation". AmeriFlux places the tower "approximately 250 m away from US-Ha1".
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Ha3
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: is a part of the Harvard Forest LTER site supported by the National Science Foundation
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Ha3
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: approximately 250 m away from US-Ha1
+  - *id001
 - subject: site_kb:ameriflux-us-skr
   predicate: PART_OF
   object: site_kb:deims-florida_coastal_everglades_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-Skr
-  - https://deims.org/e3c6768b-ae4b-4069-aecb-7385438af452
-  notes: >-
-    AmeriFlux: "Also referred to as site SRS6 of the Florida Coastal Everglades LTER program".
-    Not linked to the separate DEIMS record Shark River Slough, whose point is about 57 km away
-    and which has no abstract or boundary.
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Skr
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: Also referred to as site SRS6 of the Florida Coastal Everglades LTER program
+  - &id002
+    reference: file:db/raw/deims/e3c6768b-ae4b-4069-aecb-7385438af452.json
+    supports: PARTIAL
+    snippet: The majority of Florida Coastal Everglades LTER sites are located in freshwater marsh, estuarine
+      mangroves, seagrass estuary ecosystems in Everglades National Park.
+    explanation: Describes the whole; does not mention the part.
+  notes: Not linked to the separate DEIMS record Shark River Slough, whose point is about 57 km away and
+    which has no abstract or boundary.
 - subject: site_kb:ameriflux-us-elm
   predicate: PART_OF
   object: site_kb:deims-florida_coastal_everglades_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-Elm
-  - https://deims.org/e3c6768b-ae4b-4069-aecb-7385438af452
-  notes: >-
-    AmeriFlux image caption: "Flux tower US-ELM (FCE LTER SRS2) amongst the ridge and slough
-    marshes of the Everglades."
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-Elm
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: Flux tower US-ELM (FCE LTER SRS2) amongst the ridge and slough marshes of the Everglades.
+    explanation: Image caption on the AmeriFlux page.
+  - *id002
 - subject: site_kb:ameriflux-us-gce
   predicate: PART_OF
   object: site_kb:deims-georgia_coastal_ecosystems_lter_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-GCE
-  - https://deims.org/2ff30374-ab93-4cc9-9ed3-199d3f81e1b8
-  notes: >-
-    AmeriFlux names the site "Georgia Coastal Ecosystems LTER Flux Tower" and places it in
-    "salt marsh on the interior of Sapelo Island". DEIMS: "The primary study area encompasses the
-    estuaries, sounds and marsh complexes surrounding Sapelo Island."
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-GCE
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: AmeriFlux BASE US-GCE Georgia Coastal Ecosystems LTER Flux Tower
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-GCE
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: salt marsh on the interior of Sapelo Island
+  - reference: file:db/raw/deims/2ff30374-ab93-4cc9-9ed3-199d3f81e1b8.json
+    supports: SUPPORT
+    snippet: The primary study area encompasses the estuaries, sounds and marsh complexes surrounding
+      Sapelo Island.
 - subject: site_kb:ameriflux-us-vfp
   predicate: PART_OF
   object: site_kb:deims-virginia_coast_reserve_lter_-_united_states_of_america
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-VFP
-  - https://deims.org/263e8218-04fd-415c-8c68-46ed2a181b38
-  notes: >-
-    AmeriFlux: "This marsh is on the Virginia Coast Reserve" and "This site is a member of the
-    LTER Network." The DEIMS point (37.5, -75.1667) lies about 60 km from the tower, although
-    DEIMS describes a barrier-island, lagoon and mainland landscape; its longitude needs review.
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-VFP
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: This marsh is on the Virginia Coast Reserve
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-VFP
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: This site is a member of the LTER Network.
+  - reference: file:db/raw/deims/263e8218-04fd-415c-8c68-46ed2a181b38.json
+    supports: PARTIAL
+    snippet: the mosaic of transitions and steady-state systems that comprise the barrier-island/lagoon/mainland
+      landscape of the Eastern Shore of Virginia
+    explanation: Describes the whole; does not mention the part.
+  notes: The DEIMS point (37.5, -75.1667) lies about 60 km from the tower, although DEIMS describes a
+    barrier-island, lagoon and mainland landscape; its longitude needs review.
 - subject: site_kb:ameriflux-us-ngb
   predicate: PART_OF
   object: site_kb:deims-barrow_arctic_research_center_and_barrow_environmental_observatory_-_united_stat
   origin: CURATED
   evidence:
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-NGB
-  - https://deims.org/6b3b8511-2669-4170-8487-17e135578dad
-  notes: >-
-    AmeriFlux: "This site measures greenhouse gasses and meteorological variables at the Barrow
-    Environmental Observatory (BEO) as part of the Next-Generation Ecosystem Experiment - Arctic."
-    The DEIMS record covers the observatory together with the research center.
+  - reference: url:https://ameriflux.lbl.gov/sites/siteinfo/US-NGB
+    reference_title: AmeriFlux
+    supports: SUPPORT
+    snippet: This site measures greenhouse gasses and meteorological variables at the Barrow Environmental
+      Observatory (BEO) as part of the Next-Generation Ecosystem Experiment - Arctic.
+  - reference: file:db/raw/deims/6b3b8511-2669-4170-8487-17e135578dad.json
+    supports: PARTIAL
+    snippet: The Barrow Arctic Research Center and Barrow Environmental Observatory are managed by UIC
+      Science
+    explanation: The DEIMS record covers the observatory together with the research center.
 - subject: site_kb:ngee-arctic-utqiagvik
   predicate: OVERLAPS
   object: site_kb:deims-barrow_arctic_research_center_and_barrow_environmental_observatory_-_united_stat
   origin: CURATED
   evidence:
-  - https://ngee-arctic.ornl.gov/summary
-  - https://ameriflux.lbl.gov/sites/siteinfo/US-NGB
-  - https://deims.org/6b3b8511-2669-4170-8487-17e135578dad
-  notes: >-
-    NGEE Arctic describes its landscape as "on the coastal plain at the Barrow Environmental
-    Observatory (BEO) outside of Utqiaġvik, Alaska". Neither source gives a boundary, so neither
-    containment nor identity is asserted.
+  - reference: url:https://ngee-arctic.ornl.gov/summary
+    reference_title: Summary | NGEE Arctic
+    supports: SUPPORT
+    snippet: on the coastal plain at the Barrow Environmental Observatory (BEO) outside of Utqiaġvik,
+      Alaska
+  - reference: file:db/raw/deims/6b3b8511-2669-4170-8487-17e135578dad.json
+    supports: PARTIAL
+    snippet: The Barrow Arctic Research Center and Barrow Environmental Observatory are managed by UIC
+      Science
+    explanation: The DEIMS record covers the observatory together with the research center.
+  notes: Neither source gives a boundary, so neither containment nor identity is asserted.
 - subject: site_kb:ngee-tropics-daintree
   predicate: PART_OF
   object: site_kb:deims-tern_far_north_queensland_rainforest_supersite_-_daintree_-_australia
   origin: CURATED
   evidence:
-  - https://deims.org/01d7ab82-94cd-4b53-9dc3-a409c4498895
-  - https://ngee-tropics.lbl.gov/research/field/
-  notes: >-
-    DEIMS: "The Daintree node comprises two sites (i) the Daintree Rainforest Observatory (DRO) at
-    Cape Tribulation" and (ii) research facilities at the Daintree Discovery Centre. NGEE Tropics
-    calls the James Cook University facility the Daintree Research Observatory.
+  - reference: file:db/raw/deims/01d7ab82-94cd-4b53-9dc3-a409c4498895.json
+    supports: SUPPORT
+    snippet: The Daintree node comprises two sites (i) the Daintree Rainforest Observatory (DRO) at Cape
+      Tribulation
+  - reference: url:https://ngee-tropics.lbl.gov/research/field/
+    reference_title: Field - NGEE–Tropics
+    supports: PARTIAL
+    snippet: The Daintree Research Observatory is located in a tropical rainforest in Queensland, Australia,
+      and is operated by the James Cook University.
+    explanation: NGEE Tropics uses a different name for the same facility.
+  notes: The second site of the node is the research facilities at the Daintree Discovery Centre.
 - subject: site_kb:deims-luquillo_forest_dynamics_plot_-_puerto_rico
   predicate: PART_OF
   object: site_kb:ngee-tropics-el-verde
   origin: CURATED
   evidence:
-  - https://ngee-tropics.lbl.gov/wp-content/uploads/sites/16/2020/01/NGEE-TROPICS-Phase-2-Proposal_Final_distributable.pdf#page=53
-  - https://deims.org/d71bb3ec-11b7-49da-a246-d15120505c8d
-  notes: >-
-    NGEE Tropics Phase 2 proposal, printed p. 45: "Located at El Verde, the Luquillo Forest
-    Dynamics Plot is a 16ha, long-term observational site for forest dynamics". DEIMS says the
-    plot is "located near El Verde Field Station"; the whole here is the El Verde research
-    locality, not the station buildings.
+  - reference: url:https://ngee-tropics.lbl.gov/wp-content/uploads/sites/16/2020/01/NGEE-TROPICS-Phase-2-Proposal_Final_distributable.pdf#page=53
+    supports: SUPPORT
+    snippet: Located at El Verde, the Luquillo Forest Dynamics Plot is a 16ha, long-term observational
+      site for forest dynamics
+    explanation: Printed p. 45.
+  - reference: file:db/raw/deims/d71bb3ec-11b7-49da-a246-d15120505c8d.json
+    supports: PARTIAL
+    snippet: located near El Verde Field Station
+    explanation: Near the station buildings, not in them.
+  notes: The whole here is the El Verde research locality, not the station buildings.
 - subject: site_kb:deims-luquillo_forest_dynamics_plot_-_puerto_rico
   predicate: PART_OF
   object: site_kb:deims-luquillo_long-term_ecological_research_-_puerto_rico
   origin: CURATED
   evidence:
-  - https://ngee-tropics.lbl.gov/wp-content/uploads/sites/16/2020/01/NGEE-TROPICS-Phase-2-Proposal_Final_distributable.pdf#page=53
-  - https://deims.org/bd0b5bcf-4f2e-4038-8275-629ffa5bf2aa
-  notes: >-
-    NGEE Tropics Phase 2 proposal, printed p. 45: the plot "is part of the Luquillo LTER and
-    ForestGEO network".
+  - reference: url:https://ngee-tropics.lbl.gov/wp-content/uploads/sites/16/2020/01/NGEE-TROPICS-Phase-2-Proposal_Final_distributable.pdf#page=53
+    supports: SUPPORT
+    snippet: is part of the Luquillo LTER and ForestGEO network
+    explanation: Printed p. 45.
+  - reference: file:db/raw/deims/bd0b5bcf-4f2e-4038-8275-629ffa5bf2aa.json
+    supports: PARTIAL
+    snippet: The majority of the Luquillo Long-Term Ecological Research (LUQ) program takes place in the
+      Luquillo Mountains of Puerto Rico.
+    explanation: Describes the whole; does not mention the part.

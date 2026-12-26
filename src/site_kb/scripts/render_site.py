@@ -11,6 +11,7 @@ import yaml
 
 from site_kb.scripts.bervo_view import build_bervo_view
 from site_kb.scripts.build_db import assemble, read_records
+from site_kb.scripts.evidence import reference_url
 
 app = typer.Typer()
 ASSETS = Path(__file__).resolve().parents[1] / 'web'
@@ -25,6 +26,11 @@ def link(url, label):
     if parsed.scheme not in ('https', 'http') or not parsed.netloc:
         return esc(label)
     return f'<a href="{esc(url)}" rel="noreferrer">{esc(label)} ↗</a>'
+
+
+def evidence_links(evidence):
+    urls = dict.fromkeys(reference_url(item['reference']) for item in evidence)
+    return ' · '.join(link(url, urlsplit(url).netloc) for url in urls)
 
 
 def prose(value):
@@ -111,7 +117,7 @@ def variable_provenance(variable):
                 fields += f'<dt>{label}</dt><dd>{esc(source[key])}</dd>'
         result += f'<dl>{fields}</dl>'
     for mapping in variable.get('mappings', []):
-        result += f'<div class="mapping"><strong>{esc(mapping["origin"].capitalize())} crosswalk</strong><p>{link(mapping["source_id"], mapping.get("source_name", mapping["source_id"]))} → {esc(mapping["relation"])} → {term(mapping["target"])}</p><p>Evidence: ' + ' · '.join(link(url, urlsplit(url).netloc) for url in mapping['evidence']) + '</p>'
+        result += f'<div class="mapping"><strong>{esc(mapping["origin"].capitalize())} crosswalk</strong><p>{link(mapping["source_id"], mapping.get("source_name", mapping["source_id"]))} → {esc(mapping["relation"])} → {term(mapping["target"])}</p><p>Evidence: ' + evidence_links(mapping['evidence']) + '</p>'
         if mapping.get('attributed_to'):
             result += f'<p>Attributed to {esc(mapping["attributed_to"])}</p>'
         if mapping.get('asserted_on'):
@@ -133,9 +139,10 @@ def relations_panel(site):
     for relation in sorted(site.get('relations', []), key=lambda r: (r['predicate'], r['object_name'].casefold())):
         check = f' {badge(GEO_CHECKS[relation["geo_check"]], "neutral")}' if relation.get('geo_check') else ''
         inferred = ' <span class="muted">(inverse of a curated assertion)</span>' if relation.get('inferred') else ''
-        evidence = ' · '.join(link(url, urlsplit(url).netloc) for url in relation['evidence'])
+        evidence = evidence_links(relation['evidence'])
+        quotes = ''.join(f'<blockquote>{esc(e["snippet"])}</blockquote>' for e in relation['evidence'] if e.get('snippet'))
         notes = f'<p>{prose(relation["notes"])}</p>' if relation.get('notes') else ''
-        items.append(f'<article class="registration"><strong>{esc(PREDICATES[relation["predicate"]])}</strong>{check}<p><a href="{slug(relation["object"])}.html">{esc(relation["object_name"])}</a>{inferred}</p><p class="muted">{esc(relation["origin"].capitalize())} · {evidence}</p>{notes}</article>')
+        items.append(f'<article class="registration"><strong>{esc(PREDICATES[relation["predicate"]])}</strong>{check}<p><a href="{slug(relation["object"])}.html">{esc(relation["object_name"])}</a>{inferred}</p><p class="muted">{esc(relation["origin"].capitalize())} · {evidence}</p>{quotes}{notes}</article>')
     return '<section class="panel"><h2>Related sites</h2>' + ''.join(items) + '</section>' if items else ''
 
 

@@ -1,0 +1,7 @@
+---
+reference_id: ENVTHES:22278
+extractor_version: 1
+content_type: abstract_only
+---
+
+[{'uri': 'http://vocabs.lter-europe.net/EnvThes/', 'type': ['owl:Ontology', 'skos:ConceptScheme'], 'prefLabel': {'lang': 'en', 'value': 'EnvThes'}}, {'uri': 'http://vocabs.lter-europe.net/EnvThes/20935', 'type': 'skos:Concept', 'narrower': {'uri': 'http://vocabs.lter-europe.net/EnvThes/22278'}, 'prefLabel': {'lang': 'en', 'value': 'variable'}}, {'uri': 'http://vocabs.lter-europe.net/EnvThes/22278', 'type': 'skos:Concept', 'dct:created': {'type': 'http://www.w3.org/2001/XMLSchema#date', 'value': '2016-03-31'}, 'dct:creator': {'lang': 'en', 'value': 'herbert.schentz@umweltbundesamt.at'}, 'dct:modified': {'type': 'http://www.w3.org/2001/XMLSchema#date', 'value': '2026-12-03'}, 'altLabel': {'lang': 'en', 'value': 'temperature of soil'}, 'broader': {'uri': 'http://vocabs.lter-europe.net/EnvThes/20935'}, 'skos:definition': {'lang': 'en', 'value': '[ENVO] The temperature of some soil.'}, 'exactMatch': [{'uri': 'https://vocab.lternet.edu/vocab/vocab/?tema=530'}, {'uri': 'http://purl.obolibrary.org/obo/ENVO_09200012'}, {'uri': 'http://aims.fao.org/aos/agrovoc/c_7197'}], 'inScheme': {'uri': 'http://vocabs.lter-europe.net/EnvThes/'}, 'prefLabel': {'lang': 'en', 'value': 'soil temperature'}, 'skos:scopeNote': {'lang': 'en', 'value': 'US LTER controlled vocabulary'}}]

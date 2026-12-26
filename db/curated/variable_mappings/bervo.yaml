@@ -8,8 +8,17 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://doi.org/10.1038/s41598-024-76773-4#Tab3
+  - reference: PMID:39487157
+    reference_title: Resistome analysis of wastewater treatment plants in Agadir city,
+      Morocco, using a metagenomics approach.
+    supports: SUPPORT
+    snippet: In-situ measurements of physicochemical parameters encompassed temperature,
+      pH, conductivity, salinity, and dissolved oxygen.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000261 name: pH def: "A logarithmic scale that measures
+      the acidity or alkalinity of aqueous solutions, ranging from 0 to 14 with 7
+      representing neutrality.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The measured property agrees with the BERVO definition.
@@ -22,8 +31,17 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://doi.org/10.1038/s41598-024-76773-4#Tab3
+  - reference: PMID:39487157
+    reference_title: Resistome analysis of wastewater treatment plants in Agadir city,
+      Morocco, using a metagenomics approach.
+    supports: SUPPORT
+    snippet: In-situ measurements of physicochemical parameters encompassed temperature,
+      pH, conductivity, salinity, and dissolved oxygen.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000348 name: Conductivity def: "A measure of a material''s
+      ability to conduct electrical current, primarily determined by dissolved ion
+      concentration and mobility.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The measured property agrees with the BERVO definition.
@@ -36,8 +54,17 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://doi.org/10.1038/s41598-024-76773-4#Tab3
+  - reference: PMID:39487157
+    reference_title: Resistome analysis of wastewater treatment plants in Agadir city,
+      Morocco, using a metagenomics approach.
+    supports: SUPPORT
+    snippet: In-situ measurements of physicochemical parameters encompassed temperature,
+      pH, conductivity, salinity, and dissolved oxygen.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000427 name: Salinity def: "The concentration of dissolved
+      salts in a solution, typically expressed in parts per thousand or practical
+      salinity units.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The measured property agrees with the BERVO definition.
@@ -50,8 +77,16 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://doi.org/10.1038/s41598-024-76773-4#Tab3
+  - reference: PMID:39487157
+    reference_title: Resistome analysis of wastewater treatment plants in Agadir city,
+      Morocco, using a metagenomics approach.
+    supports: SUPPORT
+    snippet: Turbidity was assessed using a turbidimeter
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000294 name: Turbidity def: "A measure of the cloudiness
+      or haziness of water caused by suspended particles that scatter and absorb light
+      passing through the water column.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The measured property agrees with the BERVO definition.
@@ -64,8 +99,17 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://doi.org/10.1038/s41598-024-76773-4#Tab3
+  - reference: PMID:39487157
+    reference_title: Resistome analysis of wastewater treatment plants in Agadir city,
+      Morocco, using a metagenomics approach.
+    supports: SUPPORT
+    snippet: In-situ measurements of physicochemical parameters encompassed temperature,
+      pH, conductivity, salinity, and dissolved oxygen.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average
+      kinetic energy of particles in a substance, controlling reaction rates, phase
+      transitions, and biological processes in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: BERVO Temperature is broader than the water/treatment-specific measurement.
@@ -79,8 +123,17 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://doi.org/10.1128/msystems.01333-23
+  - reference: PMID:38411061
+    reference_title: Effects of operational parameters on bacterial communities in
+      Hong Kong and global wastewater treatment plants.
+    supports: SUPPORT
+    snippet: 'the top three important operational parameters: temperature, mean cell
+      residence time, and hydraulic retention time'
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average
+      kinetic energy of particles in a substance, controlling reaction rates, phase
+      transitions, and biological processes in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: BERVO Temperature is broader than the water/treatment-specific measurement.
@@ -94,8 +147,16 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://github.com/GenomicsStandardsConsortium/mixs/blob/0bc3c221b4a368ed7939d9a1fe4cbd8f407a221b/src/mixs/schema/mixs.yaml
+  - reference: url:https://genomicsstandardsconsortium.github.io/mixs/0001001/
+    reference_title: 'Term: pH (ph) - mixs'
+    supports: SUPPORT
+    snippet: pH measurement of the sample, or liquid portion of sample, or aqueous
+      phase of the fluid
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000261 name: pH def: "A logarithmic scale that measures
+      the acidity or alkalinity of aqueous solutions, ranging from 0 to 14 with 7
+      representing neutrality.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: Mapping concerns the described measured property; MIxS submission range and
@@ -110,8 +171,15 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://github.com/GenomicsStandardsConsortium/mixs/blob/0bc3c221b4a368ed7939d9a1fe4cbd8f407a221b/src/mixs/schema/mixs.yaml
+  - reference: url:https://genomicsstandardsconsortium.github.io/mixs/0000113/
+    reference_title: 'Term: temperature (temp) - mixs'
+    supports: SUPPORT
+    snippet: Temperature of the sample at the time of sampling
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average
+      kinetic energy of particles in a substance, controlling reaction rates, phase
+      transitions, and biological processes in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: Mapping concerns the described measured property; MIxS submission range and
@@ -126,8 +194,15 @@ mappings:
   relation: EXACT
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://github.com/GenomicsStandardsConsortium/mixs/blob/0bc3c221b4a368ed7939d9a1fe4cbd8f407a221b/src/mixs/schema/mixs.yaml
+  - reference: url:https://genomicsstandardsconsortium.github.io/mixs/0000183/
+    reference_title: 'Term: salinity (salinity) - mixs'
+    supports: SUPPORT
+    snippet: The total concentration of all dissolved salts in a liquid or solid sample.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000427 name: Salinity def: "The concentration of dissolved
+      salts in a solution, typically expressed in parts per thousand or practical
+      salinity units.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: Mapping concerns the described measured property; MIxS submission range and
@@ -142,13 +217,18 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/22035
+  - reference: ENVTHES:22035
+    supports: SUPPORT
+    snippet: The temperature of the atmosphere which represents the average kinetic
+      energy of the molecular motion in a small region
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001370 name: Air temperature def: "The temperature
+      of the ambient air at a specified height above ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
-  notes: Reviewed the preserved DEIMS source label/scope against the BERVO definition.
-    The live EnvThes definition was unavailable; CLOSE is provisional and does not
-    establish exact equivalence.
+  notes: Reviewed the DEIMS source label and scope against the BERVO definition. CLOSE
+    is provisional and does not establish exact equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/22264
   source_name: soil pH
@@ -158,13 +238,20 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/22264
+  - reference: ENVTHES:22264
+    supports: PARTIAL
+    snippet: '''altLabel'': [{''lang'': ''en'', ''value'': ''soil solution pH''},
+      {''lang'': ''en'', ''value'': ''soil pH''}'
+    explanation: EnvThes gives labels but no definition.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000882 name: Soil pH def: "The negative logarithm of
+      hydrogen ion concentration in soil solution, representing soil acidity or alkalinity
+      conditions that affect chemical reactions and biological processes.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
-  notes: Reviewed the preserved DEIMS source label/scope against the BERVO definition.
-    The live EnvThes definition was unavailable; CLOSE is provisional and does not
-    establish exact equivalence.
+  notes: Reviewed the DEIMS source label and scope against the BERVO definition. CLOSE
+    is provisional and does not establish exact equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/22278
   source_name: soil temperature
@@ -174,13 +261,17 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/22278
+  - reference: ENVTHES:22278
+    supports: SUPPORT
+    snippet: The temperature of some soil.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001477 name: Soil temperature def: "The thermal state
+      of soil at specified depths, measured in absolute temperature units.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
-  notes: Reviewed the preserved DEIMS source label/scope against the BERVO definition.
-    The live EnvThes definition was unavailable; CLOSE is provisional and does not
-    establish exact equivalence.
+  notes: Reviewed the DEIMS source label and scope against the BERVO definition. CLOSE
+    is provisional and does not establish exact equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/22313
   source_name: water temperature
@@ -190,13 +281,18 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/22313
+  - reference: ENVTHES:22313
+    supports: SUPPORT
+    snippet: any measurable characteristic related to the temperature of water
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average
+      kinetic energy of particles in a substance, controlling reaction rates, phase
+      transitions, and biological processes in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The source label specifies an aquatic context; the BERVO property is more
-    general. Live EnvThes definition unavailable; this is a conservative broader-property
-    mapping, not equivalence.
+    general. This is a conservative broader-property mapping, not equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/10011
   source_name: lake temperature
@@ -206,13 +302,18 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/10011
+  - reference: ENVTHES:10011
+    supports: SUPPORT
+    snippet: Objective comparative measure of hot or cold of water in lake
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average
+      kinetic energy of particles in a substance, controlling reaction rates, phase
+      transitions, and biological processes in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The source label specifies an aquatic context; the BERVO property is more
-    general. Live EnvThes definition unavailable; this is a conservative broader-property
-    mapping, not equivalence.
+    general. This is a conservative broader-property mapping, not equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/22089
   source_name: conductivity
@@ -222,13 +323,19 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/22089
+  - reference: ENVTHES:22089
+    supports: SUPPORT
+    snippet: The ratio of the electric current density to the electric field in a
+      material. Also known as electrical conductivity.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000348 name: Conductivity def: "A measure of a material''s
+      ability to conduct electrical current, primarily determined by dissolved ion
+      concentration and mobility.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
-  notes: Reviewed the preserved DEIMS source label/scope against the BERVO definition.
-    The live EnvThes definition was unavailable; CLOSE is provisional and does not
-    establish exact equivalence.
+  notes: Reviewed the DEIMS source label and scope against the BERVO definition. CLOSE
+    is provisional and does not establish exact equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/10308
   source_name: water salinity
@@ -238,13 +345,18 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/10308
+  - reference: ENVTHES:10308
+    supports: SUPPORT
+    snippet: Salinity is the saltiness or dissolved salt content of a body of water
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000427 name: Salinity def: "The concentration of dissolved
+      salts in a solution, typically expressed in parts per thousand or practical
+      salinity units.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
   notes: The source label specifies an aquatic context; the BERVO property is more
-    general. Live EnvThes definition unavailable; this is a conservative broader-property
-    mapping, not equivalence.
+    general. This is a conservative broader-property mapping, not equivalence.
 - source: DEIMS
   source_id: http://vocabs.lter-europe.net/EnvThes/22289
   source_name: specific conductivity
@@ -254,10 +366,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - http://vocabs.lter-europe.net/EnvThes/22289
+  - reference: ENVTHES:22289
+    supports: SUPPORT
+    snippet: conductivity relative to pure water at 25 ° C
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability
+      of a solution to conduct electrical current per unit distance, measured in siemens
+      per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-09-23'
-  notes: Reviewed the preserved DEIMS source label/scope against the BERVO definition.
-    The live EnvThes definition was unavailable; CLOSE is provisional and does not
-    establish exact equivalence.
+  notes: Reviewed the DEIMS source label and scope against the BERVO definition. CLOSE
+    is provisional and does not establish exact equivalence.

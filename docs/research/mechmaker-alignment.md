@@ -33,7 +33,7 @@ three ways:
 
 | Rank | Option | Today | Effort | Worth doing? |
 | --- | --- | --- | --- | --- |
-| 1 | Checked quotes on relations and mappings | Partly matches | Medium | Yes, first |
+| 1 | Checked quotes on relations and mappings | Done for relations and mappings | Medium | Yes, first |
 | 2 | One `just qc` gate that CI runs | Partly matches | Small | Yes |
 | 3 | Ontology roots for term fields | Partly matches | Small | Yes |
 | 4 | Curation skills in the repository | Missing | Medium | Yes |
@@ -47,6 +47,11 @@ three ways:
 | 12 | mechmaker's record browser, layout or template | Differs by design | Large | No |
 
 ### 1. Checked quotes on relations and mappings
+
+**Done 2026-12-24** for site relations and for variable and classification mappings; see
+"Reference validation" in the README. Cluster members keep plain URLs, since registries
+assert them by ID. Wastewater site claims are still unquoted. The text below is the
+original assessment.
 
 Mechs require a verbatim quote for each claim and check it against the cached
 source. Site-kb has the same validator and cache, but only `SiteEvidence` has a

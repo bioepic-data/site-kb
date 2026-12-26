@@ -12,6 +12,7 @@ from site_kb.scripts.propose_site_links import outstanding, propose, slugify
 
 ROOT = Path(__file__).parents[1]
 EVIDENCE = ["https://example.org/link"]
+QUOTED = [{"reference": "url:https://example.org/link", "supports": "SUPPORT", "snippet": "The tower is in the forest."}]
 BOX = {"west": -72.2, "south": 42.5, "east": -72.1, "north": 42.6}
 
 
@@ -114,7 +115,7 @@ def test_member_locations_must_agree_unless_waived():
 
 
 def relation(subject, obj, predicate="PART_OF", **extra):
-    return {"subject": subject, "predicate": predicate, "object": obj, "origin": "CURATED", "evidence": EVIDENCE, **extra}
+    return {"subject": subject, "predicate": predicate, "object": obj, "origin": "CURATED", "evidence": QUOTED, **extra}
 
 
 def towered(lat, lon, box=BOX):

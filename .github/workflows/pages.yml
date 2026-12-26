@@ -36,6 +36,8 @@ jobs:
       - name: Check curation history coverage (advisory)
         if: github.event_name == 'pull_request'
         run: python -m site_kb.scripts.history coverage --base HEAD^1
+      - name: Check curated quotes against their cached sources
+        run: python -m site_kb.scripts.check_evidence
       - name: Check schema and Python model generation
         run: |
           gen-project --config-file config.yaml -d tmp src/site_kb/schema/site_kb.yaml
@@ -80,7 +82,7 @@ jobs:
             [ -f "$file" ] || continue
             linkml-term-validator validate-data "$file" -s src/site_kb/schema/site_kb.yaml -t VariableMappingCollection -c conf/oak_config.yaml
           done
-      - name: Validate evidence quotations against reference cache
+      - name: Validate assembled evidence quotations against reference cache
         run: linkml-reference-validator validate data db/sites/sites.yaml --schema src/site_kb/schema/site_kb.yaml --target-class SiteCollection --config .linkml-reference-validator.yaml --no-full-text
       - name: Render static browser
         run: python -m site_kb.scripts.render_site
