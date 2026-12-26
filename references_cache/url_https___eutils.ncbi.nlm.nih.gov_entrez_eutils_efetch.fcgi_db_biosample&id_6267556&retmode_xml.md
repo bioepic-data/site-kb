@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=6267556&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Switchgrass rhizosphere and bulk soil microbial communities from Kellogg Biological Station, Michigan, USA for expression studies - roots SR-1"
+content_type: url
+---
+
+# Switchgrass rhizosphere and bulk soil microbial communities from Kellogg Biological Station, Michigan, USA for expression studies - roots SR-1
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2017-01-25T00:00:00.000" last_update="2022-10-21T10:48:18.170" submission_date="2017-01-25T08:53:19.313" id="6267556" accession="SAMN06267556">   <Ids>     <Id db="BioSample" is_primary="1">SAMN06267556</Id>     <Id db="SRA">SRS2098858</Id>     <Id db="DOE Joint Genome Institute">Gp0102498</Id>   </Ids>   <Description>     <Title>Switchgrass rhizosphere and bulk soil microbial communities from Kellogg Biological Station, Michigan, USA for expression studies - roots SR-1</Title>     <Organism taxonomy_id="939928" taxonomy_name="rhizosphere metagenome">       <OrganismName>rhizosphere metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name abbreviation="JGI" url="http://jgi.doe.gov/">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">missing</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not applicable</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA:Kellogg Biological Station, Michigan, USA</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.3912 N 85.383786 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Kellogg Biological Station, Michigan, USA</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Host-associated | Plants | Roots | Unclassified | Unclassified</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA365808">365808</Link>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/project?id=Gp0102498</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>   </Links>   <Status status="live" when="2017-01-25T08:53:19.315"/> </BioSample> </BioSampleSet>

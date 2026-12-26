@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=60994367&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-06-23T00:00:00.000" last_update="2026-09-07T04:32:10.478" submission_date="2026-06-18T13:56:06.190" id="60994367" accession="SAMN60994367">   <Ids>     <Id db="BioSample" is_primary="1">SAMN60994367</Id>     <Id db_label="Sample name">SCBI04</Id>     <Id db="SRA">SRS29609623</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>West Virginia University</Name>     <Contacts>       <Contact>         <Name>           <First>Binu Mani</First>           <Last>Tripathi</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2023-10-25</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0-15 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">352 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">terrestrial biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">temperate forest soil</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: VA, Smithsonian Conservation Biology Institute NEON</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">38.893 N 78.140 W</Attribute>     <Attribute attribute_name="community">unfractionated</Attribute>     <Attribute attribute_name="replicate">rep1</Attribute>     <Attribute attribute_name="isotopes">missing</Attribute>   </Attributes>   <Links/>   <Status status="live" when="2026-06-23T17:27:03.684"/> </BioSample> </BioSampleSet>

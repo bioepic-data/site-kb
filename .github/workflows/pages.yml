@@ -36,6 +36,8 @@ jobs:
       - name: Check curation history coverage (advisory)
         if: github.event_name == 'pull_request'
         run: python -m site_kb.scripts.history coverage --base HEAD^1
+      - name: Check curated quotes against their cached sources
+        run: python -m site_kb.scripts.check_evidence
       - name: Check schema and Python model generation
         run: |
           gen-project --config-file config.yaml -d tmp src/site_kb/schema/site_kb.yaml
@@ -62,6 +64,10 @@ jobs:
           for file in db/curated/variable_mappings/*.yaml; do
             [ -f "$file" ] || continue
             linkml-validate -s src/site_kb/schema/site_kb.yaml -C VariableMappingCollection "$file"
+          done
+          for file in db/curated/sample_links/*.yaml; do
+            [ -f "$file" ] || continue
+            linkml-validate -s src/site_kb/schema/site_kb.yaml -C SiteSampleLinkCollection "$file"
           done
           for file in db/profiles/*.yaml; do
             [ -f "$file" ] || continue

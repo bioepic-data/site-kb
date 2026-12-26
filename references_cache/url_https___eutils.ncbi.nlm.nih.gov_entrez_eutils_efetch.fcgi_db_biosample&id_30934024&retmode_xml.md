@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=30934024&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMS Environmental/Metagenome sample from aquatic metagenome
+content_type: url
+---
+
+# MIMS Environmental/Metagenome sample from aquatic metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2022-09-20T00:00:00.000" last_update="2022-09-20T12:34:18.960" submission_date="2022-09-20T11:51:04.443" id="30934024" accession="SAMN30934024">   <Ids>     <Id db="BioSample" is_primary="1">SAMN30934024</Id>     <Id db_label="Sample name">A500-16S</Id>     <Id db="SRA">SRS15174853</Id>   </Ids>   <Description>     <Title>MIMS Environmental/Metagenome sample from aquatic metagenome</Title>     <Organism taxonomy_id="1169740" taxonomy_name="aquatic metagenome">       <OrganismName>aquatic metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>1</Paragraph>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Umea University</Name>     <Contacts>       <Contact>         <Name>           <First>Li</First>           <Last>Zhao</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.water</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, water; version 6.0">MIMS.me.water.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016-10-20</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">1.5m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">ENVO_00002030</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">ENVO:00002137</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">ENVO:01000301</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Sweden: Ore estuary</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">63.51 N 19.76 E</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">500-16S</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA882391">882391</Link>   </Links>   <Status status="live" when="2022-09-20T11:51:04.442"/> </BioSample> </BioSampleSet>

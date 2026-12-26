@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=55957949&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: 317_MO
+content_type: url
+---
+
+# 317_MO
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-02-26T00:00:00.000" last_update="2026-02-27T16:21:39.603" submission_date="2026-02-26T05:35:06.897" id="55957949" accession="SAMN55957949">   <Ids>     <Id db="BioSample" is_primary="1">SAMN55957949</Id>     <Id db_label="Sample name">P3_35</Id>     <Id db="SRA">SRS28229178</Id>   </Ids>   <Description>     <Title>317_MO</Title>     <Organism taxonomy_id="1593443" taxonomy_name="wood decay metagenome">       <OrganismName>wood decay metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>sapwood at middle of downed log</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Ghent University</Name>     <Contacts>       <Contact>         <Name>           <First>Glen</First>           <Last>Dierickx</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Fagus sylvatica</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">deadwood</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-11-30</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Belgium: Sonian forest</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">50.75048444 N 4.42037699 E</Attribute>     <Attribute attribute_name="ref_biomaterial" harmonized_name="ref_biomaterial" display_name="reference for biomaterial">Sonian Forest Fagus deadwood tree ID: ZF317</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">drill and wood auger</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">freezing and homogenization</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">16 cm²</Attribute>     <Attribute attribute_name="library_sample">Library_P3_35_sample_317_MO</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1428556">1428556</Link>   </Links>   <Status status="live" when="2026-02-26T05:35:06.898"/> </BioSample> </BioSampleSet>

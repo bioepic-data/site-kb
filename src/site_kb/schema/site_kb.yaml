@@ -204,6 +204,55 @@ classes:
       notes:
         description: Interpretation, spatial scope, coordinate conversion, or limitations.
 
+  EvidenceItem:
+    description: >-
+      A citation that bears on a relation or mapping, with a verbatim quote from
+      the source. linkml-reference-validator checks the quote against the cached
+      source text; a paraphrase fails. The shape is mechmaker's.
+    attributes:
+      reference:
+        description: >-
+          The cited source as a CURIE, such as PMID:39487157 or url:https://...
+          Prefixes beyond the validator's own are in
+          .linkml-reference-validator-sources.yaml.
+        pattern: '^[A-Za-z][A-Za-z0-9_]*:[^\s]+$'
+        required: true
+        implements:
+          - linkml:authoritative_reference
+      reference_title:
+        description: Title of the cited source, exactly as cached; absent if the source has none.
+      supports:
+        description: Which way the evidence cuts relative to the claim.
+        range: EvidenceSupportEnum
+        required: true
+      snippet:
+        description: >-
+          An exact quote from the cited source; "..." joins two exact spans.
+          Required in curated files unless full_text_request says why there is
+          none. Assembled variable mappings omit it to save space.
+        implements:
+          - linkml:excerpt
+      explanation:
+        description: How the quote bears on the claim, when that is not obvious.
+      full_text_request:
+        description: Marks a claim whose support has not been found in the cited source.
+        range: FullTextRequest
+        inlined: true
+
+  FullTextRequest:
+    description: A request for someone to find or check support that the cached source text lacks.
+    attributes:
+      reason:
+        range: FullTextRequestReason
+        required: true
+      note:
+        description: What to look for, in a sentence.
+      requested_by:
+        description: GitHub login of the person, or harness name of the agent, who asked.
+      status:
+        description: Absent means OPEN.
+        range: FullTextRequestStatus
+
   Location:
     description: A geographic location; coordinates may be omitted when only a region is verified.
     attributes:
@@ -799,6 +848,105 @@ classes:
         multivalued: true
       notes:
 
+  SiteSampleLinkCollection:
+    description: >-
+      Links from sites to the sequencing projects that sampled them, found by one
+      run of the BioSample matcher. See docs/research/biosample-mining-strategy.md.
+    attributes:
+      source_url:
+        description: Bulk source that was searched.
+        range: uri
+        required: true
+      retrieved_on:
+        description: Date the bulk source was read. Sample counts are as of this date.
+        range: date
+        required: true
+      sample_links:
+        range: SiteSampleLink
+        multivalued: true
+        inlined_as_list: true
+
+  SiteSampleLink:
+    description: >-
+      Samples of one BioProject were collected at one site. The link is to the
+      project, not to each sample, and does not say that the whole project is about
+      the site. Sample attributes are not measurements or ecosystem claims about it.
+    attributes:
+      site:
+        description: ID of the assembled site, or of a source record merged into one.
+        range: uriorcurie
+        required: true
+      bioprojects:
+        description: >-
+          The linked project. JGI registers a BioProject for each sample; those are
+          grouped under gold_study, which the build requires when there are several.
+        multivalued: true
+        required: true
+        minimum_cardinality: 1
+        pattern: '^PRJ[A-Z]{2}[0-9]+$'
+      gold_study:
+        description: GOLD study shared by single-sample BioProjects.
+        pattern: '^Gs[0-9]{7}$'
+      project_title:
+        description: Title of the BioProject, or of the example sample's project in a group.
+      status:
+        description: Whether a rule or a reader accepted the link, or a reader rejected it.
+        range: SampleLinkStatusEnum
+        required: true
+      matched_name:
+        description: The site name or NEON code found in the text, normalized.
+        required: true
+      sample_count:
+        description: Samples that are both located at and named for the site; the project may have more.
+        range: integer
+        minimum_value: 1
+        required: true
+      nmdc_sample_count:
+        description: How many of sample_count NMDC already describes.
+        range: integer
+        minimum_value: 0
+        required: true
+      gold_sample_count:
+        description: How many of sample_count GOLD already describes.
+        range: integer
+        minimum_value: 0
+        required: true
+      first_collected:
+        description: Earliest collection date given, as precisely as the samples give it.
+        pattern: '^[0-9]{4}(-[0-9]{2}){0,2}$'
+      last_collected:
+        description: Latest collection date given.
+        pattern: '^[0-9]{4}(-[0-9]{2}){0,2}$'
+      example_sample:
+        description: The matching sample nearest the site's point; the evidence quotes it.
+        pattern: '^SAM(N|EA|D)[0-9]+$'
+        required: true
+      distance_km:
+        description: Computed distance from the example sample to the site's point.
+        range: float
+        minimum_value: 0
+        required: true
+      max_distance_km:
+        description: The same for the farthest matching sample.
+        range: float
+        minimum_value: 0
+        required: true
+      in_boundary:
+        description: >-
+          True if the samples are inside the site's boundary, allowing for rounded
+          coordinates; false if matched by distance, because the site has no boundary.
+        range: boolean
+        required: true
+      evidence:
+        description: Checked quotes giving the site's name and the sample's coordinates.
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+        required: true
+        minimum_cardinality: 1
+      notes:
+        description: The reader's reason, when a link was reviewed by hand.
+
   CandidateProperty:
     description: A standard field that might be relevant; not a site observation.
     attributes:
@@ -862,6 +1010,47 @@ classes:
         required: true
 
 enums:
+
+  EvidenceSupportEnum:
+    description: Direction of an evidence item relative to its claim.
+    permissible_values:
+      SUPPORT:
+        description: The source supports the claim.
+      REFUTE:
+        description: The source contradicts the claim.
+      PARTIAL:
+        description: The source supports the claim in part or with caveats.
+      NO_EVIDENCE:
+        description: The source is relevant but does not bear on the claim.
+      WRONG_STATEMENT:
+        description: The cited statement was found to be wrong. Kept for provenance.
+
+  FullTextRequestReason:
+    description: What a request needs the source for.
+    permissible_values:
+      VERIFY_SNIPPET_IN_CONTEXT:
+        description: Read the snippet in context, to confirm it says what the claim needs.
+      FIND_SUPPORT:
+        description: Find a quote that supports the claim, which the cached text lacks.
+      CHECK_FIGURES_TABLES:
+        description: Check a figure or table that the claim rests on.
+
+  FullTextRequestStatus:
+    permissible_values:
+      OPEN:
+        description: Waiting for someone to look.
+      UNOBTAINABLE:
+        description: No one can get the source text. Not retried.
+
+  SampleLinkStatusEnum:
+    description: How a sample link was decided.
+    permissible_values:
+      ACCEPTED_BY_RULE:
+        description: Location and name agree; no one has read this link.
+      ACCEPTED_BY_REVIEW:
+        description: A reader confirmed it.
+      REJECTED:
+        description: A reader found it wrong. Kept so that it is not proposed again.
 
   DataAvailabilityEnum:
     permissible_values:

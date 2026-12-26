@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=12098123&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Metagenome or environmental sample from soil metagenome
+content_type: url
+---
+
+# Metagenome or environmental sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2019-06-20T00:00:00.000" last_update="2019-06-24T11:22:17.293" submission_date="2019-06-20T04:45:10.173" id="12098123" accession="SAMN12098123">   <Ids>     <Id db="BioSample" is_primary="1">SAMN12098123</Id>     <Id db_label="Sample name">YELL-CAR</Id>     <Id db="SRA">SRS5017467</Id>   </Ids>   <Description>     <Title>Metagenome or environmental sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>soil sample</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="https://www.wsl.ch">Swiss Federal Research Institute WSL</Name>     <Contacts>       <Contact>         <Name>           <First>Samuel</First>           <Last>Gunz</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not applicable</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">soil</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-06-25</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Yellowstone National Park, Northern Range</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">44.96 N 110.43 W</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">shovel</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">storage in the cool room</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">2 kg</Attribute>   </Attributes>   <Links/>   <Status status="live" when="2019-06-20T14:43:23.364"/> </BioSample> </BioSampleSet>

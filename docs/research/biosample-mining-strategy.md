@@ -1,7 +1,7 @@
 # Mining NCBI BioSamples for sites
 
-Reviewed 2026-12-24. This is a strategy and a feasibility probe. No site record,
-schema or import changed.
+Reviewed 2026-12-24 as a strategy and a feasibility probe. The recommended choices
+were approved and piloted on 2026-12-26; see [Pilot results](#pilot-results).
 
 **Recommendation:** build it, linking sites to BioProjects rather than to
 individual samples. Match coordinates in bulk, require a second signal (the site's
@@ -278,3 +278,92 @@ The two overlap files are lists of NCBI accessions, from the
 (`insdc_biosample_identifiers`) and the project sheet of the
 [GOLD export](https://gold.jgi.doe.gov/download?mode=site_excel). The BioProject and
 package counts came from separate one-off queries and are not in the script.
+
+## Pilot results
+
+Run 2026-12-26 on all 1,399 NEON and DEIMS/LTER sites, against 6,669,078 field
+samples in that day's mirror.
+
+**The location-and-name rule is precise enough to accept links unread: 149 of 150
+were right (99.3%, 95% confidence interval 96.3–99.9%).** It finds only about one in
+five of the true links; most of the rest never name the site.
+
+| Accepted links | |
+| --- | --- |
+| Links | 456, at 142 sites (76 of the 81 NEON sites, 66 others) |
+| BioProjects | 755; 31 links group single-sample projects under a GOLD study |
+| Samples counted | 23,614 |
+| Already in NMDC / GOLD | 1,599 / 727 samples, on 87 links |
+| Read by hand / accepted by rule | 289 / 167 |
+
+They are in `db/curated/sample_links/neon_deims.yaml`. Each has a quote for the name
+and one for the coordinates, checked against the cached NCBI record. One link was read
+and rejected, and is kept so that it is not proposed again.
+
+### How precision was measured
+
+I tuned the rule on about 120 links, froze it, then labelled random links it had not
+been tuned on, reading each full BioSample record and project title. "Right" means the
+samples came from the place the site record describes. Unclear counts as not right.
+
+| Round | Rule | Right | Wrong | Unclear | Precision |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Bounding box | 141 | 6 | 3 | 94.0% |
+| 2 | Real boundary; region names dropped | 149 | 1 | 0 | 99.3% |
+
+Round 1 missed the 95% bar. Four errors were in Oak Ridge, Tennessee: inside the
+site's box, but outside its boundary. Two were on Jeju, where the text named a whole
+island and the site is one forest. The rule changed, so round 2 used new links. Its one
+error is oak grown in an indoor facility at Bad Lauchstädt.
+
+Many links are easy cases: series that sample NEON sites by name. Without those, round 2
+was 88 of 89.
+
+### What is held, and recall
+
+| Held because | Groups | Truly from the site, of those read | Estimated missed links |
+| --- | --- | --- | --- |
+| Right place, no name in the text | 3,870 | 18 of 40 | 1,742 |
+| Named, but plots elsewhere | 311 | 18 of 40 | 140 |
+| Lab, culture, sewage or food material | 449 | 3 of 40 | 34 |
+| Named, no coordinates | 59 | 21 of 40 | 31 |
+| Named, right if decimals are minutes | 30 | 14 of 15 | 28 |
+| Near, but outside the boundary | 799 | 1 of 40 | 20 |
+| Another country, state, NEON plot or habitat | 151 | 1 of 40 | 4 |
+
+This puts recall near 19%. It is a rough figure: the first row dominates it and rests on
+40 labels (31–60% true). It leaves out samples of isolates, plants and animals, samples
+without sequencing runs, and the 130 sites below.
+
+### What failed
+
+- **Very large sites.** 130 sites have boxes over 2,500 km², such as the Mediterranean.
+  Being inside one says little, so they get no links.
+- **Sites named after towns**, such as Davos, have no name distinctive enough to match.
+- **Parks larger than their site.** Yellowstone's hot springs name the park but are far
+  from the NEON site, and are held.
+- **Two records for one place.** Text naming "Harvard Forest" could mean the LTER or the
+  NEON site. NEON samples go to the NEON site; others go to the longest matching name,
+  then the nearest site.
+- **Accessions in NCBI fetch URLs.** NCBI's `efetch` keeps only the digits, so
+  `SAMEA…`, `SAMD…` and `PRJEB…` accessions return another record or none. The probe
+  missed this because it tested only `SAMN…`. Links now cite NCBI's own numeric ID, and
+  `just validate-quotes` fails if a cited record is not the linked sample or project.
+
+### Limits
+
+- One reader, an AI agent that also wrote the rule, made every label once. A second
+  reader should check a sample, starting with
+  [round 2](biosample-pilot-labels-2.tsv). [Round 1](biosample-pilot-labels-1.tsv) is
+  kept as well.
+- `sample_count` covers samples that are both located at and named for the site. A few
+  include laboratory incubations of the site's soil; the notes say so where seen.
+- As agreed, no new stations were added, and the 118 named clusters stay a list of leads.
+  NMDC was not contacted; its overlap is only counted.
+
+### Next
+
+1. Accept the "decimals are minutes" group after reading all 30: 14 of 15 were right.
+2. Look for site names in paper abstracts linked from BioProjects. That could recover
+   some of the 1,742 links whose records never name the site.
+3. Extend to AmeriFlux and wastewater plants, with a new labelled sample for each.

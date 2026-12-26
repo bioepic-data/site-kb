@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=45867160&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: PAL
+content_type: url
+---
+
+# PAL
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2024-12-18T00:00:00.000" last_update="2026-09-06T06:14:16.865" submission_date="2024-12-17T02:53:04.490" id="45867160" accession="SAMN45867160">   <Ids>     <Id db="BioSample" is_primary="1">SAMN45867160</Id>     <Id db_label="Sample name">PAL01</Id>     <Id db="SRA">SRS23583675</Id>   </Ids>   <Description>     <Title>PAL</Title>     <Organism taxonomy_id="1561972" taxonomy_name="seawater metagenome">       <OrganismName>seawater metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Duke University</Name>     <Contacts>       <Contact>         <Name>           <First>Shuai</First>           <Last>Gu</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.water</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, water; version 6.0">MIMS.me.water.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-01-10/2019-03-30</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">surface</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">coastal seawater</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">shoreline</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">seawater</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Antarctica: Palmer Station</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">64.77 S 64.05 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">coastal seawater</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">0.2um filtration</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not applicable</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1198687">1198687</Link>   </Links>   <Status status="live" when="2024-12-18T16:19:03.470"/> </BioSample> </BioSampleSet>

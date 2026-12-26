@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=38521728&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-12-01T00:00:00.000" last_update="2023-12-01T12:09:02.008" submission_date="2023-11-30T15:49:04.296" id="38521728" accession="SAMN38521728">   <Ids>     <Id db="BioSample" is_primary="1">SAMN38521728</Id>     <Id db_label="Sample name">01m01_B</Id>     <Id db="SRA">SRS19689106</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from metagenome</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="https://www.usm.edu/biological-environmental-earth-sciences/index.php">University of Southern Mississippi</Name>     <Contacts>       <Contact>         <Name>           <First>Charles</First>           <Last>Bond</Last>           <Middle>Thomas</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.microbial</Model>   </Models>   <Package display_name="MIMARKS: survey, microbial; version 6.0">MIMARKS.survey.microbial.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-06</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">373.90979</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Grassland biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">stream</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Rock</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie, Kansas</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.10 N 96.61 W</Attribute>     <Attribute attribute_name="WETDRY">WET</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1047139">1047139</Link>   </Links>   <Status status="live" when="2023-12-01T12:09:02.008"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=18751524&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from plastisphere metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from plastisphere metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-10-05T00:00:00.000" last_update="2021-10-05T11:46:04.746" submission_date="2021-04-15T16:24:05.490" id="18751524" accession="SAMN18751524">   <Ids>     <Id db="BioSample" is_primary="1">SAMN18751524</Id>     <Id db_label="Sample name">XMD_0007_20170625_Bv6</Id>     <Id db="SRA">SRS8769805</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from plastisphere metagenome</Title>     <Organism taxonomy_id="1342751" taxonomy_name="plastisphere metagenome">       <OrganismName>plastisphere metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>NIOZ Royal Netherlands Institute for Sea Research</Name>     <Contacts>       <Contact>         <Name>           <First>Linda</First>           <Last>Amaral-Zettler</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.miscellaneous</Model>   </Models>   <Package display_name="MIMARKS: survey, miscellaneous; version 6.0">MIMARKS.survey.miscellaneous.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-06-25</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">marine biome (ENVO: 00000428)</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">gulf</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">polymer - PSE</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Italy: TyrrhenianSea, Gulf of Naples, between Procida and Punta Campanella</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">40.71 N 14.14 E</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA721966">721966</Link>   </Links>   <Status status="live" when="2021-10-05T11:46:04.746"/> </BioSample> </BioSampleSet>

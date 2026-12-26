@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=12738567&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Lake Biwa virion metagenome (2016-2017), June hypolimnion"
+content_type: url
+---
+
+# Lake Biwa virion metagenome (2016-2017), June hypolimnion
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample last_update="2025-03-05T08:48:26.910" publication_date="2019-09-12T00:00:00.000" access="public" submission_date="2019-09-12T14:05:27.620" id="12738567" accession="SAMD00134883">   <Ids>     <Id db="BioSample" is_primary="1">SAMD00134883</Id>     <Id db="SRA">DRS107587</Id>   </Ids>   <Description>     <Title>Lake Biwa virion metagenome (2016-2017), June hypolimnion</Title>     <Organism taxonomy_id="1647806" taxonomy_name="lake water metagenome">       <OrganismName>lake water metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="Center for Ecological Research, Kyoto University">Center for Ecological Research, Kyoto University</Name>   </Owner>   <Models>     <Model>MIMS.me.water</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, water; version 6.0">MIMS.me.water.6.0</Package>   <Attributes>     <Attribute attribute_name="sample_name" harmonized_name="sample_name" display_name="sample name">LBV-junH</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016-06-10</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">65 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">freshwater lake biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">holomictic lake</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">water</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Japan:Lake Biwa</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.2193 N 135.9957 E</Attribute>     <Attribute attribute_name="project_name" harmonized_name="project_name" display_name="project name">Shotgun metagenomics of virion (0.22 micrometer filtrate) in Lake Biwa (2016-2017)</Attribute>   </Attributes>   <Status status="live" when="2019-09-13T01:00:49.340"/> </BioSample> </BioSampleSet>

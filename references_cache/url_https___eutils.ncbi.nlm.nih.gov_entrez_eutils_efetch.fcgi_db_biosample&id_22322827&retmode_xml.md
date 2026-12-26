@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=22322827&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Metagenome or environmental sample from root associated fungus metagenome
+content_type: url
+---
+
+# Metagenome or environmental sample from root associated fungus metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-10-15T00:00:00.000" last_update="2021-10-22T16:16:11.686" submission_date="2021-10-15T10:32:12.083" id="22322827" accession="SAMN22322827">   <Ids>     <Id db="BioSample" is_primary="1">SAMN22322827</Id>     <Id db_label="Sample name">32NEON-AMBR-AMFb</Id>     <Id db="SRA">SRS10625310</Id>   </Ids>   <Description>     <Title>Metagenome or environmental sample from root associated fungus metagenome</Title>     <Organism taxonomy_id="1518171" taxonomy_name="root associated fungus metagenome">       <OrganismName>root associated fungus metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Medium burn, Natural</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Tennessee, Knoxville</Name>     <Contacts>       <Contact>         <Name>           <First>Stephanie</First>           <Last>Kivlin</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Amphicarpaea bracteata</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-09-27</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Great Smoky Mountains National Park, TN</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.6892012 N 83.505914 W</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">trowel</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">frozen at -80C</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">5g</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA771625">771625</Link>   </Links>   <Status status="live" when="2021-10-18T17:04:13.684"/> </BioSample> </BioSampleSet>

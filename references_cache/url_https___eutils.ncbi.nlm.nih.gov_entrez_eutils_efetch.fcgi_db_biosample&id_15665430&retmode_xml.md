@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=15665430&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2020-09-30T00:00:00.000" last_update="2021-02-28T10:01:30.050" submission_date="2020-07-29T03:55:05.840" id="15665430" accession="SAMN15665430">   <Ids>     <Id db="BioSample" is_primary="1">SAMN15665430</Id>     <Id db_label="Sample name">SoilRegLow9</Id>     <Id db="SRA">SRS7105182</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from metagenome</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>KULeuven</Name>     <Contacts>       <Contact>         <Name>           <First>Margaux</First>           <Last>Boeraeve</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-10</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0.2 m</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">110 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">temperate deciduous broadleaf forest [ENVO:01000385]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">plant litter [ENVO:01000628]|beech forest soil [ENVO:00005770]|root [PO:0009005]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">beech forest soil [ENVO:00005770]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Belgium: Sonian Forest</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">50.81 N 4.53 E</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA649384">649384</Link>   </Links>   <Status status="live" when="2020-09-30T00:50:49.683"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=18287721&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Mobio extracted early season leaf sample from native Konza subplot #1"
+content_type: url
+---
+
+# Mobio extracted early season leaf sample from native Konza subplot #1
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-03-12T00:00:00.000" last_update="2021-03-12T16:29:22.373" submission_date="2021-03-12T13:26:07.257" id="18287721" accession="SAMN18287721">   <Ids>     <Id db="BioSample" is_primary="1">SAMN18287721</Id>     <Id db_label="Sample name">MoBioKNZN01LEAFE</Id>     <Id db="SRA">SRS8451728</Id>   </Ids>   <Description>     <Title>Mobio extracted early season leaf sample from native Konza subplot #1</Title>     <Organism taxonomy_id="2682960" taxonomy_name="eukaryotic metagenome">       <OrganismName>eukaryotic metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>3 x 3mm hole punch of the leaf</Paragraph>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="http://www.ksu.edu/fungi">Fungal Ecology Research Group</Name>     <Contacts>       <Contact>         <Name>           <First>Ari</First>           <Last>Jumpponen</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-05-18</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">grassland biome|temperate grassland</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">prairie|tallgrass prairie</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">leaf tissue</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie, Kansas</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Schizachyrium scoparium</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.09 N 96.56 W</Attribute>     <Attribute attribute_name="replicate">replicate=biological MoBio replicate N0.1</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA714089">714089</Link>   </Links>   <Status status="live" when="2021-03-12T13:26:07.256"/> </BioSample> </BioSampleSet>
