@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=8628617&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Biofilm formed on the PHBH plastic film in freshwater (Lake Kitaura)
+content_type: url
+---
+
+# Biofilm formed on the PHBH plastic film in freshwater (Lake Kitaura)
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample last_update="2025-03-05T05:25:07.313" publication_date="2018-03-01T00:00:00.000" access="public" submission_date="2018-03-01T19:05:32.520" id="8628617" accession="SAMD00109397">   <Ids>     <Id db="BioSample" is_primary="1">SAMD00109397</Id>     <Id db="SRA">DRS059663</Id>   </Ids>   <Description>     <Title>Biofilm formed on the PHBH plastic film in freshwater (Lake Kitaura)</Title>     <Organism taxonomy_id="718308" taxonomy_name="biofilm metagenome">       <OrganismName>biofilm metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="http://c-bio.mine.utsunomiya-u.ac.jp/">Utsunomiya University, Center for Bioscience Research and Education</Name>   </Owner>   <Models>     <Model>MIMS.me.microbial</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, microbial; version 6.0">MIMS.me.microbial.6.0</Package>   <Attributes>     <Attribute attribute_name="sample_name" harmonized_name="sample_name" display_name="sample name">PHBH_Kita</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-04-02</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">not collected</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">not collected</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">freshwater lake biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">lake</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">biofilm material</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Japan:Lake Kitaura</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">36.113 N 140.534 E</Attribute>     <Attribute attribute_name="project_name" harmonized_name="project_name" display_name="project name">Analysis for microbial community of biofilm on plastics</Attribute>   </Attributes>   <Status status="live" when="2018-03-02T01:01:21.813"/> </BioSample> </BioSampleSet>

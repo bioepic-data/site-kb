@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=9095923&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Sorted cell/s from leaf-associated microbial communities from Pinus flexilis in Colorado, USA - Rhizobium bacterium JGI PFNR15_E10"
+content_type: url
+---
+
+# Sorted cell/s from leaf-associated microbial communities from Pinus flexilis in Colorado, USA - Rhizobium bacterium JGI PFNR15_E10
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2018-05-09T00:50:07.120" last_update="2022-10-21T11:08:36.520" submission_date="2018-05-08T23:27:41.080" id="9095923" accession="SAMN09095923">   <Ids>     <Id db="BioSample" is_primary="1">SAMN09095923</Id>     <Id db="SRA">SRS3524238</Id>     <Id db="DOE Joint Genome Institute">Gp0306180</Id>   </Ids>   <Description>     <Title>Sorted cell/s from leaf-associated microbial communities from Pinus flexilis in Colorado, USA - Rhizobium bacterium JGI PFNR15_E10</Title>     <Organism taxonomy_id="1297858" taxonomy_name="leaf metagenome">       <OrganismName>leaf metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name abbreviation="JGI" url="http://jgi.doe.gov/">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2015-05-25</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Pinus flexilis</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Colorado, Niwot Ridge</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">40.0329 N 105.5464 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Pinus flexilis needles</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Host-associated | Plants | Phyllosphere | Phylloplane/Leaf | Unclassified</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA470434">470434</Link>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/project?id=Gp0306180</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>   </Links>   <Status status="live" when="2018-05-09T00:50:07.120"/> </BioSample> </BioSampleSet>

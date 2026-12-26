@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=61221674&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: X322
+content_type: url
+---
+
+# X322
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-06-30T00:00:00.000" last_update="2026-06-30T17:42:41.793" submission_date="2026-06-30T16:45:08.117" id="61221674" accession="SAMN61221674">   <Ids>     <Id db="BioSample" is_primary="1">SAMN61221674</Id>     <Id db_label="Sample name">KS_KZP_322_MG</Id>     <Id db="SRA">SRS29736285</Id>   </Ids>   <Description>     <Title>X322</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Minnesota</Name>     <Contacts>       <Contact>         <Name>           <First>Peter</First>           <Last>Kennedy</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-08</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">-15</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">350.52000000000004</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">temperate deciduous forest</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">forest understory</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie Biological Station, Kansas</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.107839 N 96.604185 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1484166">1484166</Link>   </Links>   <Status status="live" when="2026-06-30T16:45:08.118"/> </BioSample> </BioSampleSet>

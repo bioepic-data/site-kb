@@ -70,6 +70,16 @@ def validate_site_evidence(site: dict) -> None:
                 raise ValueError(f"{site['id']}: evidence targets absent field {pointer}") from error
 
 
+def check_sample_links(directory: Path, known: set[str]) -> None:
+    """Reject links to sites not in the database, and projects grouped without a GOLD study."""
+    for path in sorted(directory.glob("*.yaml")):
+        links = yaml.safe_load(path.read_text())["sample_links"]
+        if unknown := {link["site"] for link in links} - known:
+            raise ValueError(f"{path}: sample links to unknown sites {sorted(unknown)}")
+        if loose := [link["bioprojects"] for link in links if len(link["bioprojects"]) > 1 and "gold_study" not in link]:
+            raise ValueError(f"{path}: BioProjects grouped without a gold_study: {loose}")
+
+
 def assemble(imported_dir: Path, curated_dir: Path) -> dict:
     sites = read_records(imported_dir)
     curated = read_records(curated_dir / "sites")
@@ -102,6 +112,7 @@ def assemble(imported_dir: Path, curated_dir: Path) -> dict:
     sites, source_records = harmonize(sites, clusters, relations)
     for site in sites.values():
         validate_site_evidence(site)
+    check_sample_links(curated_dir / "sample_links", set(sites) | {record["id"] for record in source_records})
     collection = {"sites": [sites[key] for key in sorted(sites)]}
     if source_records:
         collection["source_records"] = sorted(source_records, key=lambda record: record["id"])

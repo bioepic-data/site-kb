@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=14057067&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Metagenome or environmental sample from soil metagenome
+content_type: url
+---
+
+# Metagenome or environmental sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-03-01T00:52:23.877" last_update="2021-03-01T00:52:23.877" submission_date="2020-02-07T12:15:06.343" id="14057067" accession="SAMN14057067">   <Ids>     <Id db="BioSample" is_primary="1">SAMN14057067</Id>     <Id db_label="Sample name">102-TCB</Id>     <Id db="SRA">SRS6117496</Id>   </Ids>   <Description>     <Title>Metagenome or environmental sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Twin Creeks, burned</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Tennessee, Knoxville</Name>     <Contacts>       <Contact>         <Name>           <First>Stephanie</First>           <Last>Kivlin</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Soil, Hemlock grove</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-06-04</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Great Smoky Mountains National Park, TN</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.6876 N 83.5019 W</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">soil auger, 1 inch diam</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">sifted, frozen at -80C</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">50 ml</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA605421">605421</Link>   </Links>   <Status status="live" when="2021-03-01T00:52:23.877"/> </BioSample> </BioSampleSet>

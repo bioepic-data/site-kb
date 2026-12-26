@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=55932233&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMS Environmental/Metagenome sample from metagenome
+content_type: url
+---
+
+# MIMS Environmental/Metagenome sample from metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-02-24T00:00:00.000" last_update="2026-02-24T18:08:22.933" submission_date="2026-02-24T17:34:04.577" id="55932233" accession="SAMN55932233">   <Ids>     <Id db="BioSample" is_primary="1">SAMN55932233</Id>     <Id db_label="Sample name">140803TZ</Id>     <Id db="SRA">SRS28188872</Id>   </Ids>   <Description>     <Title>MIMS Environmental/Metagenome sample from metagenome</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>pH 5.3, temperature 80.8 degrees celsius</Paragraph>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Arizona State University</Name>     <Contacts>       <Contact>         <Name>           <First>Alta</First>           <Last>Howells</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.sediment</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, sediment; version 6.0">MIMS.me.sediment.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2014-08-03</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">1 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">1865 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">hot spring biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">sediment</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">grey sediments and small rocks</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Calcite Springs, Yellowstone National Park, WY</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">44.9067 N 110.3949 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1427733">1427733</Link>   </Links>   <Status status="live" when="2026-02-24T17:34:04.575"/> </BioSample> </BioSampleSet>

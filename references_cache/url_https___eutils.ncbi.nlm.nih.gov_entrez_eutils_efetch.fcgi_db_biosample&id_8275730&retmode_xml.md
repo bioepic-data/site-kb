@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=8275730&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Asparao_rep1
+content_type: url
+---
+
+# Asparao_rep1
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2019-01-01T00:54:14.373" last_update="2019-01-01T00:54:14.373" submission_date="2017-12-29T10:28:05.050" id="8275730" accession="SAMN08275730">   <Ids>     <Id db="BioSample" is_primary="1">SAMN08275730</Id>     <Id db_label="Sample name">Asparao replicate1</Id>     <Id db="SRA">SRS2808244</Id>   </Ids>   <Description>     <Title>Asparao_rep1</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>microbiome replicate = biological replicate 1</Paragraph>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Universidade do Minho</Name>     <Contacts>       <Contact>         <Name>           <First>Pedro</First>           <Last>Santos</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2013-11</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0.12 m</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">419</Attribute>     <Attribute attribute_name="env_biome" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">forest soil</Attribute>     <Attribute attribute_name="env_feature" harmonized_name="env_local_scale" display_name="local-scale environmental context">soil</Attribute>     <Attribute attribute_name="env_material" harmonized_name="env_medium" display_name="environmental medium">soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Portugal: Moura, Herdade da Contenda, Monte Asparao</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">38.04 N 7.03 W</Attribute>     <Attribute attribute_name="replicate">Asparao replicate1</Attribute>   </Attributes>   <Links/>   <Status status="live" when="2019-01-01T00:54:14.373"/> </BioSample> </BioSampleSet>

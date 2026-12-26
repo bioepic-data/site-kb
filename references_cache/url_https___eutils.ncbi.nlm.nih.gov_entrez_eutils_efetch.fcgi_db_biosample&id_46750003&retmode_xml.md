@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=46750003&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: AGPO-a-4668
+content_type: url
+---
+
+# AGPO-a-4668
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-02-10T00:00:00.000" last_update="2025-02-10T08:27:23.620" submission_date="2025-02-10T05:53:06.093" id="46750003" accession="SAMN46750003">   <Ids>     <Id db="BioSample" is_primary="1">SAMN46750003</Id>     <Id db_label="Sample name">SEW05_S1</Id>     <Id db="SRA">SRS24031331</Id>   </Ids>   <Description>     <Title>AGPO-a-4668</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Goettingen</Name>     <Contacts>       <Contact>         <Name>           <First>Jacob</First>           <Last>Schmidt</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-10</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">10 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">3-140 m a.s.l.</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Temperate woodland biome [ENVO:01000221]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Forested biome [ENVO:01000174] beech forest soil [ENVO:00005770]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil [ENVO:00001998]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany: Schorfheide-Chorin</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">53.01 N 13.77 E</Attribute>     <Attribute attribute_name="ph" harmonized_name="ph" display_name="pH">4.27</Attribute>     <Attribute attribute_name="water_content" harmonized_name="water_content" display_name="water content">6.92261786353692</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1221682">1221682</Link>   </Links>   <Status status="live" when="2025-02-10T07:17:46.198"/> </BioSample> </BioSampleSet>

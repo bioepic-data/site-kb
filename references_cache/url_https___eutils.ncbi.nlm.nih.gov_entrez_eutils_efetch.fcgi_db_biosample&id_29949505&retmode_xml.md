@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=29949505&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: not applicable
+content_type: url
+---
+
+# not applicable
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-02-09T00:00:00.000" last_update="2023-02-09T11:23:01.889" submission_date="2022-07-25T17:04:14.560" id="29949505" accession="SAMN29949505">   <Ids>     <Id db="BioSample" is_primary="1">SAMN29949505</Id>     <Id db_label="Sample name">NI1.16S</Id>     <Id db="SRA">SRS14306655</Id>   </Ids>   <Description>     <Title>not applicable</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="http://www.k-state.edu/">Kansas State University</Name>     <Contacts>       <Contact>         <Name>           <First>Saraswoti</First>           <Last>Neupane</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2020-09-04</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0-5 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">916 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">ENVO:00000428</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">not applicable</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">not applicable</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie, Manhattan, KS</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.097 N 96.590 W</Attribute>     <Attribute attribute_name="tot_nitro (%)">0.26</Attribute>     <Attribute attribute_name="tot_org_carb (%)">4.37</Attribute>     <Attribute attribute_name="replicate">B.Bison_grazing_spring_1</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA862140">862140</Link>   </Links>   <Status status="live" when="2023-02-09T11:23:01.889"/> </BioSample> </BioSampleSet>

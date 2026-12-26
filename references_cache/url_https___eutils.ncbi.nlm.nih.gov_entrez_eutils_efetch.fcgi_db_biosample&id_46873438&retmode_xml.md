@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=46873438&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: 16 S amplicon from Seagrass
+content_type: url
+---
+
+# 16 S amplicon from Seagrass
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-04-15T00:50:38.140" last_update="2026-04-15T00:50:38.140" submission_date="2025-02-18T04:05:05.877" id="46873438" accession="SAMN46873438">   <Ids>     <Id db="BioSample" is_primary="1">SAMN46873438</Id>     <Id db_label="Sample name">SN-C-L</Id>     <Id db="SRA">SRS24112768</Id>   </Ids>   <Description>     <Title>16 S amplicon from Seagrass</Title>     <Organism taxonomy_id="408172" taxonomy_name="marine metagenome">       <OrganismName>marine metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>The Hashemite University</Name>     <Contacts>       <Contact>         <Name>           <First>abdulsalam</First>           <Last>juhmani</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, plant-associated; version 6.0">MIMS.me.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="isolate" harmonized_name="isolate" display_name="isolate">seagrass leaves</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-06-23</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">ENVO_01001057</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">ENVO:00000316</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Cymodocea nodosa</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Italy: Lagoon of Venice</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">seagrass</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">45.28 N 12.27 E</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">missing</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1224990">1224990</Link>   </Links>   <Status status="live" when="2026-04-15T00:50:38.140"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=62015230&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-09-22T00:00:00.000" last_update="2026-09-22T05:11:02.116" submission_date="2026-07-28T11:45:04.750" id="62015230" accession="SAMN62015230">   <Ids>     <Id db="BioSample" is_primary="1">SAMN62015230</Id>     <Id db_label="Sample name">Soil_BW</Id>     <Id db="SRA">SRS30120887</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Ashtown Teagasc Food Research Centre</Name>     <Contacts>       <Contact>         <Name>           <First>Natalia</First>           <Last>Alija Novo</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2025-08-06</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">10 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">22 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Clay-loam soil from bovine plot</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">before spreading</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Soil before spreading</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Ireland: Johnstown Castle, Wexford</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.2964 N 6.5059 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1503489">1503489</Link>   </Links>   <Status status="live" when="2026-09-22T05:11:02.116"/> </BioSample> </BioSampleSet>

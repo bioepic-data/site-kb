@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=15941654&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: OSBS_L1_DS1 ITS1
+content_type: url
+---
+
+# OSBS_L1_DS1 ITS1
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-03-31T00:51:40.787" last_update="2021-03-31T00:51:40.787" submission_date="2020-08-30T11:26:06.807" id="15941654" accession="SAMN15941654">   <Ids>     <Id db="BioSample" is_primary="1">SAMN15941654</Id>     <Id db_label="Sample name">OSBS_L1_DS1its</Id>     <Id db="SRA">SRS7309586</Id>   </Ids>   <Description>     <Title>OSBS_L1_DS1 ITS1</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Ashley Prairie, Ordway-Swisher Biological Station, east side of Goose Lake across from classrooms, basin marsh vegetation 693 State Road 26, Melrose, FL 32666</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Florida</Name>     <Contacts>       <Contact>         <Name>           <First>Nicole</First>           <Last>Reynolds</Last>           <Middle>K</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Ordway-Swisher Biological Station, FL; Goose Lake subsoil</Attribute>     <Attribute attribute_name="ID">OSBS_L1_DS1 ITS1</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-05-23</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Florida</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">29.696609 N 81.980381 W</Attribute>     <Attribute attribute_name="rel_to_oxygen" harmonized_name="rel_to_oxygen" display_name="relationship to oxygen">aerobe</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">shovel</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">CTAB DNA extraction</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">25 grams</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA660245">660245</Link>   </Links>   <Status status="live" when="2021-03-31T00:51:40.787"/> </BioSample> </BioSampleSet>

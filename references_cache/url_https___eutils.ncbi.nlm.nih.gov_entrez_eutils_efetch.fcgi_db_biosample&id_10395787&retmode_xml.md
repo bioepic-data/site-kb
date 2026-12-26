@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=10395787&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Lake Biwa bacterioplankton metagenome (2016), July epilimnion"
+content_type: url
+---
+
+# Lake Biwa bacterioplankton metagenome (2016), July epilimnion
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample last_update="2025-03-05T06:40:15.273" publication_date="2018-11-08T00:00:00.000" access="public" submission_date="2018-11-08T12:05:04.693" id="10395787" accession="SAMD00112392">   <Ids>     <Id db="BioSample" is_primary="1">SAMD00112392</Id>     <Id db="SRA">DRS078354</Id>   </Ids>   <Description>     <Title>Lake Biwa bacterioplankton metagenome (2016), July epilimnion</Title>     <Organism taxonomy_id="1647806" taxonomy_name="lake water metagenome">       <OrganismName>lake water metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Center for Ecological Research, Kyoto University</Name>   </Owner>   <Models>     <Model>MIMS.me.water</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, water; version 6.0">MIMS.me.water.6.0</Package>   <Attributes>     <Attribute attribute_name="sample_name" harmonized_name="sample_name" display_name="sample name">LBG-julE</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016-07-20</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">5 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">freshwater lake biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">holomictic lake</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">water</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Japan:Lake Biwa</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.2193 N 135.9957 E</Attribute>     <Attribute attribute_name="project_name" harmonized_name="project_name" display_name="project name">Shotgun metagenomics of bacterioplankton in Lake Biwa (2016)</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJDB6644">504774</Link>   </Links>   <Status status="live" when="2018-11-08T13:05:32.730"/> </BioSample> </BioSampleSet>

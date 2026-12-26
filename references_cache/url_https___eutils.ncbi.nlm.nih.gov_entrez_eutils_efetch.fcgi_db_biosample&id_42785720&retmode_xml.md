@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=42785720&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: J1-ITS
+content_type: url
+---
+
+# J1-ITS
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-08-01T00:00:00.000" last_update="2026-09-06T03:17:31.415" submission_date="2024-07-24T16:04:06.380" id="42785720" accession="SAMN42785720">   <Ids>     <Id db="BioSample" is_primary="1">SAMN42785720</Id>     <Id db_label="Sample name">J1-ITS</Id>     <Id db="SRA">SRS22100347</Id>   </Ids>   <Description>     <Title>J1-ITS</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Southern Oregon University</Name>     <Contacts>       <Contact>         <Name>           <First>Nicholas</First>           <Last>Stewart</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-06</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">152mm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">missing</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">rangeland biome [ENVO:01000247]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">prairie biome [ENVO_00000260]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">grassland soil [ENVO_00005750]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Kansas, Konza_Prairie-J1</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.108763 N 96.609431 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1139806">1139806</Link>   </Links>   <Status status="live" when="2025-08-01T00:56:19.720"/> </BioSample> </BioSampleSet>

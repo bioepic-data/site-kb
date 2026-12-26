@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=24688316&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from leaf metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from leaf metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2022-01-06T00:00:00.000" last_update="2022-01-06T13:01:05.010" submission_date="2022-01-06T12:24:04.130" id="24688316" accession="SAMN24688316">   <Ids>     <Id db="BioSample" is_primary="1">SAMN24688316</Id>     <Id db_label="Sample name">LF_KNZ_P_20190618</Id>     <Id db="SRA">SRS11523008</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from leaf metagenome</Title>     <Organism taxonomy_id="1297858" taxonomy_name="leaf metagenome">       <OrganismName>leaf metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="http://www.ksu.edu/fungi">Fungal Ecology Research Group</Name>     <Contacts>       <Contact>         <Name>           <First>Ari</First>           <Last>Jumpponen</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-06-18</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">grassland biome [ENVO:01000177]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">prairie [ENVO:00000260]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">leaf [PO:0025034]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie LTER</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">post-agriculture prairie plant leaves</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.10 N 96.60 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA795108">795108</Link>   </Links>   <Status status="live" when="2022-01-06T12:31:32.948"/> </BioSample> </BioSampleSet>

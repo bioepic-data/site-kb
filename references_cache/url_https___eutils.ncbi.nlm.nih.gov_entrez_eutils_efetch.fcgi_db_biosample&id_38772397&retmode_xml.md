@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=38772397&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-12-12T00:00:00.000" last_update="2023-12-12T07:01:04.913" submission_date="2023-12-12T06:05:04.950" id="38772397" accession="SAMN38772397">   <Ids>     <Id db="BioSample" is_primary="1">SAMN38772397</Id>     <Id db_label="Sample name">01m01B</Id>     <Id db="SRA">SRS19838591</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from metagenome</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>SUNY College of Environmental Science and Forestry</Name>     <Contacts>       <Contact>         <Name>           <First>Yaqi</First>           <Last>You</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.miscellaneous</Model>   </Models>   <Package display_name="MIMARKS: survey, miscellaneous; version 6.0">MIMARKS.survey.miscellaneous.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-06</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">grassland ecosystem ENVO:01001206</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">freshwater biome ENVO:00000873</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">rock</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie, Kansas</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.083 N 96.583 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">01m01B</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1051374">1051374</Link>   </Links>   <Status status="live" when="2023-12-12T06:05:04.951"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=57188175&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Metagenome or environmental sample from soil metagenome
+content_type: url
+---
+
+# Metagenome or environmental sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-04-09T00:00:00.000" last_update="2026-04-09T20:02:46.237" submission_date="2026-04-09T19:30:20.107" id="57188175" accession="SAMN57188175">   <Ids>     <Id db="BioSample" is_primary="1">SAMN57188175</Id>     <Id db_label="Sample name">6518_33</Id>     <Id db="SRA">SRS28732065</Id>   </Ids>   <Description>     <Title>Metagenome or environmental sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Soil sample collected from Konza LTER:  ChANGE experiment plot 9 (No nitrogen)</Paragraph>     </Comment>   </Description>   <Owner>     <Name>New Mexico State University</Name>     <Contacts>       <Contact>         <Name>           <First>Inoka</First>           <Last>Jayasundara</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not applicable</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">soil</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2024</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Kansas</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.09 N 96.58 W</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">Disposable sterile spoons</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">stored in cooler/freezer</Attribute>     <Attribute attribute_name="study site">Konza Prairie LTER</Attribute>     <Attribute attribute_name="experimental treatment">Nitrogen-Control</Attribute>     <Attribute attribute_name="plot ID">ChANGE experiment plot 9 (No nitrogen/Control)</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1451283">1451283</Link>   </Links>   <Status status="live" when="2026-04-09T19:30:20.105"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=29850841&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Lake Biwa ecogenomics (2018-2019) prokaryotic size fraction, January hypolimnion"
+content_type: url
+---
+
+# Lake Biwa ecogenomics (2018-2019) prokaryotic size fraction, January hypolimnion
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample last_update="2024-06-02T10:33:56.933" publication_date="2022-07-20T00:00:00.000" access="public" submission_date="2022-07-20T14:05:45.807" id="29850841" accession="SAMD00431603">   <Ids>     <Id db="BioSample" is_primary="1">SAMD00431603</Id>     <Id db="SRA">DRS246342</Id>   </Ids>   <Description>     <Title>Lake Biwa ecogenomics (2018-2019) prokaryotic size fraction, January hypolimnion</Title>     <Organism taxonomy_id="1647806" taxonomy_name="lake water metagenome">       <OrganismName>lake water metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Chemical Life Science, Bioinformatics Center, Institute for Chemical Research, Kyoto University</Name>   </Owner>   <Models>     <Model>MIMS.me.water</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, water; version 6.0">MIMS.me.water.6.0</Package>   <Attributes>     <Attribute attribute_name="sample_name" harmonized_name="sample_name" display_name="sample name">18_JanH</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-01-30</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">65 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">freshwater lake biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">holomictic lake</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">water</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Japan:Lake Biwa</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.2193 N 135.9957 E</Attribute>     <Attribute attribute_name="project_name" harmonized_name="project_name" display_name="project name">Ecogenomics of the microbial community in the water column of Lake Biwa (2018-2019)</Attribute>   </Attributes>   <Status status="live" when="2022-07-21T01:00:57.904"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=47280273&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: ITS-01
+content_type: url
+---
+
+# ITS-01
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-03-09T00:00:00.000" last_update="2026-09-06T07:53:29.289" submission_date="2025-03-09T17:56:04.700" id="47280273" accession="SAMN47280273">   <Ids>     <Id db="BioSample" is_primary="1">SAMN47280273</Id>     <Id db_label="Sample name">NecromassInteractions_ITS_1</Id>     <Id db="SRA">SRS24297715</Id>   </Ids>   <Description>     <Title>ITS-01</Title>     <Organism taxonomy_id="2713252" taxonomy_name="microbial eukaryotic metagenome">       <OrganismName>microbial eukaryotic metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Minnesota</Name>     <Contacts>       <Contact>         <Name>           <First>Peter</First>           <Last>Kennedy</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2020-09</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">282</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Temperate Coniferous Forest</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Forest Understory</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Cedar Creek Ecosystem Science Reserve (CCESR), East Bethel, Minnesota</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">45.42 N 93.21 W</Attribute>     <Attribute attribute_name="plot">plot1</Attribute>     <Attribute attribute_name="necromass_type">not applicable</Attribute>     <Attribute attribute_name="source_material_id" harmonized_name="source_material_id" display_name="source material identifiers">ITS-01</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1233824">1233824</Link>   </Links>   <Status status="live" when="2025-03-09T17:56:04.702"/> </BioSample> </BioSampleSet>

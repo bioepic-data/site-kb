@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=14502647&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Symplocastrum torsivum CPER-KK1 and co-occurring heterotrophs from soil from Central Plains Experimental Range, Colorado, United States - 20190111_54"
+content_type: url
+---
+
+# Symplocastrum torsivum CPER-KK1 and co-occurring heterotrophs from soil from Central Plains Experimental Range, Colorado, United States - 20190111_54
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2020-03-31T00:00:00.000" last_update="2022-10-21T11:18:02.247" submission_date="2020-03-31T13:16:16.897" id="14502647" accession="SAMN14502647">   <Ids>     <Id db="BioSample" is_primary="1">SAMN14502647</Id>     <Id db="SRA">SRS7111882</Id>     <Id db="DOE Joint Genome Institute">Gp0453501</Id>   </Ids>   <Description>     <Title>Symplocastrum torsivum CPER-KK1 and co-occurring heterotrophs from soil from Central Plains Experimental Range, Colorado, United States - 20190111_54</Title>     <Organism taxonomy_id="1300146" taxonomy_name="algae metagenome">       <OrganismName>algae metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Soil microbial communities from Central Plains Experimental Range, Colorado, United States</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="http://jgi.doe.gov/" abbreviation="JGI">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2001-01-01</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Central Plains Experimental Range, Colorado</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">40.822 N 104.7128 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Symplocastrum torsivum CPER-KK1 and co-occurring heterotrophs from short-grass prairie soil</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Environmental | Terrestrial | Soil | Grasslands | Unclassified</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA617108">617108</Link>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/project?id=Gp0453501</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>   </Links>   <Status status="live" when="2020-03-31T13:16:16.898"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=37265890&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMS Environmental/Metagenome sample from metagenome
+content_type: url
+---
+
+# MIMS Environmental/Metagenome sample from metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-09-04T00:00:00.000" last_update="2023-09-04T08:41:32.803" submission_date="2023-09-04T07:24:05.913" id="37265890" accession="SAMN37265890">   <Ids>     <Id db="BioSample" is_primary="1">SAMN37265890</Id>     <Id db_label="Sample name">SW6G</Id>     <Id db="SRA">SRS18788756</Id>   </Ids>   <Description>     <Title>MIMS Environmental/Metagenome sample from metagenome</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Goettingen</Name>     <Contacts>       <Contact>         <Name>           <First>Jacob</First>           <Last>Schmidt</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">missing</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">5 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">missing</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">forest biome [ENVO:01000174]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">temperate broadleaf forest biome [ENVO:01000202]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil environment [ENVO:01001044]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany: Schorfheide-Chorin</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.90744059 N 13.84168674 E</Attribute>     <Attribute attribute_name="mineral typ">goethit</Attribute>     <Attribute attribute_name="sample typ">mineral</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1012656">1012656</Link>   </Links>   <Status status="live" when="2023-09-04T07:24:05.914"/> </BioSample> </BioSampleSet>

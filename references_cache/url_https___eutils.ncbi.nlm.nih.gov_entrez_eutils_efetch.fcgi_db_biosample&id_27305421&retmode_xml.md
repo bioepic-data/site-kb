@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=27305421&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMS Environmental/Metagenome sample from root metagenome
+content_type: url
+---
+
+# MIMS Environmental/Metagenome sample from root metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2022-10-06T00:00:00.000" last_update="2022-10-06T07:02:04.931" submission_date="2022-04-05T08:53:05.140" id="27305421" accession="SAMN27305421">   <Ids>     <Id db="BioSample" is_primary="1">SAMN27305421</Id>     <Id db_label="Sample name">501_P15_rm_16S</Id>     <Id db="SRA">SRS12505378</Id>   </Ids>   <Description>     <Title>MIMS Environmental/Metagenome sample from root metagenome</Title>     <Organism taxonomy_id="1118232" taxonomy_name="root metagenome">       <OrganismName>root metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="https://www.ucd.ie/">University College Dublin</Name>     <Contacts>       <Contact>         <Name>           <First>Olga</First>           <Last>Lastovetsky</Last>           <Middle>A</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, plant-associated; version 6.0">MIMS.me.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="sample_plot">501</Attribute>     <Attribute attribute_name="P_fertilization_level">P15</Attribute>     <Attribute attribute_name="Marker">16S</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-05</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">ENVO:00000077|ENVO:01001811</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">ENVO:00000114</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">ENVO:01000349</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Ireland: Johnstown Castle, Co. Wexford</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Lolium perenne</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.298611 N 6.496944 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA823564">823564</Link>   </Links>   <Status status="live" when="2022-10-06T07:02:04.931"/> </BioSample> </BioSampleSet>

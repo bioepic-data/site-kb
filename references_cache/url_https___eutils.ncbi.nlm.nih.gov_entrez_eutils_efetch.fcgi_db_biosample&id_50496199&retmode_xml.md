@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=50496199&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Reads From Submerged Petrified Forest in the Black Sea
+content_type: url
+---
+
+# Reads From Submerged Petrified Forest in the Black Sea
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-08-07T00:00:00.000" last_update="2025-08-07T13:01:12.510" submission_date="2025-08-07T12:27:05.047" id="50496199" accession="SAMN50496199">   <Ids>     <Id db="BioSample" is_primary="1">SAMN50496199</Id>     <Id db_label="Sample name">SPFBS_1</Id>     <Id db="SRA">SRS26105465</Id>   </Ids>   <Description>     <Title>Reads From Submerged Petrified Forest in the Black Sea</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name>Faculty of Biology at Sofia University "St. Kliment Ohridski"</Name>     <Contacts>       <Contact>         <Name>           <First>Slavil</First>           <Last>Peykov</Last>           <Middle>Zvezdelinov</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Submerged Petrified Forest in the Black Sea</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2024-09</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Bulgaria: the aquatory of Sozopol Bay</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.42794 N 27.6940 E</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">biological material was scraped from the external surface of each petrified tree, using sterile spatula blade</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">Total DNA from the submerged petrified forest was obtained by the ZymoBIOMICS DNA Miniprep Kit (Zymo Research Corp., Irvine, CA, USA), according to the manufacturers instructions.</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1303121">1303121</Link>   </Links>   <Status status="live" when="2025-08-07T12:27:05.046"/> </BioSample> </BioSampleSet>

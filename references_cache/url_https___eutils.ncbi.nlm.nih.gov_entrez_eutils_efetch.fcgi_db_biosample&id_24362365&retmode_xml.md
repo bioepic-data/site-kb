@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=24362365&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMS Environmental/Metagenome sample from soil metagenome
+content_type: url
+---
+
+# MIMS Environmental/Metagenome sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2022-12-30T00:50:21.480" last_update="2022-12-30T00:50:21.480" submission_date="2021-12-23T08:43:08.573" id="24362365" accession="SAMN24362365">   <Ids>     <Id db="BioSample" is_primary="1">SAMN24362365</Id>     <Id db_label="Sample name">Colony_01</Id>     <Id db="SRA">SRS11391480</Id>   </Ids>   <Description>     <Title>MIMS Environmental/Metagenome sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Chinese Academy of Sciences</Name>     <Contacts>       <Contact>         <Name>           <First>Jichen</First>           <Last>Wang</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">25-100 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">250</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">soil</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">deep soil layer</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">rock</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA:Kellogg Biological Station</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.41 N 85.41 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA791807">791807</Link>   </Links>   <Status status="live" when="2022-12-30T00:50:21.480"/> </BioSample> </BioSampleSet>

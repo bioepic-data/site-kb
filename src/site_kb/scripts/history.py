@@ -32,7 +32,7 @@ KIND_DIRS = {
     "infrastructure": "infrastructure",
     "other": "other",
 }
-MAPPING_LAYERS = {"classification_mappings", "harmonization", "variable_mappings"}
+MAPPING_LAYERS = {"classification_mappings", "harmonization", "sample_links", "variable_mappings"}
 # The schema rejects details that start with this text.
 PLACEHOLDER = (
     "TODO: replace this placeholder before committing.\n"
