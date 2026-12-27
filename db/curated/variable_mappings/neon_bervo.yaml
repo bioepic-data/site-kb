@@ -10,8 +10,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00001.001
+  - reference: NEON_PRODUCT:DP1.00001.001
+    reference_title: 2D wind speed and direction
+    supports: SUPPORT
+    snippet: Two-dimensional wind speed and direction, available as two- and thirty-minute aggregations
+      of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000278 name: Wind speed def: "The rate of air movement in the atmosphere,
+      typically measured as the magnitude of horizontal air velocity near Earth''s surface.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines wind speed as the magnitude of horizontal air velocity near Earth's surface, which
@@ -25,8 +32,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00001.001
+  - reference: NEON_PRODUCT:DP1.00001.001
+    reference_title: 2D wind speed and direction
+    supports: SUPPORT
+    snippet: Two-dimensional wind speed and direction, available as two- and thirty-minute aggregations
+      of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000436 name: Wind direction def: "The direction from which wind originates,
+      typically expressed as compass bearing (0-360 degrees) or cardinal direction.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines wind direction as the compass bearing from which wind originates, the direction
@@ -40,8 +54,14 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00002.001
+  - reference: NEON_PRODUCT:DP1.00002.001
+    reference_title: Single aspirated air temperature
+    supports: SUPPORT
+    snippet: Air temperature, available as one- and thirty-minute averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001370 name: Air temperature def: "The temperature of the ambient air at
+      a specified height above ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines Air temperature as the temperature of ambient air at a specified height above ground
@@ -55,8 +75,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00003.001
+  - reference: NEON_PRODUCT:DP1.00003.001
+    reference_title: Triple aspirated air temperature
+    supports: SUPPORT
+    snippet: Air temperature, available as one- and thirty-minute averages derived from triplicate 1 Hz
+      temperature observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001370 name: Air temperature def: "The temperature of the ambient air at
+      a specified height above ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines Air temperature as the temperature of ambient air at a specified height above ground,
@@ -70,8 +97,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00004.001
+  - reference: NEON_PRODUCT:DP1.00004.001
+    reference_title: Barometric pressure
+    supports: SUPPORT
+    snippet: Barometric pressure is available as one- and thirty-minute averages for station pressure,
+      which is determined from 0.1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001375 name: Atmospheric pressure def: "The pressure exerted by the weight
+      of the atmosphere at a given location, typically measured at ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the pressure exerted by the weight of the atmosphere at a location, typically at ground
@@ -85,8 +119,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00005.001
+  - reference: NEON_PRODUCT:DP1.00005.001
+    reference_title: IR biological temperature
+    supports: PARTIAL
+    snippet: Biological temperature (i.e. surface temperature) is measured via IR temperature sensors
+      located in the soil array and at multiple heights on the tower infrastructure.
+    explanation: The source does not name the canopy.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000609 name: Canopy temperature def: "The canopy temperature in Celsius
+      following energy and water exchange calculations between plant canopy and atmospheric air.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Canopy temperature is the thermal state of vegetation (measured_in Canopy); the IR sensors
@@ -101,8 +143,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00013.001
+  - reference: NEON_PRODUCT:DP1.00013.001
+    reference_title: Wet deposition chemical analysis
+    supports: SUPPORT
+    snippet: Total dissolved chemical ion concentrations of sulfate (SO4 2-), nitrate (NO3-), chloride
+      (Cl-), bromide (Br-), ammonium (NH4+), phosphate (PO4 3-), calcium (Ca2+), magnesium (Mg2+), potassium
+      (K+), sodium (Na+), and pH/Conductivity in precipitation water; collected at TIS and AIS sites
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001427 name: Precipitation pH def: "The acidity or alkalinity of a precipitation
+      event such as rain or snowfall.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Precipitation pH is the acidity/alkalinity of precipitation, one of the analytes (pH) reported
@@ -116,8 +166,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00013.001
+  - reference: NEON_PRODUCT:DP1.00013.001
+    reference_title: Wet deposition chemical analysis
+    supports: SUPPORT
+    snippet: Total dissolved chemical ion concentrations of sulfate (SO4 2-), nitrate (NO3-), chloride
+      (Cl-), bromide (Br-), ammonium (NH4+), phosphate (PO4 3-), calcium (Ca2+), magnesium (Mg2+), potassium
+      (K+), sodium (Na+), and pH/Conductivity in precipitation water; collected at TIS and AIS sites
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001430 name: Precipitation ammonium concentration def: "The concentration
+      of NH4 (ammonium) ions in precipitation, typically measured in units of mass per volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Precipitation ammonium concentration is the concentration of NH4+ ions in precipitation,
@@ -131,8 +189,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00013.001
+  - reference: NEON_PRODUCT:DP1.00013.001
+    reference_title: Wet deposition chemical analysis
+    supports: SUPPORT
+    snippet: Total dissolved chemical ion concentrations of sulfate (SO4 2-), nitrate (NO3-), chloride
+      (Cl-), bromide (Br-), ammonium (NH4+), phosphate (PO4 3-), calcium (Ca2+), magnesium (Mg2+), potassium
+      (K+), sodium (Na+), and pH/Conductivity in precipitation water; collected at TIS and AIS sites
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001431 name: Precipitation nitrate concentration def: "The amount of nitrate
+      (NO3) in a solution that is formed during or after a precipitation event, such as rain or snow.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Precipitation nitrate concentration is the amount of NO3 in precipitation water, one of
@@ -146,8 +212,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00014.001
+  - reference: NEON_PRODUCT:DP1.00014.001
+    reference_title: Shortwave radiation (direct and diffuse pyranometer)
+    supports: SUPPORT
+    snippet: Total, direct beam, and diffuse shortwave radiation, available as one- and thirty-minute
+      averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001402 name: Direct shortwave radiation def: "The solar radiation that
+      travels in a straight path from the sun to Earth''s surface without atmospheric scattering.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as solar radiation travelling directly from the sun without atmospheric scattering, i.e.
@@ -161,8 +234,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00014.001
+  - reference: NEON_PRODUCT:DP1.00014.001
+    reference_title: Shortwave radiation (direct and diffuse pyranometer)
+    supports: SUPPORT
+    snippet: Total, direct beam, and diffuse shortwave radiation, available as one- and thirty-minute
+      averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001403 name: Diffuse shortwave radiation def: "The solar radiation that
+      has been scattered by atmospheric particles and molecules before reaching Earth''s surface.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as solar radiation scattered by atmospheric particles before reaching the surface, i.e.
@@ -176,8 +256,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00014.001
+  - reference: NEON_PRODUCT:DP1.00014.001
+    reference_title: Shortwave radiation (direct and diffuse pyranometer)
+    supports: SUPPORT
+    snippet: Total, direct beam, and diffuse shortwave radiation, available as one- and thirty-minute
+      averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000276 name: Solar radiation def: "Electromagnetic energy emitted by the
+      sun that reaches Earth''s surface and drives most environmental and biological processes.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic term for solar electromagnetic energy reaching Earth's surface, covering the total (global),
@@ -191,8 +278,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00022.001
+  - reference: NEON_PRODUCT:DP1.00022.001
+    reference_title: Shortwave radiation (primary pyranometer)
+    supports: SUPPORT
+    snippet: Total shortwave radiation, available as one- and thirty-minute averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000115 name: Shortwave radiation def: "Electromagnetic radiation with wavelengths
+      shorter than infrared radiation, primarily including visible light and ultraviolet radiation from
+      the sun.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Shortwave radiation is the generic solar shortwave radiation concept; no BERVO term specifically
@@ -207,8 +301,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00023.001
+  - reference: NEON_PRODUCT:DP1.00023.001
+    reference_title: Shortwave and longwave radiation (net radiometer)
+    supports: SUPPORT
+    snippet: Net radiation is composed of incoming and outgoing shortwave and longwave radiation
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000115 name: Shortwave radiation def: "Electromagnetic radiation with wavelengths
+      shorter than infrared radiation, primarily including visible light and ultraviolet radiation from
+      the sun.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic shortwave (solar visible/UV) radiation concept; corresponds to the incoming and outgoing
@@ -222,8 +323,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00023.001
+  - reference: NEON_PRODUCT:DP1.00023.001
+    reference_title: Shortwave and longwave radiation (net radiometer)
+    supports: SUPPORT
+    snippet: Net radiation is composed of incoming and outgoing shortwave and longwave radiation
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000029 name: Longwave radiation def: "Electromagnetic radiation with wavelengths
+      longer than those of visible light, typically in the infrared range, that is emitted by all objects
+      based on their temperature.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic longwave (thermal infrared) radiation emitted by objects according to temperature; corresponds
@@ -237,8 +345,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00023.001
+  - reference: NEON_PRODUCT:DP1.00023.001
+    reference_title: Shortwave and longwave radiation (net radiometer)
+    supports: SUPPORT
+    snippet: Net radiation is composed of incoming and outgoing shortwave and longwave radiation
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001380 name: Sky longwave radiation def: "Sky longwave radiation refers
+      to the part of the electromagnetic spectrum that is radiated from the sky in the form of thermal
+      radiation, or heat.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as thermal radiation emitted from the sky, which is the incoming (downwelling) longwave
@@ -252,8 +367,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00024.001
+  - reference: NEON_PRODUCT:DP1.00024.001
+    reference_title: Photosynthetically active radiation (PAR)
+    supports: SUPPORT
+    snippet: Photosynthetically Active Radiation (PAR) observations represent the radiation flux at wavelengths
+      between 400-700 nm, which constitute the wavelengths that drive photosynthesis
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000212 name: Photosynthetically active radiation def: "The portion of the
+      electromagnetic spectrum, typically between 400 and 700 nanometers, that can be utilized by plants
+      for photosynthesis.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The product measures PAR photon flux density; the BERVO concept names the radiation band, so
@@ -267,8 +390,14 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00038.001
+  - reference: NEON_PRODUCT:DP1.00038.001
+    reference_title: Stable isotopes in precipitation
+    supports: SUPPORT
+    snippet: Stable isotope ratios of 18O and 2H in precipitation water
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000466 name: Isotope ratio def: "The proportion of different isotopes of
+      an element in a sample, measured by mass spectrometry.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO isotope ratio is the generic proportion of isotopes of an element in a sample; the product
@@ -282,8 +411,14 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00040.001
+  - reference: NEON_PRODUCT:DP1.00040.001
+    reference_title: Soil heat flux plate
+    supports: SUPPORT
+    snippet: The amount of thermal energy moving by conduction across an area of soil in a unit of time
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000273 name: Heat flux def: "The rate of thermal energy transfer per unit
+      area across a surface or interface, typically measured in watts per square meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Heat flux is the rate of thermal energy transfer per unit area across a surface; soil heat
@@ -298,8 +433,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00041.001
+  - reference: NEON_PRODUCT:DP1.00041.001
+    reference_title: Soil temperature
+    supports: SUPPORT
+    snippet: Temperature of the soil at various depth below the soil surface from 2 cm up to 200 cm at
+      non-permafrost sites (up to 300 cm at Alaskan sites)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001477 name: Soil temperature def: "The thermal state of soil at specified
+      depths, measured in absolute temperature units.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Soil temperature is the thermal state of soil at specified depths (measured_in Soil), matching
@@ -313,8 +455,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00044.001
+  - reference: NEON_PRODUCT:DP1.00044.001
+    reference_title: Precipitation - weighing gauge
+    supports: SUPPORT
+    snippet: Bulk precipitation measured with a weighing gauge collector determined at hourly and daily
+      intervals
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000309 name: Total precipitation def: "The sum of all forms of precipitation,
+      including rain, snow, sleet, and hail, over a certain period.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The weighing gauge measures precipitation amount of all forms, matching Total precipitation;
@@ -328,8 +477,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00044.002
+  - reference: NEON_PRODUCT:DP1.00044.002
+    reference_title: Precipitation - load cell-based weighing gauge
+    supports: SUPPORT
+    snippet: Bulk precipitation measured with a weighing gauge collector housed within a Double-Fence
+      Intercomparison Reference (DFIR) determined at 1 and 30 minute intervals
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000309 name: Total precipitation def: "The sum of all forms of precipitation,
+      including rain, snow, sleet, and hail, over a certain period.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the sum of all forms of precipitation (rain, snow, sleet, hail) over a period, matching
@@ -343,8 +499,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00045.001
+  - reference: NEON_PRODUCT:DP1.00045.001
+    reference_title: Precipitation - tipping bucket
+    supports: SUPPORT
+    snippet: Bulk precipitation measured with a tipping bucket collector determined at 1-minute and 30-minute
+      intervals
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000309 name: Total precipitation def: "The sum of all forms of precipitation,
+      including rain, snow, sleet, and hail, over a certain period.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Gauge precipitation amount; Total precipitation is used for all NEON gauge products rather than
@@ -358,8 +521,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00046.001
+  - reference: NEON_PRODUCT:DP1.00046.001
+    reference_title: Precipitation - throughfall
+    supports: SUPPORT
+    snippet: Bulk precipitation measured below the canopy with a tipping bucket collector equipped with
+      troughs, determined at 1-minute and 30-minute intervals
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001829 name: Precipitation through canopy def: "The volumetric flow rate
+      of precipitation that penetrates through vegetation canopy to reach the ground surface.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Precipitation through canopy is precipitation that penetrates the vegetation canopy to
@@ -373,8 +543,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00066.001
+  - reference: NEON_PRODUCT:DP1.00066.001
+    reference_title: Photosynthetically active radiation (quantum line)
+    supports: SUPPORT
+    snippet: The quantum line sensor provides spatially averaged observations of photosynthetically active
+      radiation (PAR), i.e., wavelengths between 400-700 nm, at the soil surface over a one meter length
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000212 name: Photosynthetically active radiation def: "The portion of the
+      electromagnetic spectrum, typically between 400 and 700 nanometers, that can be utilized by plants
+      for photosynthesis.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO PAR is the 400-700 nm radiation band with no location context; the product is PAR measured
@@ -388,8 +566,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00094.001
+  - reference: NEON_PRODUCT:DP1.00094.001
+    reference_title: Soil water content and water salinity
+    supports: SUPPORT
+    snippet: Soil volumetric water content and an index of salinity at various depths below the soil surface
+      from 6 cm down to 200 cm at non-permafrost sites (down to 300 cm at Alaskan sites)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001743 name: Volumetric water content def: "The volume of water present
+      in soil expressed as a fraction of the total soil volume, representing the three-dimensional water
+      storage capacity and current moisture status of soil systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Volumetric water content is the volume of water as a fraction of total soil volume (measured_in
@@ -403,8 +589,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00094.001
+  - reference: NEON_PRODUCT:DP1.00094.001
+    reference_title: Soil water content and water salinity
+    supports: SUPPORT
+    snippet: Soil volumetric water content and an index of salinity at various depths below the soil surface
+      from 6 cm down to 200 cm at non-permafrost sites (down to 300 cm at Alaskan sites)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000427 name: Salinity def: "The concentration of dissolved salts in a solution,
+      typically expressed in parts per thousand or practical salinity units.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Salinity is the concentration of dissolved salts in a solution; the product also reports
@@ -418,8 +611,16 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00095.001
+  - reference: NEON_PRODUCT:DP1.00095.001
+    reference_title: Soil CO2 concentration
+    supports: SUPPORT
+    snippet: CO2 concentration in soil air at various depth below the soil surface starting at approximately
+      2 cm
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000957 name: Volumetric concentration of gaseous carbon dioxide def: "The
+      volume fraction of carbon dioxide gas present in soil pore spaces, typically expressed in parts
+      per million by volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Volumetric concentration of gaseous carbon dioxide is the CO2 volume fraction (ppmv) in
@@ -433,8 +634,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00096.001
+  - reference: NEON_PRODUCT:DP1.00096.001
+    reference_title: Soil physical and chemical properties, Megapit
+    supports: SUPPORT
+    snippet: Soil taxonomy, horizon names, horizon depths, soil bulk density, texture, and chemical properties
+      in the <= 2 mm soil fraction for each soil horizon in each Megapit.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001535 name: Soil bulk density def: "The mass of dry soil per unit volume
+      including pore spaces, representing soil compaction and structure.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the mass of dry soil per unit volume including pores; soil bulk density is one of
@@ -448,8 +656,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00096.001
+  - reference: NEON_PRODUCT:DP1.00096.001
+    reference_title: Soil physical and chemical properties, Megapit
+    supports: PARTIAL
+    snippet: Soil taxonomy, horizon names, horizon depths, soil bulk density, texture, and chemical properties
+      in the <= 2 mm soil fraction for each soil horizon in each Megapit.
+    explanation: Clay is one of the texture fractions; the source does not name it.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001528 name: Soil clay content def: "The mass of clay-sized particles per
+      unit mass of soil, representing the fine mineral fraction with high surface area.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the mass of clay-sized particles per unit mass of soil, one of the texture fractions
@@ -463,8 +679,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00096.001
+  - reference: NEON_PRODUCT:DP1.00096.001
+    reference_title: Soil physical and chemical properties, Megapit
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001523 name: Soil organic carbon content def: "The mass of organic carbon
+      per unit mass of soil, representing the soil carbon stock and fertility.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the mass of organic carbon per unit mass of soil; organic carbon is among the chemical
@@ -478,8 +704,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00098.001
+  - reference: NEON_PRODUCT:DP1.00098.001
+    reference_title: Relative humidity
+    supports: SUPPORT
+    snippet: Relative humidity, temperature, and dew or frost point temperature, available as one- and
+      thirty-minute averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000437 name: Relative humidity def: "The ratio of actual water vapor pressure
+      to saturation vapor pressure expressed as a percentage.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines Relative humidity as the ratio of actual to saturation water vapor pressure, the
@@ -493,8 +726,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00098.001
+  - reference: NEON_PRODUCT:DP1.00098.001
+    reference_title: Relative humidity
+    supports: SUPPORT
+    snippet: Relative humidity, temperature, and dew or frost point temperature, available as one- and
+      thirty-minute averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001370 name: Air temperature def: "The temperature of the ambient air at
+      a specified height above ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Air temperature (ambient air at a height above ground) matches the temperature reported
@@ -508,8 +748,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.00098.001
+  - reference: NEON_PRODUCT:DP1.00098.001
+    reference_title: Relative humidity
+    supports: SUPPORT
+    snippet: Relative humidity, temperature, and dew or frost point temperature, available as one- and
+      thirty-minute averages of 1 Hz observations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000504 name: Dew point def: "The temperature at which air becomes saturated
+      and water vapor begins to condense into liquid water.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Dew point is the temperature at which air becomes saturated and vapor condenses, matching
@@ -523,8 +770,14 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10014.001
+  - reference: NEON_PRODUCT:DP1.10014.001
+    reference_title: Coarse downed wood bulk density sampling
+    supports: SUPPORT
+    snippet: Raw bulk density measurements of coarse downed wood >= 2 cm diameter
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000233 name: Density def: "The ratio of a substance''s mass to its volume,
+      representing a fundamental physical property that affects material behavior and environmental processes.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Density is the generic mass-per-volume property; no wood- or coarse-woody-debris-specific
@@ -538,8 +791,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10023.001
+  - reference: NEON_PRODUCT:DP1.10023.001
+    reference_title: Herbaceous clip harvest
+    supports: SUPPORT
+    snippet: Dry weight of herbaceous vegetation harvested from individual clip strips, by functional
+      type
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000296 name: Biomass def: "The total quantity or weight of organisms in
+      a given area or volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO biomass is the total quantity or weight of organisms in an area; the product is a specific
@@ -553,8 +813,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10026.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.10026.001
+    reference_title: Plant foliar traits
+    supports: SUPPORT
+    snippet: Trait measurements include leaf mass per area, leaf water content, chlorophyll, carbon and
+      nitrogen concentrations and stable isotopes
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: PARTIAL
+    snippet: 'id: bervo:BERVO_0001847 name: Leaf chlorophyll content'
+    explanation: BERVO gives this term a name but no definition.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Leaf chlorophyll content is the content (g g-1) of Chlorophyll measured_in Leaf, matching
@@ -568,8 +835,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10026.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.10026.001
+    reference_title: Plant foliar traits
+    supports: SUPPORT
+    snippet: Trait measurements include leaf mass per area, leaf water content, chlorophyll, carbon and
+      nitrogen concentrations and stable isotopes
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000466 name: Isotope ratio def: "The proportion of different isotopes of
+      an element in a sample, measured by mass spectrometry.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Isotope ratio is the proportion of isotopes of an element in a sample measured by mass
@@ -583,8 +857,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10033.001
+  - reference: NEON_PRODUCT:DP1.10033.001
+    reference_title: Litterfall and fine woody debris production and chemistry
+    supports: SUPPORT
+    snippet: Dry weight of litterfall and fine woody debris collected from elevated and ground traps,
+      sorted to functional group, as well as periodic measurements of litter chemistry and stable isotopes
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000547 name: Litterfall def: "The transfer of dead plant material including
+      leaves, branches, flowers, and fruits from living vegetation to the soil surface.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Litterfall quantifies the rate of transfer of dead plant material (leaves, branches, etc.)
@@ -599,8 +880,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10047.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.10047.001
+    reference_title: Soil physical and chemical properties, distributed initial characterization
+    supports: SUPPORT
+    snippet: soil taxonomy, bulk density, particle size distribution, and a host of geochemical measurements
+      on a per horizon basis
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001535 name: Soil bulk density def: "The mass of dry soil per unit volume
+      including pore spaces, representing soil compaction and structure.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the mass of dry soil per unit volume including pores; bulk density is one of the physical
@@ -614,8 +902,19 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10047.001
+  - reference: NEON_PRODUCT:DP1.10047.001
+    reference_title: Soil physical and chemical properties, distributed initial characterization
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000882 name: Soil pH def: "The negative logarithm of hydrogen ion concentration
+      in soil solution, representing soil acidity or alkalinity conditions that affect chemical reactions
+      and biological processes.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the negative log of hydrogen ion concentration in soil solution; soil pH is among
@@ -629,8 +928,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10047.001
+  - reference: NEON_PRODUCT:DP1.10047.001
+    reference_title: Soil physical and chemical properties, distributed initial characterization
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001523 name: Soil organic carbon content def: "The mass of organic carbon
+      per unit mass of soil, representing the soil carbon stock and fertility.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the mass of organic carbon per unit mass of soil; soil organic carbon is among the
@@ -644,8 +953,14 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10055.001
+  - reference: NEON_PRODUCT:DP1.10055.001
+    reference_title: Plant phenology observations
+    supports: SUPPORT
+    snippet: Phenophase status and intensity of tagged plants
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000011 name: Phenological progress def: "The advancement of organisms through
+      seasonal life cycle stages such as flowering, fruiting, migration, or dormancy.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Phenological progress (synonym phenophase) is the advancement of organisms through seasonal
@@ -659,8 +974,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10066.001
+  - reference: NEON_PRODUCT:DP1.10066.001
+    reference_title: Root biomass and chemistry, Megapit
+    supports: PARTIAL
+    snippet: root carbon (C) and nitrogen (N) concentrations and stable isotopes from soil Megapits
+    explanation: The source reports the two concentrations, not their ratio.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001075 name: Root nitrogen to carbon ratio def: "Root nitrogen to carbon
+      ratio represents the mass ratio of nitrogen to carbon content in root tissues, indicating the nutritional
+      quality and metabolic activity of root systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Root nitrogen to carbon ratio is the N:C mass ratio in root tissues, one of the root chemistry
@@ -674,8 +997,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10066.001
+  - reference: NEON_PRODUCT:DP1.10066.001
+    reference_title: Root biomass and chemistry, Megapit
+    supports: SUPPORT
+    snippet: Standing stock of fine and coarse root biomass plus root carbon (C) and nitrogen (N) concentrations
+      and stable isotopes from soil Megapits
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000296 name: Biomass def: "The total quantity or weight of organisms in
+      a given area or volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The product includes root biomass alongside root chemistry; Biomass is one component.
@@ -688,8 +1018,14 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10067.001
+  - reference: NEON_PRODUCT:DP1.10067.001
+    reference_title: Root biomass and chemistry, periodic
+    supports: SUPPORT
+    snippet: Fine root biomass to 30cm depth via soil core sampling
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000296 name: Biomass def: "The total quantity or weight of organisms in
+      a given area or volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO biomass is the quantity/weight of organisms in an area; fine root biomass per area is one
@@ -703,8 +1039,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10067.001
+  - reference: NEON_PRODUCT:DP1.10067.001
+    reference_title: Root biomass and chemistry, periodic
+    supports: PARTIAL
+    snippet: Includes root carbon (C) and nitrogen (N) concentrations and stable isotopes.
+    explanation: The source reports the two concentrations, not their ratio.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001075 name: Root nitrogen to carbon ratio def: "Root nitrogen to carbon
+      ratio represents the mass ratio of nitrogen to carbon content in root tissues, indicating the nutritional
+      quality and metabolic activity of root systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The product reports root carbon and nitrogen chemistry; the root-specific ratio term is used
@@ -718,8 +1062,14 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10067.001
+  - reference: NEON_PRODUCT:DP1.10067.001
+    reference_title: Root biomass and chemistry, periodic
+    supports: SUPPORT
+    snippet: Includes root carbon (C) and nitrogen (N) concentrations and stable isotopes.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000466 name: Isotope ratio def: "The proportion of different isotopes of
+      an element in a sample, measured by mass spectrometry.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the proportion of isotopes of an element in a sample; root tissue stable isotope ratios
@@ -733,8 +1083,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10086.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.10086.001
+    reference_title: Soil physical and chemical properties, periodic
+    supports: SUPPORT
+    snippet: all soils are measured for moisture and pH
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000882 name: Soil pH def: "The negative logarithm of hydrogen ion concentration
+      in soil solution, representing soil acidity or alkalinity conditions that affect chemical reactions
+      and biological processes.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Soil pH is the negative log of hydrogen ion concentration in soil solution (measured_in
@@ -748,8 +1105,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10086.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.10086.001
+    reference_title: Soil physical and chemical properties, periodic
+    supports: PARTIAL
+    snippet: all soils are measured for moisture and pH
+    explanation: The source does not say that moisture is gravimetric.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001858 name: Gravimetric water content def: "The mass of water present
+      in soil expressed relative to the mass of dry soil, commonly determined by weighing a moist soil
+      sample, drying it to constant mass, and dividing the lost water mass by the dry soil mass.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Gravimetric water content is soil water mass relative to dry soil mass determined by weighing
@@ -763,8 +1128,14 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10086.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.10086.001
+    reference_title: Soil physical and chemical properties, periodic
+    supports: SUPPORT
+    snippet: total soil organic carbon (C) and nitrogen (N) concentrations
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001523 name: Soil organic carbon content def: "The mass of organic carbon
+      per unit mass of soil, representing the soil carbon stock and fertility.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Soil organic carbon per unit soil mass; the same term is used for all NEON soil chemistry products
@@ -778,8 +1149,19 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10098.001
+  - reference: NEON_PRODUCT:DP1.10098.001
+    reference_title: Vegetation structure
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000076 name: Height def: "The measurement of vertical extent from base
+      to top, representing the three-dimensional structure of organisms, landforms, and other environmental
+      features.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Height is the generic vertical extent of organisms/features; individual plant height is
@@ -793,8 +1175,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10098.001
+  - reference: NEON_PRODUCT_DESIGN:DP1.10098.001
+    reference_title: Vegetation structure
+    supports: PARTIAL
+    snippet: all woody individuals with DBH ≥ 10 cm, all palm trees, and all large tree ferns are mapped
+      and measured throughout the plot sampling area
+    explanation: DBH is diameter at breast height; here it sets which plants are measured.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000444 name: Diameter def: "The distance across a circular or spherical
+      object measured through its center.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Diameter is the distance across a circular object through its center; stem diameter is
@@ -808,8 +1198,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.10104.001
+  - reference: NEON_PRODUCT:DP1.10104.001
+    reference_title: Soil microbe biomass
+    supports: SUPPORT
+    snippet: Quantitative estimates of microbial biomass in soil samples using phospholipid fatty acid
+      (PLFA) analysis
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000296 name: Biomass def: "The total quantity or weight of organisms in
+      a given area or volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO biomass is the quantity or weight of organisms in a given area or volume; the product is
@@ -823,8 +1220,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20004.001
+  - reference: NEON_PRODUCT:DP1.20004.001
+    reference_title: Barometric pressure above water on-buoy
+    supports: SUPPORT
+    snippet: Barometric pressure, available as one-minute instantaneous measurements and thirty-minute
+      averages for both station pressure and pressure reduced to sea level
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001375 name: Atmospheric pressure def: "The pressure exerted by the weight
+      of the atmosphere at a given location, typically measured at ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Atmospheric pressure is the pressure exerted by the atmosphere at a location (Context Atmosphere,
@@ -838,8 +1242,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20008.001
+  - reference: NEON_PRODUCT:DP1.20008.001
+    reference_title: Specific conductivity of surface water
+    supports: SUPPORT
+    snippet: In situ sensor-based measurements of specific conductance in surface water, available as
+      five- and thirty-minute  averages in lakes and select wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability of a solution to conduct
+      electrical current per unit distance, measured in siemens per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the ability of a solution to conduct electrical current per unit distance, indicating
@@ -853,8 +1264,14 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20015.001
+  - reference: NEON_PRODUCT:DP1.20015.001
+    reference_title: Specific conductivity in groundwater
+    supports: SUPPORT
+    snippet: In situ sensor-based measurements of specific conductance of groundwater in wells
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability of a solution to conduct
+      electrical current per unit distance, measured in siemens per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Specific conductivity is defined for solutions without restricting the medium; the product measures
@@ -868,8 +1285,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20016.001
+  - reference: NEON_PRODUCT:DP1.20016.001
+    reference_title: Elevation of surface water
+    supports: SUPPORT
+    snippet: In situ sensor-based measurements of surface water elevation, available as 1-minute instantaneous
+      data, and five- and thirty-minute  averages in lakes, rivers, and wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000099 name: Altitude def: "The height of an object or point above sea
+      level or a reference ground level, affecting atmospheric pressure, temperature, and ecosystem characteristics.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Altitude is the height of a point above sea level or a reference level; surface water elevation
@@ -884,8 +1308,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20032.001
+  - reference: NEON_PRODUCT:DP1.20032.001
+    reference_title: Shortwave and longwave radiation above water on-buoy (net radiometer)
+    supports: SUPPORT
+    snippet: Net shortwave and longwave radiation on buoys is measured twice per minute and is reported
+      as 1-minute and 30-minute mean values
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000115 name: Shortwave radiation def: "Electromagnetic radiation with wavelengths
+      shorter than infrared radiation, primarily including visible light and ultraviolet radiation from
+      the sun.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic shortwave (solar visible/UV) radiation concept; corresponds to the incoming and outgoing
@@ -899,8 +1331,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20032.001
+  - reference: NEON_PRODUCT:DP1.20032.001
+    reference_title: Shortwave and longwave radiation above water on-buoy (net radiometer)
+    supports: SUPPORT
+    snippet: Net shortwave and longwave radiation on buoys is measured twice per minute and is reported
+      as 1-minute and 30-minute mean values
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000029 name: Longwave radiation def: "Electromagnetic radiation with wavelengths
+      longer than those of visible light, typically in the infrared range, that is emitted by all objects
+      based on their temperature.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic longwave (thermal infrared) radiation emitted by objects according to temperature; corresponds
@@ -914,8 +1354,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20032.001
+  - reference: NEON_PRODUCT:DP1.20032.001
+    reference_title: Shortwave and longwave radiation above water on-buoy (net radiometer)
+    supports: PARTIAL
+    snippet: Net shortwave and longwave radiation on buoys is measured twice per minute
+    explanation: The source gives net longwave radiation and does not mention its incoming component.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001380 name: Sky longwave radiation def: "Sky longwave radiation refers
+      to the part of the electromagnetic spectrum that is radiated from the sky in the form of thermal
+      radiation, or heat.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as thermal radiation emitted from the sky, which is the incoming (downwelling) longwave
@@ -929,8 +1377,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20042.001
+  - reference: NEON_PRODUCT:DP1.20042.001
+    reference_title: Photosynthetically active radiation at water surface
+    supports: SUPPORT
+    snippet: Photosynthetically Active Radiation (PAR) observations represent the radiation flux at wavelengths
+      between 400-700 nm, which constitute the wavelengths that drive photosynthesis
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000212 name: Photosynthetically active radiation def: "The portion of the
+      electromagnetic spectrum, typically between 400 and 700 nanometers, that can be utilized by plants
+      for photosynthesis.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Photosynthetically active radiation is the 400-700 nm radiation used for photosynthesis
@@ -945,8 +1401,14 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20048.001
+  - reference: NEON_PRODUCT:DP1.20048.001
+    reference_title: Discharge field collection
+    supports: SUPPORT
+    snippet: Discharge measurements from field-based surveys
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001819 name: Water discharge def: "The volumetric flow rate of water leaving
+      a system through outlets, channels, or drainage pathways.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Discharge is the volumetric flow rate through a stream channel; BERVO Water discharge defines
@@ -961,8 +1423,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20053.001
+  - reference: NEON_PRODUCT:DP1.20053.001
+    reference_title: Temperature (PRT) in surface water
+    supports: SUPPORT
+    snippet: Surface water temperature, available as five- and thirty-minute  averages, measured by a
+      platinum resistance thermometer at the sensor location in wadeable stream sites
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average kinetic energy
+      of particles in a substance, controlling reaction rates, phase transitions, and biological processes
+      in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Temperature is the generic thermal-state attribute; no surface-water temperature term exists
@@ -976,8 +1446,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20054.001
+  - reference: NEON_PRODUCT:DP1.20054.001
+    reference_title: Temperature (digital thermistor) of surface water
+    supports: SUPPORT
+    snippet: In situ digital thermistor-based measurements of surface water temperature, available as
+      five- and thirty-minute  averages in lakes, rivers, and wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average kinetic energy
+      of particles in a substance, controlling reaction rates, phase transitions, and biological processes
+      in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Temperature is the generic kinetic-energy measure; BERVO has no surface-water temperature
@@ -991,8 +1469,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20055.001
+  - reference: NEON_PRODUCT:DP1.20055.001
+    reference_title: Water temperature and conductivity in lakes from subsurface moored array of sensors
+    supports: SUPPORT
+    snippet: Measurements of water temperature and specific conductance in lakes from subsurface moored
+      array of sensors
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability of a solution to conduct
+      electrical current per unit distance, measured in siemens per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as a solution's ability to conduct current per unit distance; lake specific conductance
@@ -1006,8 +1491,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20055.001
+  - reference: NEON_PRODUCT:DP1.20055.001
+    reference_title: Water temperature and conductivity in lakes from subsurface moored array of sensors
+    supports: SUPPORT
+    snippet: Measurements of water temperature and specific conductance in lakes from subsurface moored
+      array of sensors
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average kinetic energy
+      of particles in a substance, controlling reaction rates, phase transitions, and biological processes
+      in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic temperature (average kinetic energy of particles); used for the lake water-temperature
@@ -1021,8 +1514,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20059.001
+  - reference: NEON_PRODUCT:DP1.20059.001
+    reference_title: Windspeed and direction above water on-buoy
+    supports: SUPPORT
+    snippet: Wind speed and direction; observations are made by a wind monitor consisting of a propeller
+      and vane design on lake and river buoys
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000278 name: Wind speed def: "The rate of air movement in the atmosphere,
+      typically measured as the magnitude of horizontal air velocity near Earth''s surface.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Wind speed is the magnitude of horizontal air velocity near Earth's surface, one of the
@@ -1036,8 +1536,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20059.001
+  - reference: NEON_PRODUCT:DP1.20059.001
+    reference_title: Windspeed and direction above water on-buoy
+    supports: SUPPORT
+    snippet: Wind speed and direction; observations are made by a wind monitor consisting of a propeller
+      and vane design on lake and river buoys
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000436 name: Wind direction def: "The direction from which wind originates,
+      typically expressed as compass bearing (0-360 degrees) or cardinal direction.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Wind direction is the compass bearing from which wind originates, the second field of the
@@ -1051,8 +1558,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20063.001
+  - reference: NEON_PRODUCT:DP1.20063.001
+    reference_title: Aquatic plant bryophyte chemical properties
+    supports: PARTIAL
+    snippet: Carbon (C) and nitrogen (N) concentrations of aquatic plant and bryophytes
+    explanation: The source reports the two concentrations, not their ratio.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001855 name: Plant nitrogen to carbon ratio def: "The nitrogen to carbon
+      mass ratio in plant tissues.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Plant nitrogen to carbon ratio is the N:C mass ratio in plant tissues, derivable from and
@@ -1066,8 +1580,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20066.001
+  - reference: NEON_PRODUCT:DP1.20066.001
+    reference_title: Aquatic plant bryophyte macroalgae clip harvest
+    supports: SUPPORT
+    snippet: Dry weight and taxonomic identification of aquatic plant, bryophyte, and macroalgae from
+      benthic quadrats in lakes, rivers, and wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000296 name: Biomass def: "The total quantity or weight of organisms in
+      a given area or volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The clip harvest measures biomass of aquatic plants, bryophytes, and macroalgae; BERVO Biomass
@@ -1081,8 +1602,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20092.001
+  - reference: NEON_PRODUCT:DP1.20092.001
+    reference_title: Chemical properties of groundwater
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000261 name: pH def: "A logarithmic scale that measures the acidity or
+      alkalinity of aqueous solutions, ranging from 0 to 14 with 7 representing neutrality.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO pH measures acidity/alkalinity of aqueous solutions, one of the general-chemistry fields
@@ -1096,8 +1627,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20092.001
+  - reference: NEON_PRODUCT:DP1.20092.001
+    reference_title: Chemical properties of groundwater
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability of a solution to conduct
+      electrical current per unit distance, measured in siemens per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Specific conductivity (solution conductance per unit distance) matches the groundwater
@@ -1111,8 +1652,14 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20092.001
+  - reference: NEON_PRODUCT:DP1.20092.001
+    reference_title: Chemical properties of groundwater
+    supports: SUPPORT
+    snippet: Grab samples of groundwater chemistry including general chemistry, anions, cations, and nutrients
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001705 name: Solution ion concentration def: "Solution ion concentration
+      refers to the measurement of the amount of ions present in a solution.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Solution ion concentration is the amount of ions present in a solution (Attribute Concentration,
@@ -1126,8 +1673,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20093.001
+  - reference: NEON_PRODUCT:DP1.20093.001
+    reference_title: Chemical properties of surface water
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000261 name: pH def: "A logarithmic scale that measures the acidity or
+      alkalinity of aqueous solutions, ranging from 0 to 14 with 7 representing neutrality.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO pH is the acidity/alkalinity of aqueous solutions incl. water quality, one of the general
@@ -1141,8 +1698,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20093.001
+  - reference: NEON_PRODUCT:DP1.20093.001
+    reference_title: Chemical properties of surface water
+    supports: NO_EVIDENCE
+    full_text_request:
+      reason: FIND_SUPPORT
+      note: The product text does not name this property. Look in the product's variables file or user
+        guide.
+      requested_by: claude-code
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability of a solution to conduct
+      electrical current per unit distance, measured in siemens per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Specific conductivity is the ability of a solution to conduct current indicating dissolved
@@ -1156,8 +1723,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20093.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.20093.001
+    reference_title: Chemical properties of surface water
+    supports: PARTIAL
+    snippet: dissolved and total nutrients and carbon
+    explanation: The source does not say that the dissolved carbon is organic.
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000097 name: Dissolved organic carbon def: "Carbon from organic compounds
+      that is dissolved in water, representing a mobile and bioavailable fraction of organic matter in
+      aquatic systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Dissolved organic carbon is organic carbon dissolved in water of streams and lakes; DOC
@@ -1171,8 +1746,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20097.001
+  - reference: NEON_PRODUCT:DP1.20097.001
+    reference_title: Dissolved gases in surface water
+    supports: SUPPORT
+    snippet: Grab samples of surface water dissolved gases including carbon dioxide, methane, and nitrous
+      oxide
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000192 name: Carbon dioxide concentration def: "The amount of carbon dioxide
+      present in a given volume of air or water, typically expressed in parts per million or other concentration
+      units.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the amount of CO2 in a given volume of air or water; dissolved CO2 in surface water
@@ -1186,8 +1769,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20099.001
+  - reference: NEON_PRODUCT:DP1.20099.001
+    reference_title: Groundwater and active layer measurements at permafrost sites
+    supports: SUPPORT
+    snippet: Measurements from ground surface to liquid groundwater and active layer thaw
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001522 name: Active layer depth of a permafrost soil def: "The maximum
+      depth of seasonal thaw in permafrost soils, representing the thickness of the seasonally unfrozen
+      layer.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines this as the depth of seasonal thaw in permafrost soils, matching the active-layer
@@ -1201,8 +1791,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20099.001
+  - reference: NEON_PRODUCT:DP1.20099.001
+    reference_title: Groundwater and active layer measurements at permafrost sites
+    supports: SUPPORT
+    snippet: Measurements from ground surface to liquid groundwater and active layer thaw
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001766 name: External water table depth def: "The vertical distance from
+      the land surface to the natural or unmanaged groundwater level in the surrounding landscape or regional
+      aquifer system.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines this as the vertical distance from land surface to the natural groundwater level,
@@ -1216,8 +1813,14 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20100.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP1.20100.001
+    reference_title: Elevation of groundwater
+    supports: SUPPORT
+    snippet: groundwater pressure converted to elevation above mean sea level
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000099 name: Altitude def: "The height of an object or point above sea
+      level or a reference ground level, affecting atmospheric pressure, temperature, and ecosystem characteristics.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Altitude is the height of a point above sea level or a reference level; groundwater elevation
@@ -1232,8 +1835,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20163.001
+  - reference: NEON_PRODUCT:DP1.20163.001
+    reference_title: Periphyton, seston, and phytoplankton chemical properties
+    supports: SUPPORT
+    snippet: Carbon (C), nitrogen (N), phosphorus (P), isotopes, chlorophyll a, and pheophytin of periphyton
+      and phytoplankton from benthic and water column samples in lakes, rivers, and wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000466 name: Isotope ratio def: "The proportion of different isotopes of
+      an element in a sample, measured by mass spectrometry.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Isotope ratio (proportion of isotopes of an element, by mass spectrometry) matches the
@@ -1247,8 +1857,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20166.001
+  - reference: NEON_PRODUCT:DP1.20166.001
+    reference_title: Periphyton, seston, and phytoplankton collection
+    supports: SUPPORT
+    snippet: Collection and biomass of periphyton and phytoplankton using multiple benthic and water column
+      sampling methods in lakes, rivers, and wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000296 name: Biomass def: "The total quantity or weight of organisms in
+      a given area or volume.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Biomass is the total quantity or weight of organisms in a given area or volume; periphyton/phytoplankton
@@ -1262,8 +1879,14 @@ mappings:
   relation: RELATED
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20191.001
+  - reference: NEON_PRODUCT:DP1.20191.001
+    reference_title: Riparian vegetation % cover
+    supports: SUPPORT
+    snippet: Assessment of riparian vegetation percent cover in wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001834 name: Percent area covered by specified plant def: "The proportion
+      of total land area occupied by a specific plant species or taxonomic group expressed as a percentage.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: NEON reports percent cover by vegetation category, whereas the BERVO term is cover by a specified
@@ -1277,8 +1900,14 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20193.001
+  - reference: NEON_PRODUCT:DP1.20193.001
+    reference_title: Salt-based stream discharge
+    supports: SUPPORT
+    snippet: Discharge measured using a constant-rate addition salt tracer during reaeration measurements
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001819 name: Water discharge def: "The volumetric flow rate of water leaving
+      a system through outlets, channels, or drainage pathways.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Discharge is the volumetric flow rate through a stream channel; BERVO Water discharge defines
@@ -1293,8 +1922,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20206.001
+  - reference: NEON_PRODUCT:DP1.20206.001
+    reference_title: Stable isotopes in surface water
+    supports: SUPPORT
+    snippet: Grab samples for stable isotope chemistry including water and particulate organic matter,
+      in lakes, rivers, and wadeable streams
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000466 name: Isotope ratio def: "The proportion of different isotopes of
+      an element in a sample, measured by mass spectrometry.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Isotope ratio is the generic proportion of isotopes of an element in a sample; it covers
@@ -1308,8 +1944,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20217.001
+  - reference: NEON_PRODUCT:DP1.20217.001
+    reference_title: Temperature of groundwater
+    supports: SUPPORT
+    snippet: In situ sensor-based measurements of groundwater temperature in each well
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average kinetic energy
+      of particles in a substance, controlling reaction rates, phase transitions, and biological processes
+      in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Temperature is the generic kinetic-energy measure; BERVO has no groundwater temperature
@@ -1323,8 +1966,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20254.001
+  - reference: NEON_PRODUCT:DP1.20254.001
+    reference_title: Depth profile at specific depths
+    supports: SUPPORT
+    snippet: Measurements of water column temperature and depth profile in non-wadeable streams and lakes
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000069 name: Depth def: "The measurement of vertical distance from a reference
+      surface downward, fundamental for characterizing soil profiles, water column structure, and three-dimensional
+      habitat characteristics.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as vertical distance downward from a reference surface, explicitly including water column
@@ -1338,8 +1988,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20254.001
+  - reference: NEON_PRODUCT:DP1.20254.001
+    reference_title: Depth profile at specific depths
+    supports: SUPPORT
+    snippet: Measurements of water column temperature and depth profile in non-wadeable streams and lakes
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average kinetic energy
+      of particles in a substance, controlling reaction rates, phase transitions, and biological processes
+      in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Generic temperature; used for the water-column temperature profile component because BERVO has
@@ -1353,8 +2010,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20261.001
+  - reference: NEON_PRODUCT:DP1.20261.001
+    reference_title: Photosynthetically active radiation below water surface
+    supports: SUPPORT
+    snippet: Photosynthetically Active Radiation (PAR) observations represent the radiation flux at wavelengths
+      between 400-700 nm, which constitute the wavelengths that drive photosynthesis
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000212 name: Photosynthetically active radiation def: "The portion of the
+      electromagnetic spectrum, typically between 400 and 700 nanometers, that can be utilized by plants
+      for photosynthesis.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO PAR is the 400-700 nm photosynthetic radiation band in general; no underwater-specific
@@ -1368,8 +2033,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20264.001
+  - reference: NEON_PRODUCT:DP1.20264.001
+    reference_title: Temperature at specific depth in surface water
+    supports: SUPPORT
+    snippet: Sensor based measurements of water temperature in lake and river sites
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000133 name: Temperature def: "A measure of the average kinetic energy
+      of particles in a substance, controlling reaction rates, phase transitions, and biological processes
+      in environmental systems.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Temperature is the generic kinetic-energy measure; BERVO has no lake/river water-column
@@ -1383,8 +2055,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20271.001
+  - reference: NEON_PRODUCT:DP1.20271.001
+    reference_title: Relative humidity and air temperature above water on-buoy
+    supports: SUPPORT
+    snippet: Relative humidity, air temperature, and dew or frost point temperature, available as one-
+      and thirty-minute averages
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000437 name: Relative humidity def: "The ratio of actual water vapor pressure
+      to saturation vapor pressure expressed as a percentage.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Relative humidity (ratio of actual to saturation vapor pressure) is the headline buoy humidity
@@ -1398,8 +2077,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20271.001
+  - reference: NEON_PRODUCT:DP1.20271.001
+    reference_title: Relative humidity and air temperature above water on-buoy
+    supports: SUPPORT
+    snippet: Relative humidity, air temperature, and dew or frost point temperature, available as one-
+      and thirty-minute averages
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001370 name: Air temperature def: "The temperature of the ambient air at
+      a specified height above ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Air temperature (ambient air at a height above ground/water) matches the buoy air temperature
@@ -1413,8 +2099,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20271.001
+  - reference: NEON_PRODUCT:DP1.20271.001
+    reference_title: Relative humidity and air temperature above water on-buoy
+    supports: SUPPORT
+    snippet: Relative humidity, air temperature, and dew or frost point temperature, available as one-
+      and thirty-minute averages
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000504 name: Dew point def: "The temperature at which air becomes saturated
+      and water vapor begins to condense into liquid water.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Dew point (temperature at which air saturates and vapor condenses) matches the dew/frost
@@ -1428,8 +2121,14 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20276.001
+  - reference: NEON_PRODUCT:DP1.20276.001
+    reference_title: Stable isotopes in groundwater
+    supports: SUPPORT
+    snippet: Grab samples for stable isotopes of water in groundwater
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000466 name: Isotope ratio def: "The proportion of different isotopes of
+      an element in a sample, measured by mass spectrometry.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO isotope ratio is the generic proportion of isotopes of an element in a sample; the product
@@ -1443,8 +2142,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20288.001
+  - reference: NEON_PRODUCT:DP1.20288.001
+    reference_title: Water quality
+    supports: SUPPORT
+    snippet: In-situ, sensor-based measurements of water temperature, specific conductance, dissolved
+      oxygen, pH, turbidity, fluorescent dissolved organic matter (fDOM) and chlorophyll-a (lake and river
+      sites only)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000261 name: pH def: "A logarithmic scale that measures the acidity or
+      alkalinity of aqueous solutions, ranging from 0 to 14 with 7 representing neutrality.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO pH measures acidity/alkalinity of aqueous solutions, one sonde field in surface water.
@@ -1457,8 +2164,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20288.001
+  - reference: NEON_PRODUCT:DP1.20288.001
+    reference_title: Water quality
+    supports: SUPPORT
+    snippet: In-situ, sensor-based measurements of water temperature, specific conductance, dissolved
+      oxygen, pH, turbidity, fluorescent dissolved organic matter (fDOM) and chlorophyll-a (lake and river
+      sites only)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000426 name: Specific conductivity def: "The ability of a solution to conduct
+      electrical current per unit distance, measured in siemens per meter.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Specific conductivity (solution conductance per unit distance) matches the sonde specific
@@ -1472,8 +2187,16 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP1.20288.001
+  - reference: NEON_PRODUCT:DP1.20288.001
+    reference_title: Water quality
+    supports: SUPPORT
+    snippet: In-situ, sensor-based measurements of water temperature, specific conductance, dissolved
+      oxygen, pH, turbidity, fluorescent dissolved organic matter (fDOM) and chlorophyll-a (lake and river
+      sites only)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001836 name: Turbidity of water def: "The optical property of water indicating
+      the degree of light scattering by suspended particles and dissolved substances.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Turbidity of water is light scattering by suspended particles in water (measured_in Water,
@@ -1487,8 +2210,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP2.30011.001
+  - reference: NEON_PRODUCT:DP2.30011.001
+    reference_title: Albedo - spectrometer - flightline
+    supports: SUPPORT
+    snippet: Total amount of solar radiation in the 0.4 to 2.5 micron band reflected by the Earth surface
+      into an upward hemisphere divided by the total amount incident from this hemisphere
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000263 name: Albedo def: "A measure of the reflectivity of a surface, expressed
+      as the fraction of incident electromagnetic radiation that is reflected rather than absorbed.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the fraction of incident electromagnetic radiation reflected by a surface; the product
@@ -1502,8 +2232,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP2.30011.002
+  - reference: NEON_PRODUCT:DP2.30011.002
+    reference_title: Albedo - spectrometer - bidirectional flightline
+    supports: SUPPORT
+    snippet: Total amount of solar radiation in the 0.4 to 2.5 micron band reflected by the Earth surface
+      into an upward hemisphere divided by the total amount incident from this hemisphere
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000263 name: Albedo def: "A measure of the reflectivity of a surface, expressed
+      as the fraction of incident electromagnetic radiation that is reflected rather than absorbed.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Albedo is the fraction of incident radiation reflected by a surface; it covers the 0.4-2.5
@@ -1517,8 +2254,18 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP2.30012.001
+  - reference: NEON_PRODUCT:DP2.30012.001
+    reference_title: LAI - spectrometer - flightline
+    supports: SUPPORT
+    snippet: 'Leaf Area Index (LAI): the ratio of upper leaf surface area to ground area (for broadleaf
+      canopies), or projected conifer needle surface area to ground area (for coniferous plants) for a
+      given unit area; quantified by an industry standard (ATCOR) algorithm based on Soil Adjusted Vegetation
+      Index (SAVI) as input; level 2 data are provided by flight line'
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000164 name: Leaf area index def: "The ratio of total leaf area to ground
+      area covered by vegetation, representing the amount of photosynthetic surface available for light
+      interception.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Leaf area index is the ratio of total leaf area to ground area, matching the LAI definition
@@ -1532,8 +2279,18 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP2.30012.002
+  - reference: NEON_PRODUCT:DP2.30012.002
+    reference_title: LAI - spectrometer - bidirectional flightline
+    supports: SUPPORT
+    snippet: 'Leaf Area Index (LAI): the ratio of upper leaf surface area to ground area (for broadleaf
+      canopies), or projected conifer needle surface area to ground area (for coniferous plants) for a
+      given unit area; quantified by an industry standard (ATCOR) algorithm based on Soil Adjusted Vegetation
+      Index (SAVI) as input'
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000164 name: Leaf area index def: "The ratio of total leaf area to ground
+      area covered by vegetation, representing the amount of photosynthetic surface available for light
+      interception.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the ratio of total leaf area to ground area covered by vegetation, matching the product's
@@ -1547,8 +2304,17 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP2.30014.001
+  - reference: NEON_PRODUCT:DP2.30014.001
+    reference_title: fPAR - spectrometer - flightline
+    supports: SUPPORT
+    snippet: The fraction of incident photosynthetically active radiation (400-700 nm) absorbed by the
+      green elements of a vegetation canopy; calculated by an industry standard (ATCOR) algorithm based
+      on Soil Adjusted Vegetation Index (SAVI) as input
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000572 name: Fraction of incoming photosynthetically active radiation absorbed
+      by canopy def: "The proportion of incident photosynthetically active radiation that is absorbed
+      by plant canopy rather than transmitted or reflected.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines this as the proportion of incident PAR absorbed by the plant canopy, which is exactly
@@ -1562,8 +2328,19 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP2.30014.002
+  - reference: NEON_PRODUCT:DP2.30014.002
+    reference_title: fPAR - spectrometer - bidirectional flightline
+    supports: SUPPORT
+    snippet: The fraction of incident photosynthetically active radiation (400-700 nm) absorbed by the
+      green elements of a vegetation canopy; calculated by an industry standard (ATCOR) algorithm based
+      on Soil Adjusted Vegetation Index (SAVI) as input. fPAR data are derived from the topographic and
+      BRDF corrected reflectance data product, "Spectrometer orthorectified surface bidirectional reflectance
+      - flight line" (DP1.30006.002)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000572 name: Fraction of incoming photosynthetically active radiation absorbed
+      by canopy def: "The proportion of incident photosynthetically active radiation that is absorbed
+      by plant canopy rather than transmitted or reflected.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Fraction of incoming photosynthetically active radiation absorbed by canopy is the proportion
@@ -1577,8 +2354,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30011.001
+  - reference: NEON_PRODUCT:DP3.30011.001
+    reference_title: Albedo - spectrometer - mosaic
+    supports: SUPPORT
+    snippet: Total amount of solar radiation in the 0.4 to 2.5 micron band reflected by the Earth’s surface
+      into an upward hemisphere divided by the total amount incident from this hemisphere
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000263 name: Albedo def: "A measure of the reflectivity of a surface, expressed
+      as the fraction of incident electromagnetic radiation that is reflected rather than absorbed.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Albedo is the fraction of incident radiation reflected by a surface; it covers the 0.4-2.5
@@ -1592,8 +2376,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30011.002
+  - reference: NEON_PRODUCT:DP3.30011.002
+    reference_title: Albedo - spectrometer - bidirectional mosaic
+    supports: SUPPORT
+    snippet: Total amount of solar radiation in the 0.4 to 2.5 micron band reflected by the Earth’s surface
+      into an upward hemisphere divided by the total amount incident from this hemisphere
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000263 name: Albedo def: "A measure of the reflectivity of a surface, expressed
+      as the fraction of incident electromagnetic radiation that is reflected rather than absorbed.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Albedo is the fraction of incident radiation reflected by a surface; this product is broadband
@@ -1608,8 +2399,18 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30012.001
+  - reference: NEON_PRODUCT:DP3.30012.001
+    reference_title: LAI - spectrometer - mosaic
+    supports: SUPPORT
+    snippet: The ratio of upper leaf surface area to ground area (for broadleaf canopies), or projected
+      conifer needle surface area to ground area (for coniferous plants) for a given unit area; quantified
+      by an industry standard (ATCOR) algorithm based on Soil Adjusted Vegetation Index (SAVI) as input;
+      level 3 data are provided as 1 km by 1 km mosaic tiles
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000164 name: Leaf area index def: "The ratio of total leaf area to ground
+      area covered by vegetation, representing the amount of photosynthetic surface available for light
+      interception.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the ratio of total leaf area to ground area covered by vegetation, matching the product's
@@ -1623,8 +2424,18 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30012.002
+  - reference: NEON_PRODUCT:DP3.30012.002
+    reference_title: LAI - spectrometer - bidirectional mosaic
+    supports: SUPPORT
+    snippet: The ratio of upper leaf surface area to ground area (for broadleaf canopies), or projected
+      conifer needle surface area to ground area (for coniferous plants) for a given unit area; quantified
+      by an industry standard (ATCOR) algorithm based on Soil Adjusted Vegetation Index (SAVI) as input;
+      level 3 data are provided as 1 km by 1 km mosaic tiles
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000164 name: Leaf area index def: "The ratio of total leaf area to ground
+      area covered by vegetation, representing the amount of photosynthetic surface available for light
+      interception.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Leaf area index is the ratio of total leaf area to ground area, the quantity delivered
@@ -1638,8 +2449,17 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30014.001
+  - reference: NEON_PRODUCT:DP3.30014.001
+    reference_title: fPAR - spectrometer - mosaic
+    supports: SUPPORT
+    snippet: The fraction of incident photosynthetically active radiation (400-700 nm) absorbed by the
+      green elements of a vegetation canopy; mosaicked from the fPAR Level 2 product onto a spatially
+      uniform grid at 1 m spatial resolution and provided as 1 km by 1 km tiles
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000572 name: Fraction of incoming photosynthetically active radiation absorbed
+      by canopy def: "The proportion of incident photosynthetically active radiation that is absorbed
+      by plant canopy rather than transmitted or reflected.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Fraction of incoming photosynthetically active radiation absorbed by canopy is the proportion
@@ -1653,8 +2473,17 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30014.002
+  - reference: NEON_PRODUCT:DP3.30014.002
+    reference_title: fPAR - spectrometer - bidirectional mosaic
+    supports: SUPPORT
+    snippet: The fraction of incident photosynthetically active radiation (400-700 nm) absorbed by the
+      green elements of a vegetation canopy; mosaicked from the fPAR Level 2 product onto a spatially
+      uniform grid at 1 m spatial resolution and provided as 1 km by 1 km tiles
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000572 name: Fraction of incoming photosynthetically active radiation absorbed
+      by canopy def: "The proportion of incident photosynthetically active radiation that is absorbed
+      by plant canopy rather than transmitted or reflected.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the proportion of incident PAR absorbed by the plant canopy rather than transmitted
@@ -1669,8 +2498,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30015.001
+  - reference: NEON_PRODUCT:DP3.30015.001
+    reference_title: Ecosystem structure
+    supports: SUPPORT
+    snippet: Height of the top of canopy above bare earth (Canopy Height Model (CHM))
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000708 name: Canopy height over grid def: "The maximum vertical extent
+      of vegetation canopy averaged across a computational grid cell, representing ecosystem structural
+      characteristics.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO defines this as the vertical extent of vegetation canopy over a grid cell (Attribute Height,
@@ -1684,8 +2520,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30024.001
+  - reference: NEON_PRODUCT:DP3.30024.001
+    reference_title: Elevation - LiDAR
+    supports: SUPPORT
+    snippet: Bare earth elevation surface (DTM) and actual surface (DSM) given in meters in the NAVD88
+      (Geoid12A realization) vertical reference frame
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000099 name: Altitude def: "The height of an object or point above sea
+      level or a reference ground level, affecting atmospheric pressure, temperature, and ecosystem characteristics.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Altitude is the height of a point above sea level or a reference level; the DTM/DSM give
@@ -1699,8 +2542,18 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30025.001
+  - reference: NEON_PRODUCT:DP3.30025.001
+    reference_title: Slope and Aspect - LiDAR
+    supports: SUPPORT
+    snippet: Slope is a ratio of rise over run (height over distance) of the bare earth elevation product
+      given in degrees; aspect is the direction of the steepest slope of the bare earth elevation product
+      (e.g., north, east, south, west) given in degrees clockwise from grid north; both mosaicked onto
+      a spatially uniform grid at 1 m spatial resolution in 1 km by 1 km tiles
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000684 name: Measurement of slope def: "The angle of inclination of land
+      surface relative to horizontal, expressed in degrees, affecting water flow, erosion, and solar radiation
+      receipt.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the angle of inclination of the land surface relative to horizontal in degrees, matching
@@ -1714,8 +2567,17 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP3.30025.001
+  - reference: NEON_PRODUCT:DP3.30025.001
+    reference_title: Slope and Aspect - LiDAR
+    supports: SUPPORT
+    snippet: Slope is a ratio of rise over run (height over distance) of the bare earth elevation product
+      given in degrees; aspect is the direction of the steepest slope of the bare earth elevation product
+      (e.g., north, east, south, west) given in degrees clockwise from grid north; both mosaicked onto
+      a spatially uniform grid at 1 m spatial resolution in 1 km by 1 km tiles
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000685 name: Aspect def: "The compass direction that a land surface faces,
+      expressed in degrees from north, determining solar radiation exposure and microclimate conditions.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the compass direction a land surface faces in degrees from north, matching the LiDAR
@@ -1729,8 +2591,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00001.001
+  - reference: NEON_PRODUCT_DESIGN:DP4.00001.001
+    reference_title: Summary weather statistics
+    supports: SUPPORT
+    snippet: The L1 data products used to generate summary weather statistics are 2D wind speed (DP1.00001.001),
+      Triple aspirated air temperature (DP1.00003.001)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001370 name: Air temperature def: "The temperature of the ambient air at
+      a specified height above ground level.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as temperature of ambient air at a specified height above ground; air temperature is
@@ -1744,8 +2613,14 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00001.001
+  - reference: NEON_PRODUCT_DESIGN:DP4.00001.001
+    reference_title: Summary weather statistics
+    supports: SUPPORT
+    snippet: Shortwave radiation (primary pyranometer) (DP1.00022.001), and Relative humidity (DP1.00098.001)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000437 name: Relative humidity def: "The ratio of actual water vapor pressure
+      to saturation vapor pressure expressed as a percentage.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the ratio of actual to saturation water vapor pressure as a percentage; relative humidity
@@ -1759,8 +2634,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00001.001
+  - reference: NEON_PRODUCT_DESIGN:DP4.00001.001
+    reference_title: Summary weather statistics
+    supports: SUPPORT
+    snippet: The L1 data products used to generate summary weather statistics are 2D wind speed (DP1.00001.001),
+      Triple aspirated air temperature (DP1.00003.001)
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000278 name: Wind speed def: "The rate of air movement in the atmosphere,
+      typically measured as the magnitude of horizontal air velocity near Earth''s surface.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as the magnitude of horizontal air velocity near Earth's surface; wind speed is one of
@@ -1774,8 +2656,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00130.001
+  - reference: NEON_PRODUCT:DP4.00130.001
+    reference_title: Continuous discharge
+    supports: SUPPORT
+    snippet: Continuous measurements of stream discharge calculated from a stage-discharge rating curve
+      and sensor-based measurements of water surface elevation
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0001819 name: Water discharge def: "The volumetric flow rate of water leaving
+      a system through outlets, channels, or drainage pathways.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Discharge is the volumetric flow rate through a stream channel; BERVO Water discharge defines
@@ -1790,8 +2679,15 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00132.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP4.00132.001
+    reference_title: Bathymetric and morphological maps
+    supports: SUPPORT
+    snippet: Hydroacoustics are utilized to detect the depth of a water body
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_8000069 name: Depth def: "The measurement of vertical distance from a reference
+      surface downward, fundamental for characterizing soil profiles, water column structure, and three-dimensional
+      habitat characteristics.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: Defined as vertical distance downward from a reference surface incl. water column structure;
@@ -1805,8 +2701,17 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00200.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP4.00200.001
+    reference_title: Bundled data products - eddy covariance
+    supports: SUPPORT
+    snippet: Net surface-atmosphere exchange, or “flux” quantifies how much heat, water (H2O) and carbon
+      dioxide (CO2) are transferred between an ecosystem and the atmosphere. ... DP4.00067 Carbon dioxide
+      flux
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000326 name: Net ecosystem carbon dioxide exchange def: "The net flux of
+      carbon dioxide between an ecosystem and the atmosphere representing the balance between photosynthetic
+      carbon uptake and respiratory carbon release.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Net ecosystem carbon dioxide exchange is the net CO2 flux between the ecosystem and atmosphere,
@@ -1820,8 +2725,17 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00200.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP4.00200.001
+    reference_title: Bundled data products - eddy covariance
+    supports: SUPPORT
+    snippet: Net surface-atmosphere exchange, or “flux” quantifies how much heat, water (H2O) and carbon
+      dioxide (CO2) are transferred between an ecosystem and the atmosphere. ... DP4.00137 Latent heat
+      flux
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000002 name: Ecosystem latent heat flux def: "EcoSIM output: The energy
+      transfer associated with water vapor movement from terrestrial surfaces to the atmosphere through
+      evapotranspiration processes.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Ecosystem latent heat flux is energy transfer with water vapour from the surface to the
@@ -1835,8 +2749,17 @@ mappings:
   relation: NARROW
   origin: CURATED
   evidence:
-  - https://github.com/bioepic-data/bervo/blob/23b551635d42614ec09a5670866d714007039011/bervo.obo
-  - https://data.neonscience.org/data-products/DP4.00200.001
+  - reference: NEON_PRODUCT_ABSTRACT:DP4.00200.001
+    reference_title: Bundled data products - eddy covariance
+    supports: SUPPORT
+    snippet: Net surface-atmosphere exchange, or “flux” quantifies how much heat, water (H2O) and carbon
+      dioxide (CO2) are transferred between an ecosystem and the atmosphere. ... DP4.00002 Sensible heat
+      flux
+  - reference: url:https://raw.githubusercontent.com/bioepic-data/bervo/23b551635d42614ec09a5670866d714007039011/bervo.obo
+    supports: SUPPORT
+    snippet: 'id: bervo:BERVO_0000003 name: Ecosystem sensible heat flux def: "EcoSIM output: The direct
+      transfer of thermal energy between the atmosphere and land surface entities including ground surface
+      and vegetation through conduction and convection.'
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: BERVO Ecosystem sensible heat flux is the direct thermal energy transfer between atmosphere and

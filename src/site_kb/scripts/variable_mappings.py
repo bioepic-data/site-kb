@@ -4,6 +4,8 @@ from copy import deepcopy
 from pathlib import Path
 import yaml
 
+from site_kb.scripts.evidence import valid_items, without_quotes
+
 
 def read_mappings(directory: Path) -> list[dict]:
     """Load reusable assertions; full LinkML validation runs in validate-db."""
@@ -26,9 +28,8 @@ def read_mappings(directory: Path) -> list[dict]:
                 raise ValueError(f"{path}: unsupported mapping relation")
             if mapping.get("origin") not in {"SOURCE", "CURATED"}:
                 raise ValueError(f"{path}: unsupported mapping origin")
-            evidence = mapping.get("evidence")
-            if not isinstance(evidence, list) or not evidence or any(not isinstance(v, str) or not v for v in evidence):
-                raise ValueError(f"{path}: mapping requires evidence URLs")
+            if not valid_items(mapping.get("evidence")):
+                raise ValueError(f"{path}: mapping requires evidence items")
             key = (mapping["source"], mapping["source_id"], target["id"], mapping["origin"])
             if key in relations and relations[key] != mapping["relation"]:
                 raise ValueError(f"{path}: conflicting relations for {key}")
@@ -41,6 +42,7 @@ def read_mappings(directory: Path) -> list[dict]:
 def apply_mappings(sites: dict[str, dict], mappings: list[dict]) -> None:
     by_source = {}
     for mapping in mappings:
+        mapping = {**mapping, "evidence": without_quotes(mapping["evidence"])}
         by_source.setdefault((mapping["source"], mapping["source_id"]), []).append(mapping)
     for site in sites.values():
         for variable in site.get("variables", []):

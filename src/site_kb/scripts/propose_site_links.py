@@ -51,7 +51,8 @@ def propose(records: dict[str, dict], field_sites: dict | None) -> dict:
         code = match.group(1)
         whole = deims.get((registration(neon[code], "DEIMS") or {}).get("network_id"), neon[code])
         relations.append({"subject": record["id"], "predicate": "PART_OF", "object": neon[code]["id"], "origin": "CURATED",
-                          "evidence": [tower["network_url"], f"https://www.neonscience.org/field-sites/{code.lower()}"],
+                          "evidence": [{"reference": f"url:{url}", "supports": "SUPPORT"} for url in
+                                       (tower["network_url"], f"https://www.neonscience.org/field-sites/{code.lower()}")],
                           "notes": f"AmeriFlux names this tower for NEON site {code}. "
                                    f"Containment preview: {containment(record, whole)}."})
     if field_sites:
@@ -63,7 +64,8 @@ def propose(records: dict[str, dict], field_sites: dict | None) -> dict:
                     pairs.add(tuple(sorted((row["site_id"], other))))
         for a, b in sorted(pairs):
             relations.append({"subject": neon[a]["id"], "predicate": "COLOCATED_WITH", "object": neon[b]["id"],
-                              "origin": "SOURCE", "evidence": [field_sites["source_url"]],
+                              "origin": "SOURCE",
+                              "evidence": [{"reference": f"url:{field_sites['source_url']}", "supports": "SUPPORT"}],
                               "notes": "NEON field site metadata lists these sites as colocated."})
     return {"clusters": clusters, "relations": relations}
 
@@ -95,7 +97,7 @@ def main(
     snapshot = json.loads(gzip.decompress(field_sites.read_bytes())) if field_sites.exists() else None
     result = outstanding(propose(records, snapshot), read_harmonization(curated_dir / "harmonization"))
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text("# Proposals for review; copy accepted entries into db/curated/harmonization/.\n"
+    output.write_text("# Proposals for review; add a checked snippet to each\n# relation's evidence, then copy accepted entries into db/curated/harmonization/.\n"
                       + yaml.safe_dump(result, sort_keys=False, allow_unicode=True, width=100))
     typer.echo(f"{len(result['clusters'])} cluster and {len(result['relations'])} relation proposals written to {output}")
 

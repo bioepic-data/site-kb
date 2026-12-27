@@ -1,0 +1,7 @@
+---
+reference_id: ENVTHES:22289
+extractor_version: 1
+content_type: abstract_only
+---
+
+[{'uri': 'http://vocabs.lter-europe.net/EnvThes/', 'type': ['owl:Ontology', 'skos:ConceptScheme'], 'prefLabel': {'lang': 'en', 'value': 'EnvThes'}}, {'uri': 'http://vocabs.lter-europe.net/EnvThes/20935', 'type': 'skos:Concept', 'narrower': {'uri': 'http://vocabs.lter-europe.net/EnvThes/22289'}, 'prefLabel': {'lang': 'en', 'value': 'variable'}}, {'uri': 'http://vocabs.lter-europe.net/EnvThes/22289', 'type': 'skos:Concept', 'dct:created': {'type': 'http://www.w3.org/2001/XMLSchema#date', 'value': '2016-03-31'}, 'dct:creator': {'lang': 'en', 'value': 'herbert.schentz@umweltbundesamt.at'}, 'dct:modified': {'type': 'http://www.w3.org/2001/XMLSchema#date', 'value': '2018-12-18'}, 'altLabel': {'lang': 'en', 'value': 'specific conductance'}, 'broader': {'uri': 'http://vocabs.lter-europe.net/EnvThes/20935'}, 'skos:definition': {'lang': 'en', 'value': 'conductivity relative to pure water at 25 ° C'}, 'exactMatch': [{'uri': 'https://vocab.lternet.edu/vocab/vocab/?tema=548'}, {'uri': 'http://en.wikipedia.org/wiki/specific_conductivity'}], 'inScheme': {'uri': 'http://vocabs.lter-europe.net/EnvThes/'}, 'prefLabel': {'lang': 'en', 'value': 'specific conductivity'}, 'skos:scopeNote': {'lang': 'en', 'value': 'US LTER controlled vocabulary'}}]

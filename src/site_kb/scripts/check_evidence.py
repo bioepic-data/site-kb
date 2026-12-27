@@ -18,6 +18,9 @@ import yaml
 ROOT = Path(__file__).parents[3]
 SCHEMA = ROOT / "src/site_kb/schema/site_kb.yaml"
 TARGETS = {
+    "harmonization": "SiteHarmonizationCollection",
+    "variable_mappings": "VariableMappingCollection",
+    "classification_mappings": "ClassificationMappingCollection",
     "sample_links": "SiteSampleLinkCollection",
     "sites": "SiteCollection",
     "overrides": "SiteCollection",

@@ -1,0 +1,27 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: variable_mappings_neon_bervo
+  path: db/curated/variable_mappings/neon_bervo.yaml
+session:
+  id: 2026-12-24T154238Z-claude-code-223ae4
+  timestamp: '2026-12-24T15:42:38Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-6
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/8
+events:
+- type: EDIT
+  outcome: needs_followup
+  sections:
+  - mappings
+  summary: Quoted NEON product text and BERVO terms for 114 of 122 mappings
+  details: 'Eight mappings carry FIND_SUPPORT requests because the NEON product text never names the property:
+    pH (3), specific conductivity (2), soil organic carbon (2), plant height (1). Nine more are PARTIAL.
+    Leaf chlorophyll content has no BERVO definition. No target or relation changed. Many BERVO definitions
+    credit Claude Sonnet 4 as their source and need expert review. Quotes were taken from sources fetched
+    with linkml-reference-validator and pass just validate-quotes, which CI runs.'

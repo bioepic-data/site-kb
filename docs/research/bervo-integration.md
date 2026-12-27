@@ -44,9 +44,9 @@ The source URL/checksum is recorded in `cache/ontologies/sources.json`.
   preserved. Candidate fields remain separate from site observations.
 - Eight DEIMS/EnvThes declarations: air temperature, soil pH, soil temperature,
   water temperature, lake temperature, conductivity, water salinity and specific
-  conductivity. Live EnvThes definitions could not be retrieved, so the mappings
-  explicitly record that limitation. Five are provisional CLOSE matches based on
-  preserved source labels and target definitions; the three aquatic-context
+  conductivity. EnvThes definitions could not be retrieved at first; since 2026-12-24
+  they are quoted as evidence for seven, and soil pH has labels but no definition.
+  Five are provisional CLOSE matches based on source and target definitions; the three aquatic-context
   matches use BROAD. No DEIMS exact equivalence is asserted.
 
 `source: site-kb` plus a catalog `source_id` targets a local definition directly,

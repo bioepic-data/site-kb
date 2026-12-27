@@ -60,7 +60,7 @@ def test_bervo_mapping_target_rejects_wrong_canonical_label(tmp_path):
     validator = Validator(schema=str(SCHEMA), validation_plugins=[plugin])
     data = {'mappings': [{'source': 'site-kb', 'source_id': 'site_kb:temperature',
             'target': {'id': 'BERVO:8000133', 'label': 'Air temperature'},
-            'relation': 'BROAD', 'origin': 'CURATED', 'evidence': ['https://example.org/review']}]}
+            'relation': 'BROAD', 'origin': 'CURATED', 'evidence': [{'reference': 'url:https://example.org/review', 'supports': 'SUPPORT'}]}]}
     assert validator.validate(data, target_class='VariableMappingCollection').results
     data['mappings'][0]['target']['label'] = 'Temperature'
     assert not validator.validate(data, target_class='VariableMappingCollection').results
@@ -75,7 +75,7 @@ def test_classification_mapping_target_rejects_wrong_canonical_label(tmp_path):
     validator = Validator(schema=str(SCHEMA), validation_plugins=[plugin])
     data = {'mappings': [{'source': 'NEON', 'scheme': 'site_subtype', 'value': 'Lake', 'target_slot': 'SITE_TYPE',
             'target': {'id': 'ENVO:00000020', 'label': 'pond'}, 'relation': 'CLOSE', 'origin': 'CURATED',
-            'evidence': ['https://example.org/review']}]}
+            'evidence': [{'reference': 'url:https://example.org/review', 'supports': 'SUPPORT'}]}]}
     assert validator.validate(data, target_class='ClassificationMappingCollection').results
     data['mappings'][0]['target']['label'] = 'lake'
     assert not validator.validate(data, target_class='ClassificationMappingCollection').results

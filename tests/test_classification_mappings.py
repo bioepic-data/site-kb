@@ -14,7 +14,7 @@ URL = "https://example.org/field-sites.csv"
 def mapping(value, slot, identifier, label, relation="CLOSE"):
     return {"source": "NEON", "scheme": "site_subtype", "value": value, "target_slot": slot,
             "target": {"id": identifier, "label": label}, "relation": relation, "origin": "CURATED",
-            "evidence": ["https://example.org/review"]}
+            "evidence": [{"reference": "url:https://example.org/review", "supports": "SUPPORT"}]}
 
 
 def site(*values, **extra):

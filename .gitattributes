@@ -1,2 +1,3 @@
-# Preserve the validator's upstream PDF text extraction byte-for-byte.
-references_cache/url_*.md -whitespace linguist-generated=true
+# Preserve the validator's fetched source text byte-for-byte.
+references_cache/*.md -whitespace linguist-generated=true
+references_cache/README.md whitespace linguist-generated=false

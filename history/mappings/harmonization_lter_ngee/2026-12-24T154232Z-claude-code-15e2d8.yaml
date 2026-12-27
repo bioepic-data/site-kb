@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: harmonization_lter_ngee
+  path: db/curated/harmonization/lter_ngee.yaml
+session:
+  id: 2026-12-24T154232Z-claude-code-15e2d8
+  timestamp: '2026-12-24T15:42:32Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-6
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/8
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - relations
+  summary: Moved relation quotes from notes into checked evidence items
+  details: All 12 relations have a supporting quote (28 in total). The 18 quotes from PR 6 were found
+    again unchanged. DEIMS was unreachable, so its quotes are checked against db/raw/deims snapshots.
+    No relation changed. Quotes were taken from sources fetched with linkml-reference-validator and pass
+    just validate-quotes, which CI runs.

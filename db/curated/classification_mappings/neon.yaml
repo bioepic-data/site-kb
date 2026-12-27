@@ -10,8 +10,14 @@ mappings:
   relation: RELATED
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: NEON collects data at 47 terrestrial field sites across the United States.
+  - reference: ENVO:01001790
+    reference_title: terrestrial ecosystem
+    supports: SUPPORT
+    snippet: An ecosystem which primarily occurs on land.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: NEON terrestrial field sites are land sites; the site design class is related to, not identical
@@ -26,8 +32,14 @@ mappings:
   relation: RELATED
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: NEON collects data at 47 terrestrial field sites across the United States.
+  - reference: ENVO:01001790
+    reference_title: terrestrial ecosystem
+    supports: SUPPORT
+    snippet: An ecosystem which primarily occurs on land.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: NEON terrestrial field sites are land sites; the site design class is related to, not identical
@@ -42,8 +54,15 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: 34 freshwater aquatic field sites located across the United States including 24 wadeable
+      streams, seven lakes, and three non-wadeable rivers
+  - reference: ENVO:00000023
+    reference_title: stream
+    supports: SUPPORT
+    snippet: A watercourse which is linear and flows across the solid portion of a planetary surface.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The NEON aquatic site is the water body reach or lake it samples; wadeability is not represented
@@ -58,8 +77,16 @@ mappings:
   relation: BROAD
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: 34 freshwater aquatic field sites located across the United States including 24 wadeable
+      streams, seven lakes, and three non-wadeable rivers
+  - reference: ENVO:00000022
+    reference_title: river
+    supports: SUPPORT
+    snippet: A stream which, through permanent or seasonal flow processes, moves from elevated land towards
+      lower elevations through a definite channel
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The NEON aquatic site is the water body reach or lake it samples; wadeability is not represented
@@ -74,8 +101,15 @@ mappings:
   relation: CLOSE
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: 34 freshwater aquatic field sites located across the United States including 24 wadeable
+      streams, seven lakes, and three non-wadeable rivers
+  - reference: ENVO:00000020
+    reference_title: lake
+    supports: SUPPORT
+    snippet: A body of water or other liquid of considerable size contained in a depression on a landmass.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: The NEON aquatic site is the lake it samples.
@@ -89,8 +123,15 @@ mappings:
   relation: RELATED
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: 34 freshwater aquatic field sites located across the United States including 24 wadeable
+      streams, seven lakes, and three non-wadeable rivers
+  - reference: ENVO:03605009
+    reference_title: freshwater stream ecosystem
+    supports: SUPPORT
+    snippet: An ecosystem which has its functions and composition determined by a freshwater stream.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: NEON describes all 34 aquatic field sites as freshwater sites.
@@ -104,8 +145,15 @@ mappings:
   relation: RELATED
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: 34 freshwater aquatic field sites located across the United States including 24 wadeable
+      streams, seven lakes, and three non-wadeable rivers
+  - reference: ENVO:01000253
+    reference_title: freshwater river biome
+    supports: SUPPORT
+    snippet: A freshwater river ecosystem which is in its climactic successional state.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: NEON describes all 34 aquatic field sites as freshwater sites; ENVO has no freshwater river ecosystem
@@ -120,8 +168,15 @@ mappings:
   relation: RELATED
   origin: CURATED
   evidence:
-  - https://www.neonscience.org/field-sites/about-field-sites
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
+  - reference: url:https://www.neonscience.org/field-sites/about-field-sites
+    reference_title: About Field Sites and Domains | NSF NEON | Open Data to Understand our Ecosystems
+    supports: SUPPORT
+    snippet: 34 freshwater aquatic field sites located across the United States including 24 wadeable
+      streams, seven lakes, and three non-wadeable rivers
+  - reference: ENVO:01000252
+    reference_title: freshwater lake biome
+    supports: SUPPORT
+    snippet: A freshwater lake ecosystem which is in its climactic successional state.
   attributed_to: site-kb curation
   asserted_on: '2026-10-26'
   notes: NEON describes all 34 aquatic field sites as freshwater sites; ENVO has no freshwater lake ecosystem
@@ -136,8 +191,17 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Deciduous Forest ... areas dominated by trees generally greater than 5 meters tall, and greater
+      than 20% of total vegetation cover. More than 75% of the tree species shed foliage simultaneously
+  - reference: ENVO:01000816
+    reference_title: area of deciduous forest
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, areas of deciduous forest are dominated by trees generally greater
+      than 5 meters tall, and making up more than 20% of total vegetation cover
   attributed_to: ENVO (xref NLCD:41)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 41, and ENVO cross-references this
@@ -153,8 +217,18 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Evergreen Forest ... areas dominated by trees generally greater than 5 meters tall, and greater
+      than 20% of total vegetation cover. More than 75% of the tree species maintain their leaves all
+      year
+  - reference: ENVO:01000843
+    reference_title: area of evergreen forest
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, areas of evergreen forest are dominated by trees generally greater
+      than 5 meters tall, and making up more than 20% of total vegetation cover
   attributed_to: ENVO (xref NLCD:42)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 42, and ENVO cross-references this
@@ -170,8 +244,18 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Mixed Forest ... areas dominated by trees generally greater than 5 meters tall, and greater
+      than 20% of total vegetation cover. Neither deciduous nor evergreen species are greater than 75%
+      of total tree cover
+  - reference: ENVO:01000855
+    reference_title: area of mixed forest
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, areas of mixed forest are dominated by trees generally greater
+      than 5 meters tall, and making up more than 20% of total vegetation cover
   attributed_to: ENVO (xref NLCD:43)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 43, and ENVO cross-references this
@@ -187,8 +271,16 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Dwarf Scrub ... Alaska only areas dominated by shrubs less than 20 centimeters tall
+  - reference: ENVO:01000861
+    reference_title: area of dwarf scrub
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, areas of dwarf scrub are dominated by shrubs less than 20 centimeters
+      tall with shrub canopy typically greater than 20% of total vegetation
   attributed_to: ENVO (xref NLCD:51)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 51, and ENVO cross-references this
@@ -204,8 +296,16 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Shrub/Scrub ... areas dominated by shrubs; less than 5 meters tall
+  - reference: ENVO:01000869
+    reference_title: area of scrub
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, areas of scrub or shrub are dominated by shrubs; less than 5
+      meters tall with shrub canopy typically greater than 20% of total vegetation
   attributed_to: ENVO (xref NLCD:52)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 52, and ENVO cross-references this
@@ -221,8 +321,17 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Grassland/Herbaceous ... areas dominated by gramanoid or herbaceous vegetation, generally
+      greater than 80% of total vegetation
+  - reference: ENVO:01000888
+    reference_title: area of gramanoid or herbaceous vegetation
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, at least 80% of these areas are covered by grasslands or non-woody,
+      herbaceous plants
   attributed_to: ENVO (xref NLCD:71)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 71, and ENVO cross-references this
@@ -238,8 +347,16 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Pasture/Hay ... areas of grasses, legumes, or grass-legume mixtures planted for livestock
+      grazing or the production of seed or hay crops
+  - reference: ENVO:01000891
+    reference_title: area of pastureland or hayfields
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, at least 20% of these areas are covered by pasturelands or hayfields
   attributed_to: ENVO (xref NLCD:81)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 81, and ENVO cross-references this
@@ -255,8 +372,16 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Cultivated Crops ... areas used for the production of annual crops
+  - reference: ENVO:01000892
+    reference_title: area of cropland
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, at least 20% of these areas are covered by croplands or actively
+      tilled land
   attributed_to: ENVO (xref NLCD:82)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 82, and ENVO cross-references this
@@ -272,8 +397,17 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Woody Wetlands ... areas where forest or shrubland vegetation accounts for greater than 20%
+      of vegetative cover
+  - reference: ENVO:01000893
+    reference_title: area of woody wetland
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, at least 20% of these areas are covered by forest or shrubland
+      vegetation
   attributed_to: ENVO (xref NLCD:90)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 90, and ENVO cross-references this
@@ -289,8 +423,16 @@ mappings:
   relation: CLOSE
   origin: SOURCE
   evidence:
-  - https://github.com/EnvironmentOntology/envo/blob/v2026-06-26/envo.obo
-  - https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+  - reference: url:https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description
+    reference_title: National Land Cover Database Class Legend and Description | Multi-Resolution Land
+      Characteristics (MRLC) Consortium
+    supports: SUPPORT
+    snippet: Emergent Herbaceous Wetlands ... Areas where perennial herbaceous vegetation accounts for
+      greater than 80% of vegetative cover
+  - reference: ENVO:01000894
+    reference_title: area of emergent herbaceous wetland
+    supports: SUPPORT
+    snippet: According to the NLCD 2011, at least 80% of these areas are covered by herbaceous vegetation
   attributed_to: ENVO (xref NLCD:95)
   asserted_on: '2026-10-26'
   notes: NEON reports the NLCD class name; MRLC lists it as NLCD class 95, and ENVO cross-references this

@@ -503,9 +503,12 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        description: URLs documenting the mapping assertion, not just term existence.
-        range: uri
+        description: >-
+          Checked quotes for the mapping, normally one saying what the source
+          means and one defining the target. Not just proof the term exists.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       attributed_to:
@@ -585,9 +588,12 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        description: URLs documenting the correspondence, not just term existence.
-        range: uri
+        description: >-
+          Checked quotes for the mapping, normally one saying what the source
+          means and one defining the target. Not just proof the term exists.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       attributed_to:
@@ -611,6 +617,7 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
+        description: Registry records asserting the link by ID, which needs no quote.
         range: uri
         multivalued: true
         required: true
@@ -633,8 +640,10 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        range: uri
+        description: Checked quotes for this relation.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       inferred:
@@ -713,8 +722,10 @@ classes:
         range: MappingOriginEnum
         required: true
       evidence:
-        range: uri
+        description: Checked quotes for this relation.
+        range: EvidenceItem
         multivalued: true
+        inlined_as_list: true
         required: true
         minimum_cardinality: 1
       geo_check_waiver:
