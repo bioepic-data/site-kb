@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=32308182&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: EU01-N000-LV
+content_type: url
+---
+
+# EU01-N000-LV
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-02-13T00:00:00.000" last_update="2025-02-13T04:04:02.031" submission_date="2022-12-19T11:07:04.616" id="32308182" accession="SAMN32308182">   <Ids>     <Id db="BioSample" is_primary="1">SAMN32308182</Id>     <Id db_label="Sample name">EU01-IA18-N000-LV</Id>     <Id db="SRA">SRS16238440</Id>   </Ids>   <Description>     <Title>EU01-N000-LV</Title>     <Organism taxonomy_id="1297885" taxonomy_name="plant metagenome">       <OrganismName>plant metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Helmholtz Centre for Environmental Research - UFZ</Name>     <Contacts>       <Contact>         <Name>           <First>Cynthia</First>           <Last>Albracht</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-11-07</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Ecotron</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">oak</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">leaves</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany: Bad Lauchstaedt</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Quercus robur</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">51.391850 N 11.876268 E</Attribute>     <Attribute attribute_name="replicate">biological replicate 1</Attribute>     <Attribute attribute_name="insect_abundance_percent">000</Attribute>     <Attribute attribute_name="host_genotype" harmonized_name="host_genotype" display_name="host genotype">clone DF159</Attribute>     <Attribute attribute_name="host_taxid" harmonized_name="host_taxid" display_name="host taxonomy ID">38942</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA913823">913823</Link>   </Links>   <Status status="live" when="2025-02-13T04:04:02.031"/> </BioSample> </BioSampleSet>

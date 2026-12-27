@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=29987333&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from wood decay metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from wood decay metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2022-12-01T00:00:00.000" last_update="2022-12-01T04:20:02.293" submission_date="2022-07-27T05:46:05.140" id="29987333" accession="SAMN29987333">   <Ids>     <Id db="BioSample" is_primary="1">SAMN29987333</Id>     <Id db_label="Sample name">Prok_BU100</Id>     <Id db="SRA">SRS14433411</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from wood decay metagenome</Title>     <Organism taxonomy_id="1593443" taxonomy_name="wood decay metagenome">       <OrganismName>wood decay metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Helmholtz Centre for Environmental Research - UFZ</Name>     <Contacts>       <Contact>         <Name>           <First>Julia</First>           <Last>Moll</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-06</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">temperate forest biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">deadwood</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">deadwood</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany: Schorfheide-Chorin</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Fagus sylvatica</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.90084729 N 13.84636694 E</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA862677">862677</Link>   </Links>   <Status status="live" when="2022-12-01T04:20:02.293"/> </BioSample> </BioSampleSet>

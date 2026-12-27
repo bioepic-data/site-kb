@@ -38,6 +38,8 @@ just validate-terms
 | `db/curated/classification_mappings/` | Crosswalks from verbatim source site classifications to ENVO site type, ecosystem, and land-cover terms | Yes |
 | `db/curated/overrides/` | Partial corrections/enrichment targeting existing source record IDs | Yes |
 | `db/curated/harmonization/` | Same-site clusters (unified sites with member records) and relations between sites | Yes |
+| `db/curated/sample_links/` | Links from sites to the NCBI BioProjects that sampled them, with quotes | No: rerun `just publish-sample-links` |
+| `db/staged/biosample/` | Proposed and held sample links for review; not in Git | No |
 | `db/staged/harmonization/` | Proposals from `just propose-site-links`; Git-ignored | No: regenerate |
 | `db/sites/sites.yaml` | Assembled SiteCollection; generated and Git-ignored | No: rebuild with `just build-db` |
 | `docs/research/` | Evidence, source links, and unresolved research questions | Yes |
@@ -435,9 +437,30 @@ State coordinate conversions and spatial scope explicitly; record
 coordinates without this evidence remain visible with their provenance gap
 marked; the new evidence model does not retroactively verify those coordinates.
 
+## Sample links
+
+`db/curated/sample_links/` links a site to the BioProjects whose samples were
+collected there (`SiteSampleLink`). A link is made when a sample lies inside the
+site's boundary and its text names the site. Everything else is held with a reason.
+Links say where samples came from; they add no measurements or ecosystem terms. The
+build rejects links to unknown sites, but links are not yet shown in the browser.
+
+```bash
+just fetch-biosamples                  # about 7 GB read, 7 minutes; no login
+just propose-sample-links              # writes db/staged/biosample/
+just draw-sample-links new-labels.tsv --exclude old-labels.tsv
+just evaluate-sample-links new-labels.tsv
+just publish-sample-links old-labels.tsv new-labels.tsv --accept-unread --retrieved-on YYYY-MM-DD
+```
+
+After changing the rule, draw and label a new sample: `--accept-unread` refuses to
+publish links no one has read unless 95% of the last label file's links are right. Set
+`NCBI_API_KEY` for faster lookups. See the
+[pilot results](docs/research/biosample-mining-strategy.md#pilot-results).
+
 ## Reference validation
 
-Relations, crosswalks and `Site.evidence` carry verbatim quotes, and
+Relations, crosswalks, sample links and `Site.evidence` carry verbatim quotes, and
 `linkml-reference-validator` checks that each quote occurs in its cached source.
 The approach is mechmaker's: the same validator, cache, custom-source file and
 evidence fields.
@@ -447,7 +470,7 @@ just validate-quotes       # curated files only, offline, a few seconds; runs in
 just validate-references   # the same, then the assembled database
 ```
 
-A relation or mapping lists `evidence` items:
+A relation, mapping or sample link lists `evidence` items:
 
 ```yaml
 evidence:
@@ -468,6 +491,7 @@ evidence:
 
 The build fails if a quote is not in its source, a source is not cached, a title
 differs from the cached one, or a claim has neither a supporting quote nor a request.
+A sample link must also cite the record of its own sample or project.
 Cluster members keep plain URLs: a registry asserts those links by ID.
 Assembled variable mappings keep references but not snippets, because each mapping
 is repeated at every site that uses it.

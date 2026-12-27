@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=44052059&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Illumina MiSeq (2 X 300 bp) with the Earth Microbiome Project V4 primers
+content_type: url
+---
+
+# Illumina MiSeq (2 X 300 bp) with the Earth Microbiome Project V4 primers
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2024-10-23T00:00:00.000" last_update="2024-10-23T16:21:02.631" submission_date="2024-10-03T17:31:05.740" id="44052059" accession="SAMN44052059">   <Ids>     <Id db="BioSample" is_primary="1">SAMN44052059</Id>     <Id db_label="Sample name">210718TJ</Id>     <Id db="SRA">SRS22852916</Id>   </Ids>   <Description>     <Title>Illumina MiSeq (2 X 300 bp) with the Earth Microbiome Project V4 primers</Title>     <Organism taxonomy_id="433727" taxonomy_name="hot springs metagenome">       <OrganismName>hot springs metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Arizona State University</Name>     <Contacts>       <Contact>         <Name>           <First>Katelyn</First>           <Last>Weeks</Last>           <Middle>Marie</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.sediment</Model>   </Models>   <Package display_name="MIMARKS: survey, sediment; version 6.0">MIMARKS.survey.sediment.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-07-18</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0-2 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">1857</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Hot Spring</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Hot Spring Sediment Slurry</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Hot Spring Water, Hot Spring Sediment Slurry</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Yellowstone National Park</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">44.90 N 110.39 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1168571">1168571</Link>   </Links>   <Status status="live" when="2024-10-23T16:21:02.631"/> </BioSample> </BioSampleSet>

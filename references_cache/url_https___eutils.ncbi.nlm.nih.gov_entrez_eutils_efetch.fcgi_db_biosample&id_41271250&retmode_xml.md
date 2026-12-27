@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=41271250&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: 1
+content_type: url
+---
+
+# 1
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2024-05-08T00:00:00.000" last_update="2024-05-08T20:01:03.747" submission_date="2024-05-08T19:09:05.160" id="41271250" accession="SAMN41271250">   <Ids>     <Id db="BioSample" is_primary="1">SAMN41271250</Id>     <Id db_label="Sample name">CC_A_01</Id>     <Id db="SRA">SRS21250878</Id>   </Ids>   <Description>     <Title>1</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Kansas</Name>     <Contacts>       <Contact>         <Name>           <First>Haley</First>           <Last>Burrill</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-09-26</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">20 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">1090 ft</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">post-agricultural prairie</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">grassland</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: KS, KU field station</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.05 N 95.19 W</Attribute>     <Attribute attribute_name="filename">CC-A-01_S1143_L002_R1_001.fastq.gz</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1109435">1109435</Link>   </Links>   <Status status="live" when="2024-05-08T19:09:05.159"/> </BioSample> </BioSampleSet>

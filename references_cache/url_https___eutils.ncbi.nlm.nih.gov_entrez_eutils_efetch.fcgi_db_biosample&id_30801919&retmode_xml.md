@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=30801919&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from plant metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from plant metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-04-30T00:51:21.597" last_update="2023-04-30T00:51:21.597" submission_date="2022-09-12T01:44:04.757" id="30801919" accession="SAMN30801919">   <Ids>     <Id db="BioSample" is_primary="1">SAMN30801919</Id>     <Id db_label="Sample name">NAM1.1</Id>     <Id db="SRA">SRS15100650</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from plant metagenome</Title>     <Organism taxonomy_id="1297885" taxonomy_name="plant metagenome">       <OrganismName>plant metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of the Philippines Los Banos</Name>     <Contacts>       <Contact>         <Name>           <First>Nathaniel</First>           <Last>Alcantara</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">pitcher plant microbiome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">mountain</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">digestive fluid of mature pitchers (Time 1) replicate 1</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Philippines: Mt. Makiling Forest Reserve</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Nepenthes alata</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">14.14 N 121.19 E</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA879260">879260</Link>   </Links>   <Status status="live" when="2023-04-30T00:51:21.597"/> </BioSample> </BioSampleSet>

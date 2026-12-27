@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=43394051&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2024-11-04T00:00:00.000" last_update="2024-11-04T09:57:08.768" submission_date="2024-08-28T10:55:06.016" id="43394051" accession="SAMN43394051">   <Ids>     <Id db="BioSample" is_primary="1">SAMN43394051</Id>     <Id db_label="Sample name">Samp138_2016A</Id>     <Id db="SRA">SRS22480283</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Samp138_2016A20yB+bison</Paragraph>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Kansas State University</Name>     <Contacts>       <Contact>         <Name>           <First>Lydia</First>           <Last>Zeglin</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">10cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">1020</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">grassland</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">field soil</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA:Kansas</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.08721 N 96.57366 W</Attribute>     <Attribute attribute_name="ph" harmonized_name="ph" display_name="pH">6.54</Attribute>     <Attribute attribute_name="number">18</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1153445">1153445</Link>   </Links>   <Status status="live" when="2024-11-04T09:57:08.768"/> </BioSample> </BioSampleSet>

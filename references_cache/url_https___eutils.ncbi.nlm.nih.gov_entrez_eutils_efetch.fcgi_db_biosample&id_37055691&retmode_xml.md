@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=37055691&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: BogFun-079
+content_type: url
+---
+
+# BogFun-079
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-08-19T00:00:00.000" last_update="2023-08-19T15:01:02.933" submission_date="2023-08-19T14:41:04.637" id="37055691" accession="SAMN37055691">   <Ids>     <Id db="BioSample" is_primary="1">SAMN37055691</Id>     <Id db_label="Sample name">BogFun-079</Id>     <Id db="SRA">SRS18663345</Id>   </Ids>   <Description>     <Title>BogFun-079</Title>     <Organism taxonomy_id="1799672" taxonomy_name="peat metagenome">       <OrganismName>peat metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name>Yugra State University</Name>     <Contacts>       <Contact>         <Name>           <First>Nina</First>           <Last>Filippova</Last>           <Middle>V.</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Sphagnum angustifolium</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Treed bog</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-05-31</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Russia: Khanty-Mansiysk, Mukhrino field station of Yugra State University</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">60.89 N 68.68 E</Attribute>     <Attribute attribute_name="samp_collect_device" harmonized_name="samp_collect_device" display_name="sample collection device or method">Composite 5 g</Attribute>     <Attribute attribute_name="samp_mat_process" harmonized_name="samp_mat_process" display_name="sample material processing">Freeze drying</Attribute>     <Attribute attribute_name="samp_size" harmonized_name="samp_size" display_name="sample size">5 g</Attribute>     <Attribute attribute_name="soil depth" harmonized_name="soil_depth" display_name="soil depth">- 2-5 cm</Attribute>     <Attribute attribute_name="substrate" harmonized_name="substrate" display_name="substrate">Peat</Attribute>     <Attribute attribute_name="plot number">Hu 1</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1007262">1007262</Link>   </Links>   <Status status="live" when="2023-08-19T14:41:04.636"/> </BioSample> </BioSampleSet>

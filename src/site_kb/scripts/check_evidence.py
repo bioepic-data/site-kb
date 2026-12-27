@@ -21,6 +21,7 @@ TARGETS = {
     "harmonization": "SiteHarmonizationCollection",
     "variable_mappings": "VariableMappingCollection",
     "classification_mappings": "ClassificationMappingCollection",
+    "sample_links": "SiteSampleLinkCollection",
     "sites": "SiteCollection",
     "overrides": "SiteCollection",
 }
@@ -44,7 +45,7 @@ def make_plugin(root: Path = ROOT) -> ReferenceValidationPlugin:
 
 
 def claims(data: dict) -> list[tuple[str, dict]]:
-    """Each relation or mapping with a readable name.
+    """Each relation, mapping or sample link with a readable name.
 
     >>> claims({"relations": [{"subject": "a", "predicate": "PART_OF", "object": "b"}]})[0][0]
     'a PART_OF b'
@@ -53,6 +54,7 @@ def claims(data: dict) -> list[tuple[str, dict]]:
     for m in data.get("mappings") or []:
         source = m.get("source_id") or f"{m['scheme']}={m['value']}"
         found.append((f"{source} {m['relation']} {m['target']['id']}", m))
+    found += [(f"{link['site']} sampled by {link['bioprojects'][0]}", link) for link in data.get("sample_links") or []]
     return found
 
 
@@ -75,6 +77,9 @@ def rule_errors(data: dict, fetcher) -> list[str]:
                 cached = fetcher.get_cache_path(fetcher.normalize_reference_id(reference)).is_file()
             if not cached:
                 errors.append(f"{name}: {reference} is not cached; run just fetch-reference, read it and commit it")
+            elif "example_sample" in claim and not any(
+                    f'accession="{a}"' in fetcher.fetch(reference).content for a in [claim["example_sample"], *claim["bioprojects"]]):
+                errors.append(f"{name}: {reference} is not the record of the linked sample or project")
             elif "reference_title" in item and item["reference_title"] != fetcher.fetch(reference).title:
                 errors.append(f"{name}: reference_title is not the cached title of {reference}")
         if not is_open(claim) and not any(e.get("snippet") and e["supports"] in {"SUPPORT", "PARTIAL"}
@@ -105,8 +110,8 @@ def main(curated_dir: Path = typer.Option(ROOT / "db/curated")):
             for error in errors:
                 typer.echo(f"ERROR {directory}/{path.name}: {error}")
             failed |= bool(errors)
-            typer.echo(f"{directory}/{path.name}: {counts['quotes']} quotes checked; {counts['claims']} relations or "
-                       f"mappings, {counts['open']} with support still to find")
+            typer.echo(f"{directory}/{path.name}: {counts['quotes']} quotes checked; {counts['claims']} relations, "
+                       f"mappings or links, {counts['open']} with support still to find")
     if failed:
         raise typer.Exit(1)
 

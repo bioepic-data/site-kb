@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=60752411&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from aquatic metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from aquatic metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-06-11T00:00:00.000" last_update="2026-06-11T05:01:06.993" submission_date="2026-06-11T04:08:06.417" id="60752411" accession="SAMN60752411">   <Ids>     <Id db="BioSample" is_primary="1">SAMN60752411</Id>     <Id db_label="Sample name">cDNA-T0-3m-A</Id>     <Id db="SRA">SRS29510276</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from aquatic metagenome</Title>     <Organism taxonomy_id="1169740" taxonomy_name="aquatic metagenome">       <OrganismName>aquatic metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Innsbruck</Name>     <Contacts>       <Contact>         <Name>           <First>Albin</First>           <Last>Alfreider</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.water</Model>   </Models>   <Package display_name="MIMARKS: survey, water; version 6.0">MIMARKS.survey.water.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2018-09</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">3 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">lake</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">pleagic zone</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">freshwater</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Austria: Piburger See</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">47.194916 N 10.888754 E</Attribute>     <Attribute attribute_name="Detail">cDNA-T0-3m-A</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1477298">1477298</Link>   </Links>   <Status status="live" when="2026-06-11T04:08:06.416"/> </BioSample> </BioSampleSet>

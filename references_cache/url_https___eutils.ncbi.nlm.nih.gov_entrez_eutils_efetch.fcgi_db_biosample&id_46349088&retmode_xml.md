@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=46349088&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-08-05T00:00:00.000" last_update="2025-08-05T09:48:09.145" submission_date="2025-01-21T16:36:05.980" id="46349088" accession="SAMN46349088">   <Ids>     <Id db="BioSample" is_primary="1">SAMN46349088</Id>     <Id db_label="Sample name">SEW34_2021</Id>     <Id db="SRA">SRS23870770</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Helmholtz Centre for Environmental Research - UFZ</Name>     <Contacts>       <Contact>         <Name>           <First>Kezia</First>           <Last>Goldmann</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2021-05</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0-10 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">48.97</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">temperate forest</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Pine/Beech_age-class_mature_timber</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany:Schorfheide-Chorin</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.89582589 N 13.85214702 E</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1213839">1213839</Link>   </Links>   <Status status="live" when="2025-08-05T09:48:09.145"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=49980642&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Ratz_illumina_spore_22_09_17_D01_UO_S5
+content_type: url
+---
+
+# Ratz_illumina_spore_22_09_17_D01_UO_S5
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-07-15T00:00:00.000" last_update="2025-07-15T23:01:24.217" submission_date="2025-07-15T22:22:08.657" id="49980642" accession="SAMN49980642">   <Ids>     <Id db="BioSample" is_primary="1">SAMN49980642</Id>     <Id db_label="Sample name">illumina.spore.22.09.17.D01.UO.05.80.S553</Id>     <Id db="SRA">SRS25803311</Id>   </Ids>   <Description>     <Title>Ratz_illumina_spore_22_09_17_D01_UO_S5</Title>     <Organism taxonomy_id="2713252" taxonomy_name="microbial eukaryotic metagenome">       <OrganismName>microbial eukaryotic metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Minnesota</Name>     <Contacts>       <Contact>         <Name>           <First>Peter</First>           <Last>Kennedy</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-09-17</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">-15 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">395.0208</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Northeastern Temperate Forest</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Deciduous Forest</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Air</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Harvard Forest, Petersham, Massachusetts</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.54288 N 72.1802 W</Attribute>     <Attribute attribute_name="Plot">HARV_UO_S5</Attribute>     <Attribute attribute_name="Treatment" harmonized_name="treatment" display_name="treatment">UO</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1291903">1291903</Link>   </Links>   <Status status="live" when="2025-07-15T22:22:08.658"/> </BioSample> </BioSampleSet>

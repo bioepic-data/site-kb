@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=39890367&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Metagenome or environmental sample from soil metagenome
+content_type: url
+---
+
+# Metagenome or environmental sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2024-05-01T00:53:57.320" last_update="2024-05-01T00:53:57.320" submission_date="2024-02-08T16:10:04.897" id="39890367" accession="SAMN39890367">   <Ids>     <Id db="BioSample" is_primary="1">SAMN39890367</Id>     <Id db_label="Sample name">HF1M15-initial-powersoil_S386</Id>     <Id db="SRA">SRS20422953</Id>   </Ids>   <Description>     <Title>Metagenome or environmental sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name url="https://www.bu.edu/bioinformatics/">Boston University</Name>     <Contacts>       <Contact>         <Name>           <First>Michael</First>           <Last>Silverstein</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">soil</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">Harvard Forest</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-10-27</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA:MA</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.50880068 N 72.20767947 W</Attribute>     <Attribute attribute_name="condition_name">initial</Attribute>     <Attribute attribute_name="site">HF1M15</Attribute>     <Attribute attribute_name="replicate">initial</Attribute>     <Attribute attribute_name="transfer">T-1</Attribute>     <Attribute attribute_name="condition">initial</Attribute>     <Attribute attribute_name="days">0</Attribute>     <Attribute attribute_name="condition_type">initial</Attribute>     <Attribute attribute_name="condition_number">0</Attribute>     <Attribute attribute_name="site_rep">initial</Attribute>     <Attribute attribute_name="is_site_rep">True</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1074799">1074799</Link>   </Links>   <Status status="live" when="2024-05-01T00:53:57.320"/> </BioSample> </BioSampleSet>

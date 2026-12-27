@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=13548315&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: sampling point 4 DNA April 2015
+content_type: url
+---
+
+# sampling point 4 DNA April 2015
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2022-01-01T00:55:24.093" last_update="2022-01-01T00:55:24.093" submission_date="2019-12-12T13:19:04.723" id="13548315" accession="SAMN13548315">   <Ids>     <Id db="BioSample" is_primary="1">SAMN13548315</Id>     <Id db_label="Sample name">4_DNA_15</Id>     <Id db="SRA">SRS5815882</Id>   </Ids>   <Description>     <Title>sampling point 4 DNA April 2015</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Heriot-Watt University</Name>     <Contacts>       <Contact>         <Name>           <First>Jennifer</First>           <Last>Pratscher</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.water</Model>   </Models>   <Package display_name="MIMARKS: survey, water; version 6.0">MIMARKS.survey.water.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2015-04</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">20 cm</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">brackish lake [ENVO:00000540]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">brackish lake [ENVO:00000540]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">brackish water [ENVO:00002019]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">United Kingdom: Norfolk, Hickling Broad</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.739835 N 1.575035 E</Attribute>     <Attribute attribute_name="material" harmonized_name="env_medium" display_name="environmental medium">DNA</Attribute>     <Attribute attribute_name="sampling_point">4</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA595342">595342</Link>   </Links>   <Status status="live" when="2022-01-01T00:55:24.093"/> </BioSample> </BioSampleSet>

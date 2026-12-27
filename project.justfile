@@ -26,6 +26,10 @@ validate-db: build-db
     [ -f "$f" ] || continue; \
     uv run linkml-validate -s src/site_kb/schema/site_kb.yaml -C SiteHarmonizationCollection "$f" || exit 1; \
   done
+  @for f in db/curated/sample_links/*.yaml; do \
+    [ -f "$f" ] || continue; \
+    uv run linkml-validate -s src/site_kb/schema/site_kb.yaml -C SiteSampleLinkCollection "$f" || exit 1; \
+  done
   @for f in db/sites/*.yaml; do \
     echo "Validating $f..."; \
     uv run linkml-validate -s src/site_kb/schema/site_kb.yaml -C SiteCollection "$f" || exit 1; \
@@ -101,6 +105,28 @@ stage-ameriflux-bif *ARGS:
 # Write source-asserted site clusters and relations not yet curated, for review
 propose-site-links *ARGS:
   uv run python -m site_kb.scripts.propose_site_links {{ARGS}}
+
+# Read all field BioSamples from the public SRA mirror (about 7 GB) and list those in NMDC and GOLD
+fetch-biosamples *ARGS:
+  uv run python -m site_kb.scripts.biosample_extract {{ARGS}}
+  uv run python -m site_kb.scripts.biosample_overlap
+
+# Match cached BioSamples to sites, writing links and held groups to db/staged/biosample/
+propose-sample-links *ARGS: build-db
+  uv run python -m site_kb.scripts.biosample_links propose {{ARGS}}
+
+# Draw a random sample of links and held groups for a reader to label
+draw-sample-links *ARGS:
+  uv run python -m site_kb.scripts.biosample_links draw {{ARGS}}
+
+# Precision and estimated recall from a labelled sample
+evaluate-sample-links LABELS:
+  uv run python -m site_kb.scripts.biosample_links evaluate {{LABELS}}
+
+# Cache the cited BioSample records, then write curated links
+publish-sample-links *ARGS:
+  uv run python -m site_kb.scripts.biosample_links fetch-evidence
+  uv run python -m site_kb.scripts.biosample_links publish {{ARGS}}
 
 # Scaffold a curation history record; dry run unless --apply
 [positional-arguments]

@@ -30,7 +30,7 @@ The kind and slug follow from the path:
 | `db/curated/variables/`, `db/curated/overrides/` | `record` | `<layer>_<stem>` |
 | `db/profiles/<stem>.yaml` | `record` | `profiles_<stem>` |
 | `db/imported/<source>/` (the whole import) | `record` | `imported_<source>` |
-| `db/curated/harmonization/`, `variable_mappings/`, `classification_mappings/` | `mapping` | `<layer>_<stem>` |
+| `db/curated/harmonization/`, `variable_mappings/`, `classification_mappings/`, `sample_links/` | `mapping` | `<layer>_<stem>` |
 | `src/site_kb/schema/site_kb.yaml` | `schema` | `site_kb` |
 | Anything else | give `--kind` | give `--slug` |
 

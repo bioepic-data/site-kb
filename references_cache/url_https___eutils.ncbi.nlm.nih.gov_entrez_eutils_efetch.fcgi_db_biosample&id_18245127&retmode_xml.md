@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=18245127&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Freshwater microbial communities from Kuparuk River, Toolik Field Station, Alaska, USA - kuparukriver_2019_sw_WHONDRS-S19S_0047"
+content_type: url
+---
+
+# Freshwater microbial communities from Kuparuk River, Toolik Field Station, Alaska, USA - kuparukriver_2019_sw_WHONDRS-S19S_0047
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-03-10T00:00:00.000" last_update="2025-08-28T21:54:32.400" submission_date="2021-03-10T16:24:00.637" id="18245127" accession="SAMN18245127">   <Ids>     <Id db="BioSample" is_primary="1">SAMN18245127</Id>     <Id db="SRA">SRS26333728</Id>     <Id db="DOE Joint Genome Institute">Gp0503537</Id>   </Ids>   <Description>     <Title>Freshwater microbial communities from Kuparuk River, Toolik Field Station, Alaska, USA - kuparukriver_2019_sw_WHONDRS-S19S_0047</Title>     <Organism taxonomy_id="449393" taxonomy_name="freshwater metagenome">       <OrganismName>freshwater metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Freshwater microbial communities from Alaska, United States</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="http://jgi.doe.gov/" abbreviation="JGI">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-08-13</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Toolik Field Station, Alaska</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">68.6427 N 149.4034 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">river surface water</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Environmental | Aquatic | Freshwater | River | Unclassified</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA946291">946291</Link>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/project?id=Gp0503537</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>   </Links>   <Status status="live" when="2021-03-10T16:24:00.637"/> </BioSample> </BioSampleSet>

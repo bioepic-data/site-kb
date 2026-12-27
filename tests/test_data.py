@@ -9,6 +9,8 @@ from linkml_runtime.loaders import yaml_loader
 SCHEMA_DIR = Path(__file__).parent.parent / "src" / "site_kb" / "schema"
 VALID_DIR = Path(__file__).parent / "data" / "valid"
 INVALID_DIR = Path(__file__).parent / "data" / "invalid"
+# Example files are named for the class they hold.
+CONTENTS = {"SiteCollection": "sites", "SiteSampleLinkCollection": "sample_links"}
 
 
 @pytest.fixture
@@ -28,8 +30,9 @@ def test_valid_data_exists(valid_files):
 def test_valid_files_are_parseable(valid_files):
     for f in valid_files:
         data = yaml.safe_load(f.read_text())
-        assert "sites" in data, f"Missing 'sites' key in {f.name}"
-        assert len(data["sites"]) > 0, f"No sites in {f.name}"
+        key = CONTENTS[f.name.split("-")[0]]
+        assert key in data, f"Missing '{key}' key in {f.name}"
+        assert len(data[key]) > 0, f"No {key} in {f.name}"
 
 
 def test_invalid_data_exists(invalid_files):

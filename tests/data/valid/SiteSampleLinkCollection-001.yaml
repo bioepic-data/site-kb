@@ -1,0 +1,22 @@
+source_url: https://example.org/mirror
+retrieved_on: '2026-12-26'
+sample_links:
+  - site: site_kb:example
+    bioprojects: [PRJNA1, PRJNA2]
+    gold_study: Gs0000001
+    project_title: Soil from Example Forest
+    status: ACCEPTED_BY_RULE
+    matched_name: example forest
+    sample_count: 2
+    nmdc_sample_count: 0
+    gold_sample_count: 2
+    first_collected: 2019-08
+    last_collected: '2020'
+    example_sample: SAMN1
+    distance_km: 0.5
+    max_distance_km: 1.2
+    in_boundary: true
+    evidence:
+      - reference: url:https://example.org/SAMN1
+        supports: SUPPORT
+        snippet: 'USA: Example Forest'

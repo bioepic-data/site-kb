@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=20345134&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from plant metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from plant metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-07-21T00:00:00.000" last_update="2021-09-19T20:25:15.450" submission_date="2021-07-21T22:40:05.897" id="20345134" accession="SAMN20345134">   <Ids>     <Id db="BioSample" is_primary="1">SAMN20345134</Id>     <Id db_label="Sample name">canopy.endo.fungi</Id>     <Id db="SRA">SRS10230748</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from plant metagenome</Title>     <Organism taxonomy_id="1297885" taxonomy_name="plant metagenome">       <OrganismName>plant metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="https://oregonstate.edu/">Oregon State University</Name>     <Contacts>       <Contact>         <Name>           <First>Kyle</First>           <Last>Gervers</Last>           <Middle>Austin</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016/2018</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">temperate coniferous forest biome [ENVO:01000211]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">forest canopy [ENVO:01001239]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">branch [PO:00025029]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Oregon, H.J. Andrews Experimental Forest</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Pseudotsuga menziesii var. menziesii</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">44.21235 N 122.25531 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA748821">748821</Link>   </Links>   <Status status="live" when="2021-07-21T22:40:05.895"/> </BioSample> </BioSampleSet>
