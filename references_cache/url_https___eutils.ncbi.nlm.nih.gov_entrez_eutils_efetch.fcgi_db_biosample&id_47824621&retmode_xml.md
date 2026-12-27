@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=47824621&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: J19-1B
+content_type: url
+---
+
+# J19-1B
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-10-31T00:53:46.223" last_update="2026-10-31T00:53:46.223" submission_date="2025-04-07T20:50:06.083" id="47824621" accession="SAMN47824621">   <Ids>     <Id db="BioSample" is_primary="1">SAMN47824621</Id>     <Id db_label="Sample name">J19-1B</Id>     <Id db="SRA">SRS24623744</Id>   </Ids>   <Description>     <Title>J19-1B</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Seoul National University</Name>     <Contacts>       <Contact>         <Name>           <First>ZHI</First>           <Last>YU</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, soil; version 6.0">MIMS.me.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-08-20</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0-10cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">1910</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">mountain soil biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">elevation gradient</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">mountain soil</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">South Korea: Mt. Jiri</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.34 N 127.73 E</Attribute>     <Attribute attribute_name="&lt;/u&gt;&lt;u&gt;">54&lt;/u&gt;&lt;u&gt;</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1247597">1247597</Link>   </Links>   <Status status="live" when="2026-10-31T00:53:46.223"/> </BioSample> </BioSampleSet>

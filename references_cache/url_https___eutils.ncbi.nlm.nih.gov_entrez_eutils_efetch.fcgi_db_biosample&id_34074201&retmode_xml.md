@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=34074201&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2023-04-05T00:00:00.000" last_update="2023-04-05T08:01:12.293" submission_date="2023-04-05T07:35:06.630" id="34074201" accession="SAMN34074201">   <Ids>     <Id db="BioSample" is_primary="1">SAMN34074201</Id>     <Id db_label="Sample name">SEW34_A</Id>     <Id db="SRA">SRS17227418</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from metagenome</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Georg-August University Goettingen</Name>     <Contacts>       <Contact>         <Name>           <First>Johannes</First>           <Last>Ballauff</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-05</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">forests [ENVO:00000111]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">temperate deciduous broadleaf forest [ENVO:01000385]|temperate coniferous forest biome [ENVO:01000211]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">not collected</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany: Schorfheide Chorin</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not collected</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">52.896 N 13.852 E</Attribute>     <Attribute attribute_name="Plot_number">34</Attribute>     <Attribute attribute_name="soil_horizon" harmonized_name="soil_horizon" display_name="soil horizon">A horizon</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA952492">952492</Link>   </Links>   <Status status="live" when="2023-04-05T07:35:06.629"/> </BioSample> </BioSampleSet>

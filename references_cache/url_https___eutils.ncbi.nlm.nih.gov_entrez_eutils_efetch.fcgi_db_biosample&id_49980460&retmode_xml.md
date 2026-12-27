@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=49980460&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Ratz_illumina_spore_22_06_06_D03_UO_S2
+content_type: url
+---
+
+# Ratz_illumina_spore_22_06_06_D03_UO_S2
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-07-15T00:00:00.000" last_update="2025-07-15T23:01:11.663" submission_date="2025-07-15T22:22:06.633" id="49980460" accession="SAMN49980460">   <Ids>     <Id db="BioSample" is_primary="1">SAMN49980460</Id>     <Id db_label="Sample name">illumina.spore.22.06.06.D03.UO.02.85.S634</Id>     <Id db="SRA">SRS25803205</Id>   </Ids>   <Description>     <Title>Ratz_illumina_spore_22_06_06_D03_UO_S2</Title>     <Organism taxonomy_id="2713252" taxonomy_name="microbial eukaryotic metagenome">       <OrganismName>microbial eukaryotic metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Minnesota</Name>     <Contacts>       <Contact>         <Name>           <First>Peter</First>           <Last>Kennedy</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2022-06-06</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">-15 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">32.3088</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Eastern Temperate Forest</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Deciduous Forest</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Air</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Ordway-Swisher Biological Station, Melrose, Florida</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">29.68162 N 81.97037 W</Attribute>     <Attribute attribute_name="Plot">ORD_UO_S2</Attribute>     <Attribute attribute_name="Treatment" harmonized_name="treatment" display_name="treatment">UO</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1291903">1291903</Link>   </Links>   <Status status="live" when="2025-07-15T22:22:06.634"/> </BioSample> </BioSampleSet>

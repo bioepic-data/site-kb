@@ -1,0 +1,30 @@
+history_version: 1
+target:
+  kind: mapping
+  slug: sample_links_neon_deims
+  path: db/curated/sample_links/neon_deims.yaml
+session:
+  id: 2026-12-26T172019Z-claude-code-e47c38
+  timestamp: '2026-12-26T17:20:19Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-6
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/10
+events:
+- type: CREATE
+  outcome: changed
+  sections:
+  - sample_links
+  summary: Linked 142 NEON and DEIMS sites to the BioProjects that sampled them
+  details: '456 accepted links and one rejected, from 6,669,078 field BioSamples in the SRA metadata mirror
+    read on 2026-12-26. A link needs a sample inside the site''s boundary, or within 5 km of a site without
+    one, whose text or project title names the site. One AI reader labelled random links not used for
+    tuning: 141 of 150 right with bounding boxes, then 149 of 150 on new links after switching to real
+    boundaries and dropping region names. 289 links were read; 167 were accepted by rule. Each has a name
+    quote and a coordinate quote checked against its cached NCBI record. Estimated recall is about 19
+    percent. Left undone: a second reader, held groups, AmeriFlux and wastewater plants. No stations were
+    added and NMDC was not contacted.'

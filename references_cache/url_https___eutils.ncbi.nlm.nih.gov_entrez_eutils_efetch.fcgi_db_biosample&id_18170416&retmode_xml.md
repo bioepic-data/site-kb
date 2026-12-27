@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=18170416&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-03-05T00:00:00.000" last_update="2026-08-30T17:35:01.938" submission_date="2021-03-05T15:34:07.393" id="18170416" accession="SAMN18170416">   <Ids>     <Id db="BioSample" is_primary="1">SAMN18170416</Id>     <Id db_label="Sample name">KP_S_4.2</Id>     <Id db="SRA">SRS8455250</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Colorado Boulder</Name>     <Contacts>       <Contact>         <Name>           <First>Claire</First>           <Last>Winfrey</Last>           <Middle>C</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-05</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">10 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">missing</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">temperate grassland biome [ENVO:01000193]|area designated as a nature reserve [ENVO:00000363]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">pasture [ENVO:00000266]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">pasture soil [ENVO:00005773]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Konza Prairie Biological Station, Kansas</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">39.1 N 96.6 W</Attribute>     <Attribute attribute_name="Soil sample replicate number">biological replicate 1</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA706782">706782</Link>   </Links>   <Status status="live" when="2021-03-05T15:34:07.395"/> </BioSample> </BioSampleSet>

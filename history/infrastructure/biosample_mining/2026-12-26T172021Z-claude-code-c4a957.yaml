@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: infrastructure
+  slug: biosample_mining
+  path: src/site_kb/scripts/biosample_links.py
+session:
+  id: 2026-12-26T172021Z-claude-code-c4a957
+  timestamp: '2026-12-26T17:20:21Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-6
+    agent_tool: claude-code
+links:
+  prs:
+  - https://github.com/bioepic-data/site-kb/pull/10
+events:
+- type: EDIT
+  outcome: changed
+  summary: Built the BioSample extraction, matching, scoring and publishing pipeline
+  details: Just targets fetch-biosamples, propose-, draw-, evaluate- and publish-sample-links. Publishing
+    links no one has read is refused unless 95 percent of the latest labelled links are right. Found that
+    NCBI efetch keeps only the digits of an accession and so returns another record for SAMEA, SAMD and
+    PRJEB accessions; links cite Entrez UIDs and validate-quotes confirms the record. check_evidence.py
+    follows open PR 8 but covers only sample links and sites here. Tests run without the network. The
+    BioSample URL advice in the 2026-12-24 strategy session is superseded.

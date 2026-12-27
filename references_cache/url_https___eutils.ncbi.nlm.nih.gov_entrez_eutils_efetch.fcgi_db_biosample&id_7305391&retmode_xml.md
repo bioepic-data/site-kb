@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=7305391&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: 10 um filtered lake water
+content_type: url
+---
+
+# 10 um filtered lake water
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample last_update="2025-03-05T04:38:41.247" publication_date="2017-06-30T00:00:00.000" access="public" submission_date="2017-07-01T01:00:50.817" id="7305391" accession="SAMD00084276">   <Ids>     <Id db="BioSample" is_primary="1">SAMD00084276</Id>     <Id db="SRA">DRS048266</Id>   </Ids>   <Description>     <Title>10 um filtered lake water</Title>     <Organism taxonomy_id="1647806" taxonomy_name="lake water metagenome">       <OrganismName>lake water metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Water Environment Technology Laboratory, Urban Engineering, Department of Engineering, The University of Tokyo</Name>   </Owner>   <Models>     <Model>MIMARKS.survey.water</Model>   </Models>   <Package display_name="MIMARKS: survey, water; version 6.0">MIMARKS.survey.water.6.0</Package>   <Attributes>     <Attribute attribute_name="sample_name" harmonized_name="sample_name" display_name="sample name">10_um_filtered_lake_water</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016-10-04</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Deciduous Forest</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">lake</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">water</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Japan:Shiga, Ootsu, Lake Biwa</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.20 N 135.99 E</Attribute>     <Attribute attribute_name="project_name" harmonized_name="project_name" display_name="project name">Estimating bacterial group in Lake Biwa with high proliferation activity</Attribute>   </Attributes>   <Status status="live" when="2017-07-01T01:00:50.818"/> </BioSample> </BioSampleSet>

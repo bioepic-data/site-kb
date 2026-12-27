@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=52640132&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Rhizoplane soil microbial communities from switchgrass plant in W.K. Kellogg Biological Station, Michigan, USA - KLW rhizoplane_5c N15"
+content_type: url
+---
+
+# Rhizoplane soil microbial communities from switchgrass plant in W.K. Kellogg Biological Station, Michigan, USA - KLW rhizoplane_5c N15
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2025-10-10T00:00:00.000" last_update="2025-11-02T19:38:19.870" submission_date="2025-10-10T22:19:28.573" id="52640132" accession="SAMN52640132">   <Ids>     <Id db="BioSample" is_primary="1">SAMN52640132</Id>     <Id db="SRA">SRS26968523</Id>     <Id db="DOE Joint Genome Institute">Gp0568551</Id>   </Ids>   <Description>     <Title>Rhizoplane soil microbial communities from switchgrass plant in W.K. Kellogg Biological Station, Michigan, USA - KLW rhizoplane_5c N15</Title>     <Organism taxonomy_id="1118232" taxonomy_name="root metagenome">       <OrganismName>root metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Rhizoplane soil microbial communities from switchgrass plant in W.K. Kellogg Biological Station, Michigan, USA; 15N2 enriched rhizoplane soil</Paragraph>     </Comment>   </Description>   <Owner>     <Name abbreviation="JGI" url="http://jgi.doe.gov/">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2019-07-31</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Michigan</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.40581 N 85.40228 W</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Panicum virgatum</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Host-associated | Plants | Roots | Rhizoplane | Unclassified</Attribute>   </Attributes>   <Links>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/projects?id=Gp0568551</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>     <Link type="entrez" target="bioproject" label="PRJNA1341402">1341402</Link>   </Links>   <Status status="live" when="2025-10-10T22:19:28.574"/> </BioSample> </BioSampleSet>

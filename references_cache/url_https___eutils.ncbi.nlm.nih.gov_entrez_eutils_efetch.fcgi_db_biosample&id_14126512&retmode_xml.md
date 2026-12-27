@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=14126512&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2020-02-18T00:00:00.000" last_update="2021-02-28T08:55:51.905" submission_date="2020-02-18T14:19:05.503" id="14126512" accession="SAMN14126512">   <Ids>     <Id db="BioSample" is_primary="1">SAMN14126512</Id>     <Id db_label="Sample name">SavannahBAC173</Id>     <Id db="SRA">SRS6167084</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Minnesota</Name>     <Contacts>       <Contact>         <Name>           <First>Peter</First>           <Last>Kennedy</Last>           <Middle>Gault</Middle>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-07</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0-10 cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">267</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Temperate Forest Biome</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">Savannah</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">Savannah Soils</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Cedar Creek Ecosystem Science Reserve, Minnesota</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">45.42577 N 93.20852 W</Attribute>     <Attribute attribute_name="UMGC_sample.id;DNA_sample.id;unique_sampID;treatment;myc_assoc;incubated;sample_type;type;isolate;mel_status;incub_period.days">SavannahBAC173;173;NA;NA;NA;necromass;Mort;ref;NA;NA;NA</Attribute>   </Attributes>   <Links/>   <Status status="live" when="2020-02-18T14:19:05.506"/> </BioSample> </BioSampleSet>

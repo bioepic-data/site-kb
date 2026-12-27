@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=64230625&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from freshwater metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from freshwater metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-10-15T00:00:00.000" last_update="2026-10-16T04:34:23.563" submission_date="2026-10-15T15:28:03.473" id="64230625" accession="SAMN64230625">   <Ids>     <Id db="BioSample" is_primary="1">SAMN64230625</Id>     <Id db_label="Sample name">WaDE_147</Id>     <Id db="SRA">SRS31156595</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from freshwater metagenome</Title>     <Organism taxonomy_id="449393" taxonomy_name="freshwater metagenome">       <OrganismName>freshwater metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>Oak Ridge National Laboratory</Name>     <Contacts>       <Contact>         <Name>           <First>Mircea</First>           <Last>Podar</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.water</Model>   </Models>   <Package display_name="MIMARKS: survey, water; version 6.0">MIMARKS.survey.water.6.0</Package>   <Attributes>     <Attribute attribute_name="sampling_station">EFK5.4</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2023-08-15</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">10 cm</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">fresh water creek</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">water colum</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">flowing water</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA:Tennessee, Oak Ridge</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">35.9665 N 84.3581 W</Attribute>     <Attribute attribute_name="creek">EFPC</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1544612">1544612</Link>   </Links>   <Status status="live" when="2026-10-15T15:28:03.472"/> </BioSample> </BioSampleSet>

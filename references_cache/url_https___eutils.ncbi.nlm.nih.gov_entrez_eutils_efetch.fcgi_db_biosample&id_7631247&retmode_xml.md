@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=7631247&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Terrestrial soil microbial communities without Nitrogen fertilizer from Kellogg Biological Station, Michigan, USA - KB3-0-1"
+content_type: url
+---
+
+# Terrestrial soil microbial communities without Nitrogen fertilizer from Kellogg Biological Station, Michigan, USA - KB3-0-1
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2017-09-11T00:00:00.000" last_update="2022-10-21T10:50:52.780" submission_date="2017-09-11T19:55:18.527" id="7631247" accession="SAMN07631247">   <Ids>     <Id db="BioSample" is_primary="1">SAMN07631247</Id>     <Id db="SRA">SRS2603708</Id>     <Id db="DOE Joint Genome Institute">Gp0153740</Id>   </Ids>   <Description>     <Title>Terrestrial soil microbial communities without Nitrogen fertilizer from Kellogg Biological Station, Michigan, USA - KB3-0-1</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name abbreviation="JGI" url="http://jgi.doe.gov/">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2015-07-20</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not applicable</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Kellog Biological Station, Michigan</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">42.3938 N 85.3708 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">both Bulk and Rhizosphere soil</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Environmental | Terrestrial | Soil | Unclassified | Unclassified</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA406038">406038</Link>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/project?id=Gp0153740</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>   </Links>   <Status status="live" when="2017-09-11T19:55:18.529"/> </BioSample> </BioSampleSet>

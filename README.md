@@ -38,6 +38,8 @@ just validate-terms
 | `db/curated/classification_mappings/` | Crosswalks from verbatim source site classifications to ENVO site type, ecosystem, and land-cover terms | Yes |
 | `db/curated/overrides/` | Partial corrections/enrichment targeting existing source record IDs | Yes |
 | `db/curated/harmonization/` | Same-site clusters (unified sites with member records) and relations between sites | Yes |
+| `db/curated/sample_links/` | Links from sites to the NCBI BioProjects that sampled them, with quotes | No: rerun `just publish-sample-links` |
+| `db/staged/biosample/` | Proposed and held sample links for review; not in Git | No |
 | `db/staged/harmonization/` | Proposals from `just propose-site-links`; Git-ignored | No: regenerate |
 | `db/sites/sites.yaml` | Assembled SiteCollection; generated and Git-ignored | No: rebuild with `just build-db` |
 | `docs/research/` | Evidence, source links, and unresolved research questions | Yes |
@@ -435,7 +437,32 @@ State coordinate conversions and spatial scope explicitly; record
 coordinates without this evidence remain visible with their provenance gap
 marked; the new evidence model does not retroactively verify those coordinates.
 
+## Sample links
+
+`db/curated/sample_links/` links a site to the BioProjects whose samples were
+collected there (`SiteSampleLink`). A link is made when a sample lies inside the
+site's boundary and its text names the site. Everything else is held with a reason.
+Links say where samples came from; they add no measurements or ecosystem terms. The
+build rejects links to unknown sites, but links are not yet shown in the browser.
+
+```bash
+just fetch-biosamples                  # about 7 GB read, 7 minutes; no login
+just propose-sample-links              # writes db/staged/biosample/
+just draw-sample-links new-labels.tsv --exclude old-labels.tsv
+just evaluate-sample-links new-labels.tsv
+just publish-sample-links old-labels.tsv new-labels.tsv --accept-unread --retrieved-on YYYY-MM-DD
+```
+
+After changing the rule, draw and label a new sample: `--accept-unread` refuses to
+publish links no one has read unless 95% of the last label file's links are right. Set
+`NCBI_API_KEY` for faster lookups. See the
+[pilot results](docs/research/biosample-mining-strategy.md#pilot-results).
+
 ## Reference validation
+
+`just validate-quotes` checks the quotes in curated files, offline, in a few seconds.
+A quote must occur in its source under `references_cache/`, and a sample link must
+cite the record of its own sample or project.
 
 `just validate-references` rebuilds the collection and runs
 `linkml-reference-validator` against quotations in `Site.evidence`. It is also

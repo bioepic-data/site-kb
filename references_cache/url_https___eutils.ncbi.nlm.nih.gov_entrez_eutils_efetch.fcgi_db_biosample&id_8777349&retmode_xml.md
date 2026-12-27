@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=8777349&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: "Anoxic zone freshwater microbial communities from boreal shield lake in IISD Experimental Lakes Area, Ontario, Canada - Sep2016-L239-10m"
+content_type: url
+---
+
+# Anoxic zone freshwater microbial communities from boreal shield lake in IISD Experimental Lakes Area, Ontario, Canada - Sep2016-L239-10m
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2018-03-22T00:00:00.000" last_update="2022-10-21T10:52:57.410" submission_date="2018-03-22T20:12:58.700" id="8777349" accession="SAMN08777349">   <Ids>     <Id db="BioSample" is_primary="1">SAMN08777349</Id>     <Id db="SRA">SRS3209388</Id>     <Id db="DOE Joint Genome Institute">Gp0217459</Id>   </Ids>   <Description>     <Title>Anoxic zone freshwater microbial communities from boreal shield lake in IISD Experimental Lakes Area, Ontario, Canada - Sep2016-L239-10m</Title>     <Organism taxonomy_id="1647806" taxonomy_name="lake water metagenome">       <OrganismName>lake water metagenome</OrganismName>     </Organism>   </Description>   <Owner>     <Name abbreviation="JGI" url="http://jgi.doe.gov/">DOE Joint Genome Institute</Name>   </Owner>   <Models>     <Model>Metagenome or environmental</Model>   </Models>   <Package display_name="Metagenome or environmental; version 1.0">Metagenome.environmental.1.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016-09-20</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">not applicable</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Canada: Ontario</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">49.6630 N 93.7230 W</Attribute>     <Attribute attribute_name="isolation_source" harmonized_name="isolation_source" display_name="isolation source">freshwater from boreal shield lake</Attribute>     <Attribute attribute_name="GOLD Ecosystem Classification">Environmental | Aquatic | Freshwater | Lake | Anoxic zone</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA443330">443330</Link>     <Link type="url" label="GOLD Project">https://gold.jgi.doe.gov/project?id=Gp0217459</Link>     <Link type="url" label="GOLD Ecosystem Classification">https://gold.jgi.doe.gov/ecosystem_classification</Link>   </Links>   <Status status="live" when="2018-03-22T20:12:58.702"/> </BioSample> </BioSampleSet>

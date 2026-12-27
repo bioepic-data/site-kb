@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=12740891&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from soil metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from soil metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2020-10-07T00:50:19.177" last_update="2020-10-07T00:50:19.177" submission_date="2019-09-13T06:53:05.607" id="12740891" accession="SAMN12740891">   <Ids>     <Id db="BioSample" is_primary="1">SAMN12740891</Id>     <Id db_label="Sample name">b1</Id>     <Id db="SRA">SRS5382362</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from soil metagenome</Title>     <Organism taxonomy_id="410658" taxonomy_name="soil metagenome">       <OrganismName>soil metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="https://www.canr.msu.edu/for/">Michigan State University</Name>     <Contacts>       <Contact>         <Name>           <First>Akihiro</First>           <Last>Koyama</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.soil</Model>   </Models>   <Package display_name="MIMARKS: survey, soil; version 6.0">MIMARKS.survey.soil.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2011-08-03</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0cm</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">760m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">tundra biome [ENVO:01000180]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">litter layer [ENVO:01000338]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">plant litter [ENVO:01000628]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: Alaska</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">68.6240000 N 149.6220000 W</Attribute>     <Attribute attribute_name="isolate" harmonized_name="isolate" display_name="isolate">b1</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA565353">565353</Link>   </Links>   <Status status="live" when="2020-10-07T00:50:19.177"/> </BioSample> </BioSampleSet>

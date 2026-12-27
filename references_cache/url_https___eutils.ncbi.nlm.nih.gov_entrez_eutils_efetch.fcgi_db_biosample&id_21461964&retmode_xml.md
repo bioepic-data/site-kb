@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=21461964&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: Bee_Larvae
+content_type: url
+---
+
+# Bee_Larvae
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2021-09-17T00:00:00.000" last_update="2021-09-17T04:59:03.986" submission_date="2021-09-16T13:15:06.860" id="21461964" accession="SAMN21461964">   <Ids>     <Id db="BioSample" is_primary="1">SAMN21461964</Id>     <Id db_label="Sample name">Bi-La1718033</Id>     <Id db="SRA">SRS10181431</Id>   </Ids>   <Description>     <Title>Bee_Larvae</Title>     <Organism taxonomy_id="256318" taxonomy_name="metagenome">       <OrganismName>metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of Munich (LMU)</Name>     <Contacts>       <Contact>         <Name>           <First>Alexander</First>           <Last>Keller</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.host-associated</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, host-associated; version 6.0">MIMS.me.host-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2017-05-29</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">Grassland</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">SEG1</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">solitary bee nest</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Germany: Schorfheide Chorin</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Osmia bicornis</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">53.08742 N 13.96964 E</Attribute>     <Attribute attribute_name="elev" harmonized_name="elev" display_name="elevation">240</Attribute>     <Attribute attribute_name="host_body_habitat" harmonized_name="host_body_habitat" display_name="host body habitat">Bee_Larvae</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA763907">763907</Link>   </Links>   <Status status="live" when="2021-09-17T04:59:03.986"/> </BioSample> </BioSampleSet>

@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=60938746&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: MIMARKS Survey related sample from leaf metagenome
+content_type: url
+---
+
+# MIMARKS Survey related sample from leaf metagenome
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-06-16T00:00:00.000" last_update="2026-06-16T16:46:19.993" submission_date="2026-06-16T16:31:05.537" id="60938746" accession="SAMN60938746">   <Ids>     <Id db="BioSample" is_primary="1">SAMN60938746</Id>     <Id db_label="Sample name">HJA1C1</Id>     <Id db="SRA">SRS29573745</Id>   </Ids>   <Description>     <Title>MIMARKS Survey related sample from leaf metagenome</Title>     <Organism taxonomy_id="1297858" taxonomy_name="leaf metagenome">       <OrganismName>leaf metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMARKS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name>University of California, Santa Barbara</Name>     <Contacts>       <Contact>         <Name>           <First>Austen</First>           <Last>Apigo</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMARKS.survey</Model>     <Model>MIGS/MIMS/MIMARKS.plant-associated</Model>   </Models>   <Package display_name="MIMARKS: survey, plant-associated; version 6.0">MIMARKS.survey.plant-associated.6.0</Package>   <Attributes>     <Attribute attribute_name="sample">1</Attribute>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2016-07-08</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">coniferous forest biome [ENVO_01000196]</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">plant-associated environment [ENVO_01001001]</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">leaf [PO_0025034]</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">USA: H.J. Andrews Experimental Forest, Oregon</Attribute>     <Attribute attribute_name="host" harmonized_name="host" display_name="host">Acer</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">44.217 N 122.253 W</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA356423">356423</Link>   </Links>   <Status status="live" when="2026-06-16T16:31:05.538"/> </BioSample> </BioSampleSet>

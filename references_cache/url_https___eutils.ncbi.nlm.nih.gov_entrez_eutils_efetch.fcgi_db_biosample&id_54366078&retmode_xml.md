@@ -1,0 +1,14 @@
+---
+reference_id: url:https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=biosample&id=54366078&retmode=xml
+extractor_version: 1
+url_source_version: 1
+title: CAST - Lake Trasimeno Castiglione del Lago station
+content_type: url
+---
+
+# CAST - Lake Trasimeno Castiglione del Lago station
+
+## Content
+
+<?xml version="1.0" ?>
+<BioSampleSet><BioSample access="public" publication_date="2026-05-23T00:00:00.000" last_update="2026-05-23T11:40:02.301" submission_date="2025-12-30T11:33:05.693" id="54366078" accession="SAMN54366078">   <Ids>     <Id db="BioSample" is_primary="1">SAMN54366078</Id>     <Id db_label="Sample name">Trasimeno_Castiglione</Id>     <Id db="SRA">SRS27632469</Id>   </Ids>   <Description>     <Title>CAST - Lake Trasimeno Castiglione del Lago station</Title>     <Organism taxonomy_id="449393" taxonomy_name="freshwater metagenome">       <OrganismName>freshwater metagenome</OrganismName>     </Organism>     <Comment>       <Paragraph>Keywords: GSC:MIxS;MIMS:6.0</Paragraph>     </Comment>   </Description>   <Owner>     <Name url="https://www.fmach.it/">Research and Innovation Centre, Fondazione Edmund Mach</Name>     <Contacts>       <Contact>         <Name>           <First>Nico</First>           <Last>Salmaso</Last>         </Name>       </Contact>     </Contacts>   </Owner>   <Models>     <Model>MIMS.me</Model>     <Model>MIGS/MIMS/MIMARKS.water</Model>   </Models>   <Package display_name="MIMS: metagenome/environmental, water; version 6.0">MIMS.me.water.6.0</Package>   <Attributes>     <Attribute attribute_name="collection_date" harmonized_name="collection_date" display_name="collection date">2023-09-12</Attribute>     <Attribute attribute_name="depth" harmonized_name="depth" display_name="depth">0.3 m</Attribute>     <Attribute attribute_name="env_broad_scale" harmonized_name="env_broad_scale" display_name="broad-scale environmental context">freshwater lake (ENVO_00000021)</Attribute>     <Attribute attribute_name="env_local_scale" harmonized_name="env_local_scale" display_name="local-scale environmental context">lake water (ENVO_04000007)</Attribute>     <Attribute attribute_name="env_medium" harmonized_name="env_medium" display_name="environmental medium">surface water (ENVO_00002042)</Attribute>     <Attribute attribute_name="geo_loc_name" harmonized_name="geo_loc_name" display_name="geographic location">Italy: Lake Trasimeno</Attribute>     <Attribute attribute_name="lat_lon" harmonized_name="lat_lon" display_name="latitude and longitude">43.123222 N 12.057361 E</Attribute>     <Attribute attribute_name="phys bs">SAMN54366078</Attribute>   </Attributes>   <Links>     <Link type="entrez" target="bioproject" label="PRJNA1395559">1395559</Link>   </Links>   <Status status="live" when="2026-05-23T11:40:02.301"/> </BioSample> </BioSampleSet>
